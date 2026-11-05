@@ -268,6 +268,21 @@ You may decide to change your mind about an offer you've already accepted. You n
 
 -->
 
+## Rejection is common {#nofromus}
+
+Just getting interviews is a good start. Whatever kind of interview you're having, you're likely to face rejection at numerous points. Getting to the interview stage improves your chances of success but rejection is often the most common outcome for most of the candidates, as shown in figure \@ref(fig:sankey-fig).
+
+```{r sankey-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionsankey)"}
+knitr::include_graphics("images/sankeyart.jpg")
+```
+(ref:captionsankey) A typical job search visualised with rejections in red. For most students and graduates, their job search will include numerous rejections throughout the process, from early stage, to mid-stage and final stages. When you are rejected, reflect on what you are learning from the process so that you can improve in the future. It might help you navigate the pipeline by documenting your journey with a Sankey diagram like this one which was made with [SankeyArt.com](https://www.sankeyart.com/sankeys/templates/job-search-template)
+
+
+If you are rejected, ask for constructive feedback. Employers won't always give you any but its worth asking for so you can improve your technique at future interviews. Remember that rejection is not a bad reflection on you, but may indicate that:
+
+* there may have been a better candidate than you, even if you performed well 
+* there was a mismatch between you and the employer's requirments at that time
+
 
 ## Breakpoints {#bp10}
 (ref:breakpoint)
@@ -290,7 +305,7 @@ Let's imagine you're applying to work at an employer called `widget.com`. During
 * RESUME ▶️
 ```
 
-## Accepting & rejecting job offers {#offer}
+## Negotiating, accepting & rejecting job offers {#offer}
 If you've been successful in an interview you will receive a job offer. Congratulations, now is the best time to: 
 
 * celebrate: well done you! 

@@ -22,7 +22,7 @@ See the UG & Placement handbooks linked to from the Monday Mail for details  [st
 
 ## How often did you get rejected?
 
-Rejection is a normal part of job hunting, you need to learn to live with it and not take it personally, see section \@ref(rejection). You only need one job offer!
+Rejection is a normal part of job hunting, you need to learn to live with it and not take it personally, see section \@ref(rejection) and \@ref(nofromus). You only need one job offer amongst all the inevitable rejections!
 
 <!--add sankey diagram-->
 
@@ -62,26 +62,28 @@ Speak to your employability lead(s), placement tutor(s) and careers service. If 
 
 See section \@ref(qpay)
 
-## Did anyone get an internship outside of the UK? {#quk}
+## Did anyone get an internship inside/outside  the UK? {#quk}
 
-*What was the process like? Did they pay for accommodation and flights ect. or was it up to you?*
+*What was the process like? Did they pay for accommodation and flights ect. or was it up to you?
 
 It is possible to do a placement outside the UK, but it takes more organisation and there are more checks the University has to do to approve your placement. 
 
 You *may* be offered a relocation package, but it depends on the employer. 
+
+If you're an international student you have the right to work in the UK provided its part of your degree, see the placement and UG handbooks for details.
 
 ## Did you find that majority of IE students got a placement? {#qsuccess}
 
 There are lots of opportunities out there, but there is lots of competition too. Here are some challenges you might face:
 
 * Running out of time
-* Underestimating what is involved
-* Not doing enough applications, optimising quality at the expense of quantity
-* Doing too many applications, optimising quantity at the expense of quality
+* Underestimating what is involved in findind and securing a job you like
+* Not doing enough applications, optimising _quality_ at the expense of quantity
+* Doing too many applications, optimising _quantity_ at the expense of quality
 
 That said, if you're serious about finding a placement, you will be able to get one. Lots of students from Manchester do, in Computer Science over one hundred students get placements every year.
 
-## How much responsibility real work do you get?
+## How much responsibility and real work do you get?
 
 This varies with employer. This is a good question to ask your interviewers after they ask you `Do you have any questions for us`?
 
@@ -95,11 +97,10 @@ Startups are harder to find because you are less likely to have heard of them an
 
 One way to find out about startups is to go to local events, see \@ref(by-location) and Jonathan's story. Your University may well be involved in *spinning off* companies from R&D they do. 
 
-See the startup sites listed in section \@ref(generaljobs).
+See the startup sites listed in section \@ref(generaljobs) and [accelerateme.co](https://accelerateme.co)
 
 
-
-## Did your employer have a  well structured training program?
+## Did your employer have a well structured training program? {#qtraining}
 
 One of the advantages of working for bigger organisation is they will often have established training programs you can take part in. 
 
@@ -107,9 +108,9 @@ Startups tend to be a bit more `seat of your pants` style training, which can al
 
 Whever you work, you should always ask for training, how much training is available will depend on the employer.
 
-## How did you prepare for coding interviews {#qcode}?
+## How did you prepare for coding interviews? {#qcode} 
 
-See \@ref(codinginterview). 
+See \@ref(codinginterview) and Beyond Cracking the Coding Interview [@beyondctci]
 
 ## What kind of projects/portfolio/skills do I need to secure an AI/ML industrial placement? {#qml}
 
@@ -151,8 +152,8 @@ What are must-do and what are things that we cannot do? It's a good idea to:
 
 * Prepare written answers to standard interview questions such as those in section \@ref(hrinterview)
 * If you are are Universitty of Manchester student
-        - you can rehearse standard interview questions using shortlistme [www.careers.manchester.ac.uk/services/interviews/practiceinterviews/shortlistme/](https://www.careers.manchester.ac.uk/services/interviews/practiceinterviews/shortlistme/)
-        - see [bit.ly/UoMInterviewpath](https://bit.ly/UoMInterviewpath)
+        - you can rehearse standard interview questions using shortlistme [www.careers.manchester.ac.uk/applicationsinterviews/interviews](https://www.careers.manchester.ac.uk/applicationsinterviews/interviews/)
+        
 
 ## Do we need to prepare for all commonly asked questions?
 
@@ -236,18 +237,18 @@ One exception to this is Maths students, for some people, getting back into Univ
 
 It can be, you have to start all over again like a fresher. When you return, some of your fellow students will have graduated, but here are lots of students out on placement, so you're not on your own. 
 
-If you find a job in Manchester, see [git.io/manc](https://git.io/manc) that will be less of a problem.
+If you find a job in Manchester, see [git.io/manc](https://git.io/manc) that will be less of a problem. See employers based in Manchester listed at [industry-club.cs.manchester.ac.uk/manchester.html](https://industry-club.cs.manchester.ac.uk/manchester.html)
 
 
 ## Did you write a cover letter? {#qcover}
 
 Its worth writing a covering letter, even if nobody reads it, because if nothing else, it gets your elevator pitch right. The three questions your answer in a covering letter are all likely to come up in an interview anyway, so having thought about and articulated your answers means you're more likely to come across well in an interview.
 
-Some employers read covering letters closely, see section \@ref(covering-letters)
+Some employers read covering letters closely, see section \@ref(covering-letters) and [www.careers.manchester.ac.uk/applicationsinterviews/cl/](https://www.careers.manchester.ac.uk/applicationsinterviews/cl/)
 
 ## When does the placement year start?
 
-Anytime between June and September. Minimum is 9 months, most are 12 months, some are 15 (extended).
+Anytime between June and September. Minimum is 9 months, most are 12 months, some are 15 (extended). See the placement handbook for details, linked to from the Monday Mail [studentnet.cs.manchester.ac.uk/ugt/mondaymail/](https://studentnet.cs.manchester.ac.uk/ugt/mondaymail/)
 
 ## How do you learn how to program? 
 
@@ -315,7 +316,7 @@ Its rare for a candidate to satisfy everything on job spec, see section \@ref(ov
 
 ## Which cities should we be looking at for placements?
 
-Big cities have more opportunities. Manchester has plenty see [git.io/manc](https://git.io/manc), London has even more. 
+Big cities have more opportunities. Manchester has plenty see [https://industry-club.cs.manchester.ac.uk/manchester.html](https://industry-club.cs.manchester.ac.uk/manchester.html), London has even more. 
 
 The wider you cast your net (geographically speaking) the more opportunities you'll find
 
@@ -372,12 +373,14 @@ Computing isn't know for its gender balance and diversity, but things are slowly
 
 Once the deadline is closed, you won't be able to apply.
 
+Sometimes employers will close application before the deadline, so its best not to wait for the deadline but get an application in as early as you can if possible.
+
 ## Will there be a careers fair?
 
 Yes, there are two you might find useful:
 
-* STEM careers fair: 11th October, see [www.careers.manchester.ac.uk/events/fairs/](https://www.careers.manchester.ac.uk/events/fairs/)
-* Computing careers fair 8th November, watch the waggle for details [waggle.cs.manchester.ac.uk](https://waggle.cs.manchester.ac.uk/) 🐝
+* Computing Careers Fair, see [industry-club.cs.manchester.ac.uk/fairs.html](https://industry-club.cs.manchester.ac.uk/fairs.html)
+* Fairs organised by the careers service [www.careers.manchester.ac.uk/events/fairs/](https://www.careers.manchester.ac.uk/events/fairs/)
 
 ## Should you focus to apply to a big company or a small company to get more experience {#qbignames}
 
@@ -385,7 +388,13 @@ There are advantages and disadvantages of each, see e.g. section \@ref(smallname
 
 ## Did anyone use chatGPT with writing things such as cover letters, emails…etc? {#qgpt}
 
-Yes, but automated applications can sometimes be detected.
+
+As the No-BS guide to applications says `Use AI but don't rely on it too heavily`. [@nobs]
+
+Overly automated applications can sometimes be detected, by humans and machines.
+
+For example, see advice at [www.careers.manchester.ac.uk/options/ai/](https://www.careers.manchester.ac.uk/options/ai/)
+
 
 ## Could you take holiday during your placement? 
 
@@ -393,18 +402,18 @@ Yes, but automated applications can sometimes be detected.
 
 In the UK, employees are entitled to paid holiday, see [www.gov.uk/holiday-entitlement-rights](https://www.gov.uk/holiday-entitlement-rights)
 
-## How many offers did you get? 
+## How many offers did you get? {#qoffers}
 
-The number of offers you get is likely to be proportional to the number of applications you make (and how strong a candidate you are)
+The number of offers you get is likely to be proportional to the number of applications you make (and how strong a candidate you are), see section \@section(nofromus).
 
 Its quite common for people to receive more than one offer.
 
 ## Do you have to do the placement before your third year or can you do it after
 
-a placement has to be your penultimate year, see wiki
+a placement has to be your penultimate year, see UG & Placement handbooks linked to from the Monday Mail for details  [studentnet.cs.manchester.ac.uk/ugt/mondaymail/](https://studentnet.cs.manchester.ac.uk/ugt/mondaymail/)
 
 
-## Summer internips or year long 
+## Summer internships or year long {#qlong}
 
 See section \@ref(interns)
 
@@ -413,18 +422,92 @@ See section \@ref(interns)
 The University can help you in various ways, but it is your responsibility to find a job, see \@ref(responsibility).
 
 
-## Can I work in the UK?
-
-see the UG handbook for details
-
 ## Does IE count towards my degree classification? {#qcount}
 
-In Manchester no, but it does appear in the title of your degree, and therefore your degree certifite e.g. 
-
+In Manchester no, but it does appear in the **title** of your degree, and therefore your degree certifite e.g. 
 
 * `Either` BSc Computer Science 
 * `Or` BSc Computer Science with Industrial Experience
 
-## Do I have to write a report? {#qreport}
+## Do I have to write a report about my placement? {#qreport}
 
-Yes, but it is short see [wiki.cs.manchester.ac.uk/index.php/UGHandbook23:Main#I:_Industrial_Experience](https://wiki.cs.manchester.ac.uk/index.php/UGHandbook23:Main#I:_Industrial_Experience)
+Yes, but it is short see the UG & Placement handbooks linked to from the Monday Mail for details  [studentnet.cs.manchester.ac.uk/ugt/mondaymail/](https://studentnet.cs.manchester.ac.uk/ugt/mondaymail/)
+
+
+## Dear Jonathan column at ft.com {#qdj}
+
+From 2018 to 2024, [Jonathan Black](https://www.linkedin.com/in/jonathanblack/), director of the Careers service at the University of Oxford, published a column in the _Financial Times_ answering a range of careers questions he'd been sent as _Dear Jonathan_. You can find the questions and answers at [ft.com/dear-jonathan](https://www.ft.com/dear-jonathan). University of Manchester students can access FT for free via the University Library, see [https://sso.ft.com/...](https://sso.ft.com/sso/auth?entityID=https%3A%2F%2Fshib.manchester.ac.uk%2Fshibboleth)
+
+Since 2024, Jonathan's answers to student's questions have been published on the University of Oxford website at [ox.ac.uk/careers/what-we-offer/impact-and-insights/dear-jonathan-columns](https://www.ox.ac.uk/careers/what-we-offer/impact-and-insights/dear-jonathan-columns), see individual examples below.
+
+## Which career should I choose if salary is my priority? {#dj01}
+
+See [ox.ac.uk/news/2026-10-29-dear-jonathan-which-career-should-i-choose-if-salary-is-my-priority](https://www.ox.ac.uk/news/2026-10-29-dear-jonathan-which-career-should-i-choose-if-salary-is-my-priority)
+
+## I’m considering several career paths. What should I do next? {#dj02}
+
+See [ox.ac.uk/news/2026-10-22-dear-jonathan-im-considering-several-career-paths-what-should-i-do-next](https://www.ox.ac.uk/news/2026-10-22-dear-jonathan-im-considering-several-career-paths-what-should-i-do-next)
+
+## What should I be doing now to secure a job next summer? {#dj03}
+
+See [ox.ac.uk/news/2026-10-16-dear-jonathan-what-should-i-be-doing-now-to-secure-a-job-next-summer](https://www.ox.ac.uk/news/2026-10-16-dear-jonathan-what-should-i-be-doing-now-to-secure-a-job-next-summer)
+
+
+## How much time is it worth sacrificing in the pursuit of internships? {#dj04}
+
+See [ox.ac.uk/news/2026-10-08-dear-jonathan-how-much-time-is-it-worth-sacrificing-in-the-pursuit-of-internships](https://www.ox.ac.uk/news/2026-10-08-dear-jonathan-how-much-time-is-it-worth-sacrificing-in-the-pursuit-of-internships)
+
+
+## Will there still be good graduate jobs for us? {#dj05}
+
+See [ox.ac.uk/news/2026-10-01-dear-jonathan-will-there-still-be-good-graduate-jobs-for-us](https://www.ox.ac.uk/news/2026-10-01-dear-jonathan-will-there-still-be-good-graduate-jobs-for-us)
+
+## Are students ready for the realities of technology-driven recruitment? {#dj06}
+
+See [ox.ac.uk/careers/what-we-offer/news/dear-jonathan-are-students-ready-for-the-realities-of-technology-driven-recruitment](https://www.ox.ac.uk/careers/what-we-offer/news/dear-jonathan-are-students-ready-for-the-realities-of-technology-driven-recruitment)
+
+
+## Should I worry? I read everywhere that there aren’t any jobs for new graduates {#dj07}
+
+See [ox.ac.uk/careers/what-we-offer/news/dear-jonathan-should-i-worry-i-read-everywhere-that-there-arent-any-jobs-for-new](https://www.ox.ac.uk/careers/what-we-offer/news/dear-jonathan-should-i-worry-i-read-everywhere-that-there-arent-any-jobs-for-new)
+
+
+## The industry is shrinking, what’s Plan B? {#dj08}
+
+Many of my friends are applying for management consultancy jobs, but if the industry is shrinking, what's Plan B? See [ox.ac.uk/careers/what-we-offer/news/dear-jonathan-many-of-my-friends-are-applying-for-management-consultancy-jobs-but](https://www.ox.ac.uk/careers/what-we-offer/news/dear-jonathan-many-of-my-friends-are-applying-for-management-consultancy-jobs-but)
+
+
+
+## How to get something out of overwhelming careers fairs? {#dj09}
+ 
+I went to a couple of fairs last Michaelmas but found them a bit overwhelming. Is it worth going to this next fair, and if so, how do I get something out of it that’ll be useful? See [ox.ac.uk/careers/what-we-offer/news/dear-jonathan-i-went-to-a-couple-of-fairs-last-michaelmas-but-found-them-a-bit](https://www.ox.ac.uk/careers/what-we-offer/news/dear-jonathan-i-went-to-a-couple-of-fairs-last-michaelmas-but-found-them-a-bit)
+
+## Is it too late to get a job? {#dj10}
+
+My summer looks a bit empty. Is it too late to plan something that will help for getting a job next year? See [ox.ac.uk/careers/what-we-offer/news/dear-jonathan-my-summer-looks-a-bit-empty-is-it-too-late-to-plan-something-that](https://www.ox.ac.uk/careers/what-we-offer/news/dear-jonathan-my-summer-looks-a-bit-empty-is-it-too-late-to-plan-something-that)
+
+
+## How to cope with anxiety to get a clearer picture? {#dj11}
+I’ve started to feel quite anxious about what comes next; how can I start to get a clearer picture of the workplace and the options available to me? See [ox.ac.uk/careers/what-we-offer/news/dear-jonathan-ive-started-to-feel-quite-anxious-about-what-comes-next-how-can-i](https://www.ox.ac.uk/careers/what-we-offer/news/dear-jonathan-ive-started-to-feel-quite-anxious-about-what-comes-next-how-can-i)
+
+## How to cope with first interview nerves? {#dj12}
+
+I have an interview in 2 days’ time and since it’s the first interview I will have had since coming to University 3 years ago, I am wondering how to improve my chances of being successful? See [ox.ac.uk/careers/what-we-offer/news/dear-jonathan-i-have-an-interview-in-2-days-time-and-since-its-the-first-interview](https://www.ox.ac.uk/careers/what-we-offer/news/dear-jonathan-i-have-an-interview-in-2-days-time-and-since-its-the-first-interview)
+
+
+## How (and whether) to turn down a job offer? {#dj13}
+
+I am a final year student holding a job offer in financial services. Would it be an issue if I now turn down the offer I have? [ox.ac.uk/careers/what-we-offer/news/dear-jonathan-i-am-a-final-year-student-holding-a-job-offer-in-financial-services](https://www.ox.ac.uk/careers/what-we-offer/news/dear-jonathan-i-am-a-final-year-student-holding-a-job-offer-in-financial-services)
+
+
+
+
+
+
+
+
+
+
+
+
+
