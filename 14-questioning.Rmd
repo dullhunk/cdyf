@@ -8,10 +8,27 @@ knitr::include_graphics("images/Which-Way-Now.png")
 (ref:captionfaq) Which way now figure by [Visual Thinkery](https://visualthinkery.com/) is licenced under [CC-BY-ND](https://creativecommons.org/licenses/by-nd/4.0/)
 
 
+## Ask Good Questions! {#goodqs}
+
+_“Being good at anything is asking good questions”_, see figure \@ref(fig:martha-fig). Coding Your Future requires that you ask questions about:
+
+* your self
+* your peers
+* your competitors
+* your commmunity 
+* your potential employers
+
+Are you asking good questions? How can you ask better questions?
+
+```{r martha-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionmartha)"}
+knitr::include_graphics("images/wikimartha.jpg")
+```
+(ref:captionmartha) “Being good at anything is asking good questions” Entrepreneur, philanthropist and public servant [Martha Lane Fox](https://en.wikipedia.org/wiki/Martha_Lane_Fox) [@martha] CC licensed image by the *Financial Times* via Wikmedia Commons [w.wiki/gDeK](https://w.wiki/gDeK) adapted using the Wikipedia app.
+
 
 ## How much experience and how many personal projects did you have prior to applying for jobs? {#qexp}
 
-Not all employers will *expect* you to have lots of `experience` (see section \@ref(experience)) or `projects` (see section \@ref(projects)) at this stage, but any that you do have will help your application stand out. It doesn't have to be paid experience: Volunteering, getting involved in competitions as a competitor or organiser will help, see more suggestions chapter \@ref(experiencing) on *Experiencing your Future*.
+Not all employers will *expect* you to have lots of `EXPERIENCE` (see section \@ref(experience)) or `PROJECTS` (see section \@ref(projects)) at this stage, but any that you do have will help your application stand out. It doesn't have to be paid experience: Volunteering, getting involved in competitions as a competitor or organiser will help, see more suggestions chapter \@ref(experiencing) on *Experiencing your Future*.
 
 
 ## What is the application process like for the placement program? {#qmyp}
@@ -40,7 +57,7 @@ If you're serious about finding a placement, keep looking for a placement as lon
 
 The University doesn't currently collect data on how many students get return offers, but a placement (or internship) is a bit like a long job interview. If they like you, it is likely you'll receive an offer to return when you graduate. 
 
-Nationally, across the UK, according to the Institute for Student Employers ([ise.org.uk](https://ise.org.uk)) around 50% of students go back to their placement for graduate position. 
+According to the Institute for Student Employers ([ise.org.uk](https://ise.org.uk)), across the UK around 50% of students go back to their placement employer for a graduate role.
 
 ## Is it possible to land a placement without any prior experience?
 
@@ -54,9 +71,9 @@ Pay varies by sector, location and role, anything from minimum wage upwards, see
 
 Your University can *help* you but ultimately finding a job is your responsbility, not the University see \@ref(responsibility).
 
-Talk to your peers, make use of PASS, your network (see section \@ref(weakties)) go to careers fairs, put yourself out there, see Jonathan's story \@ref(jonathan).
+Talk to your peers, make use of PASS, your network (see section \@ref(weakties)) go to careers fairs, put yourself out there, see Jonathan's story in chapter \@ref(jonathan).
 
-Speak to your employability lead(s), placement tutor(s) and careers service. If you're a Manchester student, keep an eye on the Wednesday Waggle. [waggle.cs.manchester.ac.uk]()
+Speak to your employability lead(s), placement tutor(s) and careers service. If you're a Manchester student, keep an eye on the Wednesday Waggle, see [waggle.cs.manchester.ac.uk](https://waggle.cs.manchester.ac.uk/)
 
 ## What is the pay for the meta internship? 
 
@@ -80,6 +97,7 @@ There are lots of opportunities out there, but there is lots of competition too.
 * Underestimating what is involved in findind and securing a job you like
 * Not doing enough applications, optimising _quality_ at the expense of quantity
 * Doing too many applications, optimising _quantity_ at the expense of quality
+* Balancing job applications with studies and everything else in your life, see sections \@ref(qbalance) and \@ref(dj04)
 
 That said, if you're serious about finding a placement, you will be able to get one. Lots of students from Manchester do, in Computer Science over one hundred students get placements every year.
 
@@ -137,6 +155,8 @@ Many employers drive a hard bargain and will try to pay you the minimum they can
 
 So, know your value (see section \@ref(undersell)) and prepare to negotiate. Learn how to negotiate better, see for example: [How To Negotiate Salary After a Job Offer](https://www.indeed.com/career-advice/pay-salary/how-to-negotiate-salary)
 
+In the UK, legislation will require that employers to disclose salaries in job adverts [@showmethemoney]. 
+
 
 ## If you get an offer early on, should you hold out for a better company? How long do you have to accept it?
 
@@ -164,13 +184,19 @@ Any preparation you do is likely to
 
 See \@ref(qvid)
 
-## What makes an Intership or placement stand out on a CV or in an interview {#qstand}
+## What makes internship or placement stand out on a CV or in an interview {#qstand}
 
-ANY internship or placement that you've done before you graduate will make your application stand out when you're applying for graduate jobs or graduate schemes when you finish your degree.
+ANY internship or placement that you've done before you graduate will make your application stand out when you're applying for graduate jobs or graduate schemes when you finish your degree. When describing it on your CV, try to spell out the `C.A.R.E.`
+
+* `C`ontext
+* `A`ction
+* `R`esults
+* `E`vidence 
+
+See section \@ref(care)
 
 
 ## What was the most useful thing to have during the application proces? 
-
 
 That's going to depend on where you're applying e.g. 
 
@@ -216,11 +242,11 @@ If you are able to share it, you'll be asked to do so in your myPlacement applic
 
 It's tricky, especially in second year when the workload is heavy. 
 
-A good strategy when you are busy is to "ring-fence" some time each week to do job applications and stick to it, see section \@ref(by-quantity) and Amish's story in chapter \@ref(amish).
+A good strategy when you are busy is to schedule and "ring-fence" some protected time each week to do job applications and stick to it, see section \@ref(by-quantity) and Amish's story in chapter \@ref(amish).
 
 ## What is the deadline to change to a degree with IE? {#qdead}
 
-The deadline to transfer onto (or off) Industrial Experience is the end of August.
+The deadline to transfer onto (or off) Industrial Experience is the end of August, see the placement handbook
 
 ## How difficult is it getting back into student mode? {#qback}
 
@@ -237,12 +263,12 @@ One exception to this is Maths students, for some people, getting back into Univ
 
 It can be, you have to start all over again like a fresher. When you return, some of your fellow students will have graduated, but here are lots of students out on placement, so you're not on your own. 
 
-If you find a job in Manchester, see [git.io/manc](https://git.io/manc) that will be less of a problem. See employers based in Manchester listed at [industry-club.cs.manchester.ac.uk/manchester.html](https://industry-club.cs.manchester.ac.uk/manchester.html)
+If you find a job in Manchester, that will be less of a problem. See employers based in Manchester listed at [industry-club.cs.manchester.ac.uk/manchester.html](https://industry-club.cs.manchester.ac.uk/manchester.html)
 
 
 ## Did you write a cover letter? {#qcover}
 
-Its worth writing a covering letter, even if nobody reads it, because if nothing else, it gets your elevator pitch right. The three questions your answer in a covering letter are all likely to come up in an interview anyway, so having thought about and articulated your answers means you're more likely to come across well in an interview.
+It is worth writing a covering letter, even if nobody reads it, because if nothing else, it gets your elevator pitch ready. The three questions your answer in a covering letter are all likely to come up in an interview anyway, so having thought about and articulated your answers means you're more likely to come across well in an interview.
 
 Some employers read covering letters closely, see section \@ref(covering-letters) and [www.careers.manchester.ac.uk/applicationsinterviews/cl/](https://www.careers.manchester.ac.uk/applicationsinterviews/cl/)
 
@@ -480,7 +506,7 @@ Many of my friends are applying for management consultancy jobs, but if the indu
 
 ## How to get something out of overwhelming careers fairs? {#dj09}
  
-I went to a couple of fairs last Michaelmas but found them a bit overwhelming. Is it worth going to this next fair, and if so, how do I get something out of it that’ll be useful? See [ox.ac.uk/careers/what-we-offer/news/dear-jonathan-i-went-to-a-couple-of-fairs-last-michaelmas-but-found-them-a-bit](https://www.ox.ac.uk/careers/what-we-offer/news/dear-jonathan-i-went-to-a-couple-of-fairs-last-michaelmas-but-found-them-a-bit)
+I went to a couple of fairs recently but found them a bit overwhelming. Is it worth going to this next fair, and if so, how do I get something out of it that’ll be useful? See [ox.ac.uk/careers/what-we-offer/news/dear-jonathan-i-went-to-a-couple-of-fairs-last-michaelmas-but-found-them-a-bit](https://www.ox.ac.uk/careers/what-we-offer/news/dear-jonathan-i-went-to-a-couple-of-fairs-last-michaelmas-but-found-them-a-bit)
 
 ## Is it too late to get a job? {#dj10}
 
