@@ -567,7 +567,7 @@ knitr::include_graphics("images/bjarne-stroustrup.jpeg")
 
 Here is a small sample of complaints about recruitment, both from employers and employees. First, on dodgy CVs and résumés:
 
-* “*Is the CV is dead*” [@howtohire]
+* “*Is the CV is dead*” [@howtohire;@cvdead]
 * “*Should you change your name to get a job?*” [@changeyourname;@homophily;@emilyandgreg]
 * “*Can anonymous CVs help beat recruitment discrimination?*” [@anoncv;@kang]
 
@@ -642,7 +642,7 @@ In the UK, it is illegal to employ people without paying them a salary. However,
 
 * Employment rights and pay for interns [gov.uk/employment-rights-for-interns](https://www.gov.uk/employment-rights-for-interns)
 * Targetjobs position on [the law on unpaid internships: know your rights ](https://targetjobs.co.uk/internships/advice/275017-the-law-on-unpaid-internships-know-your-rights)
-* This article on [Why I Regret Doing an Unpaid Internship](https://www.ratemyplacement.co.uk/blog/why-i-regret-doing-an-unpaid-internship/) [@louiseregret]
+* This article on [Why I Regret Doing an Unpaid Internship](https://higherin.com/careers-advice/working-life/regret-unpaid-internship) [@louiseregret]
 * For more horror stories see [google.com/search?q=unpaid+internships](https://www.google.com/search?q=unpaid+internships) [@everystudent]
 
 In science, technology and engineering, unpaid internships are much less common than in other sectors as demand for skilled scientists, technologists, engineers and mathematicians ([STEM](https://en.wikipedia.org/wiki/Science,_technology,_engineering,_and_mathematics)) is generally high. Some employers, particularly startups, may offer company [equity](https://en.wikipedia.org/wiki/Equity_(finance)) (such as shares) as an alternative to a salary - again you should be wary of this. Unless you're very lucky, the chances are those shares will probably be worthless. Although many startups aspire to become [Unicorns](https://en.wikipedia.org/wiki/Unicorn_(finance)), very few do. Like many people, I don't endorse unpaid internships, and I recommend you avoid them completely, see section \@ref(by-salary) and figure \@ref(fig:slavery-fig).
@@ -687,7 +687,7 @@ Likewise, you should make sure you don't undersell yourself. Know your value (fi
 * [glassdoor.co.uk](https://www.glassdoor.co.uk/) has salary information alongside employee reviews of their employers
 * [technical intern salaries in the UK](https://github.com/IgWod/interns-salaries-uk-2018) [@igwod]
 * [graduate salaries in the UK](https://luminate.prospects.ac.uk/graduate-salaries-in-the-uk) [@michaelgrove]
-* [The Highest Paid Internships and Placements in the UK](https://www.ratemyplacement.co.uk/blog/highest-paid-internships-placements-uk/) [@louiseintern]
+* [The Highest Paid Internships and Placements in the UK](https://higherin.com/careers-advice/exploring-options/highest-paid-internships-placements) [@louiseintern]
 
 Salaries in the UK for interns (and graduates) range from [minimum wage](https://www.gov.uk/national-minimum-wage) to £70k and over, with everything in between. So beware of under-selling yourself, know your value, see \@ref(by-salary). Some employers see students as a form of cheap labour that can be exploited because you're not “qualified” until you graduate. I'd think twice before working for such an employer, computing skills are in demand and there are plenty of other employers who will treat you with more respect. 📉
 
