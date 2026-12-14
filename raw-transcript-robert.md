@@ -8,37 +8,36 @@ So and that you actually retired on Friday.
 
 > So yes. Uh well, it actually Sunday technically So, 
 
-can we go back to the beginning? And so, um, You're studying what a levels were you studying? And what how did you come to choose biochemistry as a degree? So I did maths pure statistics uh biology and chemistry a level.
+can we go back to the beginning? And so, um, You're studying what A levels were you studying? And what how did you come to choose biochemistry as a degree? So I did maths pure statistics uh biology and chemistry a level.
 
-Yeah, I've always I always just loved biology. It's one of those subjects that I could just do. I just didn't have to try. I've got A's at O level and a level and revised for neither of them really because I, I could just do I just loved it. Yeah, I went to do biochemistry so partly because it was a mixture of biology.
+> Yeah, I've always I always just loved biology. It's one of those subjects that I could just do. I just didn't have to try. I've got A's at O level and A level and revised for neither of them really because I, I could just do I just loved it. Yeah, I went to do biochemistry so partly because it was a mixture of biology and chemistry is so sort of ignoring physics. You know, is the basis of all life. It's the Machinery. Your cells are just beautiful little assemblies of proteins, made out of, you know, 21 odd Amino acids that would just make these beautiful little molecular machines. 
 
-And chemistry is so sort of ignoring physics. You know, is the basis of all life. It's the Machinery. Your cells are just beautiful little assemblies of proteins, made out of, you know, 21 odd. Amino acids that would just make these beautiful little molecular machines. Yeah. Wushi and it's the same fundamentally across all of life.
+Yeah.
 
-Most definitely fascinating. So was that something that came from teachers at school or is it? Did you have particularly good teachers teaching in biology and chemistry? Or was it? Well, I have to say that my o level chemistry teacher was superb and she was also my mother so it was a bit of Parental influence there.
+> it's the same fundamentally across all of life. 
 
-Well, both my mum and dad were scientists. They were both chemistry teachers but even from an early age, I just loved it. Of, you know fairy stories about children's books. The first two ladybirds though, but I books, I got were insects and other small animals and plants and how they grow.
+Most definitely fascinating. So was that something that came from teachers at school or is it? Did you have particularly good teachers teaching in biology and chemistry? 
 
-Yeah, and I was always one, you know, every time we went out he's collecting sticks leaves poking Corners. You know, I just loved it, just did it all the Curiosity. Yes, young man. I suppose. Yes good. Um, And then I said, once you graduated You're making decisions about, you know, you've got to University, you've done your degree.
+> Well, I have to say that my O level chemistry teacher was superb and she was also my mother 
 
-And they agree. You wish to design your bestie was that always on the cards or was it? This isn't you made after doing the degree. I from, as long ago, as I can remember, I wanted to be a scientist, right? And PhD was the obvious route to that started.
+So it was a bit of parental influence there?
 
-A PhD in molecular biology, Lester. Yeah. Looking at the To find repressor protein, how it bounds the DNA in the in E coli which was NMR and, you know, straightforward molecular biology of the time, six months into that my site went. Yeah. Doing wet. Biology is a bit problematic when you can't see.
+> Well, both my mum and dad were scientists. They were both chemistry teachers but even from an early age, I just loved it. Of, you know fairy stories about children's books. The first two ladybirds though, but I books, I got were insects and other small animals and plants and how they grow. Yeah, and I was always one, you know, every time we went out he's collecting sticks leaves poking corners. You know, I just loved it, just did it all the Curiosity. Yes, young man. I suppose. 
 
-Yes. And computers were the obvious thing to do. Yeah, at that point, if you couldn't see Are you using? What was, what kind of competition were you using in the lab were you using? Was there and computational? Because I think in their wet lab, it was all just doing.
+Yes good. Um, And then I said, once you graduated You're making decisions about, you know, you've go to University, you've done your degree. You wish to design your PhD was that always on the cards or was it? This isn't you made after doing the degree. 
 
-My chemistry course, is a Bristol. In my undergraduate degree, we used to computer once to do some plotting of data. And that was it. They had Bristol Jessica, as I was leaving, Mr. Just got hold of an Evelyn's and Sutherland. Uh, protein, prediction voting structure manipulating computer. Yeah, where you try and fit protein sequences to Contour maps of electron, density, and proteins to try and work out.
 
-What the structure was. This is pretty radical. Yeah, up until that point buying counters with the computers have been
+> I from, as long ago, as I can remember, I wanted to be a scientist, right? And PhD was the obvious route to that. Started a  PhD in molecular biology in  Leicester. Yeah. Looking at the trytophan repressor protein, how it binds the DNA in the in E coli which was NMR and, you know, straightforward molecular biology of the time, six months into that my sight went. Yeah. Doing wet biology is a bit problematic when you can't see.
 
-Schools Commodore pet, racial, which my mum had brought home for from school, right? So, look at that kind of thing. To look after a one small computer, the one school computer After that, though the the next company trying that was sort of As with a lot of people of my generation was the BBC microcomputer, and there was one in the lab where I was doing like PhD and after my site was going, I got hold of a screen reader, my mum and dad bought four, it happened and could get them on a, on a beater micro or a pet.
+Yes. And computers were the obvious thing to do. Yeah, at that point, if you couldn't see Are you using? What was, what kind of computation were you using in the lab were you using? Was there and computational? Because I think in their wet lab, it was all just doing.
 
-No, an external bit of software, right? You had to plug in a speech synthesiser, right? And one of the people in the lab knew quite a lot about computers, and it was someone called Richard Reese, right, who you might remember, who was high up in the teaching? Hierarching, this University?
+> My chemistry course, is a Bristol. In my undergraduate degree, we used to computer once to do some plotting of data. And that was it. They had Bristol Jessica, as I was leaving, Mr. Just got hold of an Evelyn's and Sutherland. Uh, protein, prediction voting structure manipulating computer. Yeah, where you try and fit protein sequences to Contour maps of electron, density, and proteins to try and work out what the structure was. This is pretty radical. Yeah, up until that point buying counters with the computers have been Schools Commodore PET, racial, which my mum had brought home for from school, right? So, look at that kind of thing. To look after a one small computer, the one school computer After that, though the the next company trying that was sort of As with a lot of people of my generation was the BBC microcomputer, and there was one in the lab where I was doing like PhD and after my site was going, I got hold of a screen reader, my mum and dad bought four, it happened and could get them on a, on a BBC micro or a C(Commodore) pet. No, an external bit of software, right? You had to plug in a speech synthesiser, right? And one of the people in the lab knew quite a lot about computers, and it was someone called Richard Reece, right, who you might remember, who was high up in the teaching? Hierarchy this University?
 
-Oh, right? A few years ago, right? And was the only person in the University, he knew me when I could see right where it was waiting. Fairly, uh, So I played with the BBC micro computer just to sort of learn how to do it. But then so this is uh obviously a tall, not just a tool of curiosity, but this is then an essential well it's a way, it's a mean to an end because I think up until up until computers came around and we're talking to six students.
+Oh, right? A few years ago, right? 
 
-Yeah, blind people did piano tuning. Working for the rnib. Sociotherapy. Um, so let's be a solicitor. And that was about it otherwise, and it's still true today that 75 of Brushes of blind. People of employable age are unemployed, right? Which is still pretty shocking. But computers. No matter how unaccessible they were at the time.
+> And was the only person in the University, he knew me when I could see right where it was waiting. Fairly, uh, So I played with the BBC micro computer just to sort of learn how to do it. But then so this is uh obviously just a tool of curiosity, but this is then an essential well it's a way, it's a mean to an end because I think up until computers came around and we're talking to six students. Yeah, blind people did piano tuning. Working for the RNIB. Sociotherapy. Um, so let's be a solicitor. And that was about it otherwise, and it's still true today that 75 of Brushes of blind. People of employable age are unemployed, right? Which is still pretty shocking. But computers, no matter how inaccessible they were at the time, offered people a route to do something with their brains. 
 
-Offered people a route to do something with their brains? Yeah. Yeah. And I was taught how to program in COBOL. Yeah. At the rnib. Vocational College, in Loughborough by someone who had been Programmer in the 16s a blind person. Yeah. Who could read Punch Cards with his fingers, right?
+Yeah. Yeah. And I was taught how to program in COBOL. Yeah. At the RNIB Vocational College, in Loughborough by someone who had been Programmer in the 16s a blind person. Yeah. Who could read Punch Cards with his fingers, right?
 
 And uh, read the screen with something called the Opticon, which is a little camera, you moved over the screen and it turned it into a tactile display a vibrating pins, right? So you sort of read the text? Yeah, with your hand running a camera over the screen now, right?
 
@@ -54,9 +53,9 @@ Um, some stats, yes, stats modelling. Lots of differential equations and all tha
 
 You have a mathematic ability, hadn't changed, but my ability to operationalise. It had changed fundamentally, which comes down to not being able to scribble on a bit of paper. Yeah. And Alistair Edwards York was my sort of personal tutor there partly because he was on the Master's course on the Master's course in, uh, York and he worked in accessibility, so, they sort of coupled it back with me.
 
-And I was talking to him about this and he said, We could probably do something interesting there. Yeah. So he set up uh your Masters project for me which was great. And, uh, it was basically turning latex into synthetic speech so you can read out equations and there's lots of really interesting things going on with how How do you can present?
+And I was talking to him about this and he said, We could probably do something interesting there. Yeah. So he set up uh your Masters project for me which was great. And, uh, it was basically turning LaTeX into synthetic speech so you can read out equations and there's lots of really interesting things going on with how How do you can present complex dense complex information, like, algebra in speech so that it becomes cognitively manageable. So, I did my PhD on that directly, if I remember the same supervised Alistar and then that PhD led to a big EU project, which employed me for a post-doc, which was even better because I had a job.
 
-Complex dense complex information, like, algebra in speech so that it becomes cognitively manageable. So, I did my PhD on that directly, if I remember the same supervised with Aston with Alistar and then that PhD led to a big EU project, which employed me for a post-doc, right? Which was even better because I had a job.
+Right
 
 I came to the end of that and I needed a job and I was applying away and getting you know, getting nowhere. I always have a suspicion that you have been quite open about the fact I couldn't see just many people, but Application. Yeah, but I wandered into uh, the common route staff, common route, but York, and my mate, Andy dearden, who was doing a PhD was reading new scientists and he said, yes to do biology, didn't you?
 
@@ -233,13 +232,15 @@ In your interpretation of the policy. Yeah. Yeah. Okay. Which are typically so b
 Um, we'll be sorry to see you leave obviously. So I know we're having a celebration next week uh but I'll be hanging around you'll be hanging around as uh Emeritus telling everybody. It was actually my day. Time a pleasure. Duncan, thanks.
 
 
-# Just a minute
+## Link text
 
-Your attention. Thank you. Um, as I said earlier, we're not ourselves very seriously today and we're marking this occasion where the panel game has called, just a minute. So, our speakers will be talking for 60 seconds, on a subject of my choosing Ladies and gentlemen, welcome to just a minute.
 
-Thank you. Thank you. Okay. And is the minute Wars, Fades. That was seamless when I practised it. Sue, just a minute.
 
-As the minute Waltz Fades away. Once more, it's my huge pleasure to welcome our many listeners. Not only in this country, but from around the world, And welcome to the program. This week, our 12 ish Talented. An articulate players of the game, who will introduce shortly. Please welcome all 12 of them.
+## Just a minute
+
+We're not ourselves very seriously today and we're marking this occasion where the panel game has called, just a minute. So, our speakers will be talking for 60 seconds, on a subject of my choosing Ladies and gentlemen, welcome to just a minute.
+
+As the minute Waltz Fades away. Once more, it's my huge pleasure to welcome our many listeners. Not only in this country, but from around the world, And welcome to the program. This week, our 12-ish talented and articulate players of the game, who will introduce shortly. Please welcome all 12 of them. (Applause)
 
 As usual on this show, I'm going to ask them to speak. If they can on a subject I will choose. Now in the London version of this game. They have to do this without hesitation repetition or deviation. And the Manchester version of this game, they're all going to be talking about the same subject for 60 seconds and that subject is Robert Stevens.
 
@@ -247,29 +248,25 @@ They can't challenge each other about their hesitation deviation repetition, whi
 
 Choose your challenges wisely. Uh, we're not keeping the score, but if you've got any scores to settle with any of these people, This is your chance. 
 
-# Andrew Stewart 
+## Andrew Stewart 
 
-So we're going to start the game. With, um, Andrew Stewart. So for those of you don't know, Andrew Stewart is a current header department and it was his job to take over when Robert's reign of terror.
+So we're going to start the game. With, um, Andrew Stewart. So for those of you don't know, Andrew Stewart is a current head of department and it was his job to take over when Robert's reign of terror, As he likes to call it,  finished. For those who don't know, Robert his leadership style is Machiavellian. He believes that it's better to be feared than loved. And it's been really Andrew's job to map up all the broken pieces after Robert's gone.
 
-As he likes to call it finished the reign of terror. For those who don't know, Robert his his leadership style is Machiavellian. He He believes that it's better to be feared than loved. And it's been really Andrew's job, uh, to map up all the broken pieces after Robert's gone.
+Anyway? Your subject is Robert Stevens your time your time starts. Now, okay. 
 
-So, You can't change the chair. Anyway now so uh Andrew um, And get my stopwatch ready? Your subject is Robert Stevens. Wait a second, okay. It takes me a few seconds to get up and there will be noises okay oh sorry. Okay, time your time starts. Now, okay. Robert When I was signing your Robert, when I was signing your card, I knew, just just my personal heartfelt, the messages were that had been written by others.
-
-This suggests one of two things to me either you have become and achieved a mother Teresa level of respect amongst all your friends and colleagues. You know so much gossip and dirt. I've heard so many people that were all absolutely desperate to stay in your good books. As the second is true, then the amount of hyperbole and different shanty.
-
-By each of your colleagues lightly corresponds to the amount of Gossip that you have on each of them. So now Lou Robert you're clearly one of the greatest human beings that has ever walked on this Earth and I will forever remain your most humble servant.
-
+> Robert When I was signing your Robert, when I was signing your card, I knew, just just my personal heartfelt, the messages were that had been written by others. This suggests one of two things to me either you have become and achieved a mother Teresa level of respect amongst all your friends and colleagues. You know so much gossip and dirt. I've heard so many people that were all absolutely desperate to stay in your good books. As the second is true, then the amount of hyperbole and different shanty by each of your colleagues lightly corresponds to the amount of Gossip that you have on each of them. So now Lou Robert you're clearly one of the greatest human beings that has ever walked on this Earth and I will forever remain your most humble servant.
 
 
 Um, I should explain the rules of the game for people who don't listen to radio for. I understand, you know, we're an inclusive and diverse uh department and we don't want to discriminate people against people who don't listen to Radio 4. The way this game. Apparently, there are people who don't listen to Radio 4 panel games, uh, some of them are in this room.
 
-So we have to explain the rules of the game, a little bit. Um, you do get your 60 seconds as I said and I will blow the whistle when the 60 seconds are up. So our next Not only price. Now money price was the executive assistant to Robert during his reign of terror.
+So we have to explain the rules of the game, a little bit. You do get your 60 seconds as I said and I will blow the whistle when the 60 seconds are up. 
 
-That the terror was really twofold because Not only was there. The terror of the Machiavellian leadership. There was there was brexit uh there was covid there was extensive faculty restructuring. Um, and well that was all against the background of trump version one just to add a nice little touch there.
+
+## Melanie Price
+
+So our next panelist is Melanie Price. Now Melanie price was the executive assistant to Robert during his reign of terror. That the terror was really twofold because Not only was there. The terror of the Machiavellian leadership. There was there was brexit uh there was covid there was extensive faculty restructuring. Um, and well that was all against the background of trump version one just to add a nice little touch there.
 
 So uh, Melanie price is actually the reason that we're all still here because if she wasn't the good ship Kilburn would have sunk a long time ago with Captain Stevens and all the rest of us, on board the ship. So Melanie, Your subject is Robert Stevens? I need to start my timer, but yeah, your time starts well.
-
-# Melanie 
 
 Okay. I started working as Robert's PA during the covid era. There were strange times indeed for all of us. I knew Robert from our time working for lovely Carol, but not too. Well, our working relationship was all by Zoom and email for the first year or so, however, we bonded like cheese and wine and needless to say I'm extremely fond of him, some observations about Robert.
 
@@ -277,7 +274,7 @@ He never gets angry. He has a wicked sense of humour and is extremely patient wh
 
 I mean, she's probably my favourite P&DR feedback ever Rightly he seems to deny somebody's over and wears his shorts until his knees are too cold to carry on one year. We nearly made it to October. Rabbit. You're a legend and a fantastic human. It was a pleasure working for you and I wish you a very happy cheese filled retirement.
 
-# Sarah Mulholland
+## Sarah Mulholland
 
 I'm gonna sit down because I'm getting too old to stand up for long periods of time. And our next uh, panelist is uh, Sarah Mulholland who Served as head of school operations, and Robert referred to people in you were based in the engineering building weren't you along with our next, guest Alice.
 
@@ -293,7 +290,7 @@ Um, and highly emotionally intelligent. Robert, always always knew whenever when
 
 But no more of those stressful days for you. Robert. Thank you.
 
-# Alice Larkin 
+## Alice Larkin 
 
 Our next speaker is um Alice Larkin who is Professor of climate science and climate policy, energy policy that was it, energy policy, uh you're probably thinking what does that got to do with Robert? Well, Alice was actually serving as head of the newly formed School of Engineering, uh, which meant that she was actually Robert's line manager during those, uh, Um, Alice your subject is Robert Stevens your time starts now.
 
@@ -309,7 +306,7 @@ Perhaps, I I think we had to take a second here and be very impressed that these
 
 But our next three speakers are here because Uh, they've been colleagues of Roberts for a long time and they were actually the three people sat right next to me. Now who served on the interview panel, 29 years ago in this building to employ Robert as a postdoc handsome young man called Robert Stevens arrived fresh from his PhD in York and met these three young people.
 
-Well, they were young men anyway uh, for a job interview. So we're going to start with our first. Uh, honest is Uh, Professor Norman Payton. Norman your subject is Robert Stevens your time starts now So, uh, so because we were invited to speak on the kind of being on a Robert's interview panel.
+Well, they were young men anyway uh, for a job interview. So we're going to start with our first Professor Norman Paton. Norman your subject is Robert Stevens your time starts now So, uh, so because we were invited to speak on the kind of being on a Robert's interview panel.
 
 I thought this was an opportunity to say something about that interview.
 
@@ -426,3 +423,102 @@ For this bash. And do have a lovely time. Thank you very much.
 Uh, we have a small token of our appreciation, um, which is in this bag here. Um, I'm sure maybe I, should I give this to you, or should I hand it to Mary Rose? I'll give it to you. Well, it's It's a Pandora's box of all kinds of fantastic and amazing things.
 
 So um we hope you enjoy them. Including money and cheese. Yeah. So it's just a small bag of uh well thank you big things. Thank you, Robert. Thank you.
+
+
+# Just a minute 
+
+Perhaps, I I think we had to take a second here and be very impressed that these speeches are all exactly within 60 seconds. But I I think we're moving on to the stage in the game where there might be some challenges. Um don't forget, you do have challenges, you can stop and uh stop the speakers.
+
+But our next three speakers are here because Uh, they've been colleagues of Roberts for a long time and they were actually the three people sat right next to me. Now who served on the interview panel, 29 years ago in this building to employ Robert as a postdoc handsome young man called Robert Stevens arrived fresh from his PhD in York and met these three young people.
+
+Well, they were young men anyway uh, for a job interview. So we're going to start with our first. Uh, honest is Uh, Professor Norman Payton. Norman your subject is Robert Stevens your time starts now So, uh, so because we were invited to speak on the kind of being on a Robert's interview panel.
+
+I thought this was an opportunity to say something about that interview.
+
+Actually, unfortunately, I cannot remember the interview. So however, I did collect Robert from the precinct centre ahead of the interview and I do remember that he was waiting a distinctive hat. Hi. So wait. So the model of the tail here, here, maybe that it doesn't matter what you say an interview as long as you've gone, distinctive headgear.
+
+So my observation from working with Robert, is that his memory works quite differently from mine? I need everything written down. Where does Robert tends? Just to remember things? So Robert. And I have had one-to-one interviews in which I've written things on the Whiteboard, which is obviously inaccessible to Robert entirely, from my own benefit and by the end of the meeting, he will still just remember everything that was said.
+
+So for most of you, if you reflect back on this meeting in future, I predict that you will remember my hat and nothing that I've said.
+
+So I get our next panelist is uh Carol needs no introduction. Really you are also serving on the interview panel as well. So Cal Professor Carroll. You are your subject is Robert Stevens your time starts now. Thank you. Bow hat. What larks? Boss. Post doctor boss to tyrannical challenge.
+
+Anyway, it was bizarre. Got my time back. So post doctor tyrannical boss in 21 years how we laughed at that, it's the jollies schmoozing dinners, that pop into my mind, the Singapore Raffles. Tiffin that was offset by being put up in the YMCA by the British Council the staff.
+
+So insistent that I was his wife that I should share his room. Mrs. Stevens, when he was doing his made to measure suit fitting. Boozy dinners are branding the overthrow of our enemies. Many ontologists subversive groovy ideas sketched, on napkins. That people were surprisingly took seriously the modules and capulets the seven, deadly sins of bioinformatics many projects, including my grid.
+
+Some of the people here are still in recovery from that. I'm proud that over half of my top 20 papers, Google Scholar are with Robert, uh, of nearly 8, 000 citations, and Robert. What do points mean? It's all been rather Splendid.
+
+Thank you, Carol. Uh, the next guest is, uh, Andover and Professor, Andrew brass. Andy was again, the third person on that, uh, interview panel, Andy your time, your time, your subject is Robert Stevens, your time Source. Now, Journey has been from a postdoc to a head of school and I think we helped two lessons to learn from that one is just be nice to people because you have no idea at what point they're becoming your new tarential boss.
+
+And so him becoming head of school isn't the complete reason that I actually led to a completely different faculty? Then to reflect upon sort of the rather Brave and foolhardy experiment of asking or allowing a smart ontologist and logician, that was in the cervic wit and a CBA mindset.
+
+And think about CBL, that's really important to take on such a critical leadership role. And I think all of us have, what does CBA mean can't be asked I wouldn't reduce it to it then. So I think all of us have got memories of some of classic emails we've had from Robert and I think my favourite iPad is one where I think it was something from faculty about how we were all going to have to do more with less.
+
+And I think the email was something along the lines of That is all. And the amount of semantic content. In those six words was amazing, so whether it's guiding CSO? Well, through such a massively difficult time, or in nudging and corralling. Um, Deans. I think just a really wonderful example of just what generally authentic and slightly left field.
+
+Leadership can look like
+
+Thank you, Andy. Uh, next speaker is Sean beckoffer, Sean. You were joined a postdoc. A similar time to Robert. I guess. I think he was roughly in the night in the 90s. Uh, so, uh, Robert Stevens, your time starts now. All right. So I've worked a little bit in various roles since he came to Manchester uh research project is Ras.
+
+We've shared teaching and more. Recently, we attempted to herd this ship of unruly cats through some rather choppy Waters. But and in that time, I've learnt lots of things about anthology development and perhaps more than I'd ever want to know about cheese, potato varieties British history and some of the more obscure corners of the Radio 4 schedules.
+
+But there's always been a real sense of fun and enjoyment working with Robert, even in the kind of really, really dark times. Um, he's one of the calmest most unflappable people I've ever worked with and he has a refreshingly small eagle, which is not something that one can always say about senior academics.
+
+So, Duncan said, I said nothing too sentimental, but I'm gonna quote a people's lyric because I know Roberts loved from The Beatles and it's and in the end, the love you take is equal to the love, you make. And I think the number of people gathered today is Testament to the love that Robert has made in his time here.
+
+And I, then realised talking about Robert love making is probably not really. To finish up. Finish up Robert. Kbo.
+
+Uh, our next speaker is Helen Parkinson, who is the European biophomatics Institute in Cambridge and is literally just got off the train out of the taxi. Congratulations on making it here. Your connection with Robert is ontological. Uh and continues to be, I think so. I'm going to say uh Helen Parkinson your your subject is Robert Stevens your time starts.
+
+Now I'm sort of wishing I prepared a bit better at this point. People have got notes. Um Robert it is lovely to see you. I met Robert in 2001 because valwood was sick on Brasso and Robert was on the other side and went what's just happened? And I was like, yeah, it's bad.
+
+And Robert hasn't been my head of school. Robert's been my friend, been my collaborator and actually the voice of reason and has been kind and generous and tactfully pointed out when I've been wrong about many, many things, When he was made head of school, he very kindly sent me the pack because I'd also been made of head of something that had cluster in the name and cluster was in the name for a reason because it was all a bit painful and Robert talked to me through all that, including querying the word cluster.
+
+Kindly sent me all these materials from the head of school training. He said, you might want to read this, you might find it helpful. He was there when we in our worst times, he was there in our best times. He was there for some truly outstanding travel experiences. Getting to Bar Harbour Maine.
+
+Together was a bit of an adventure. We taught in Portugal together. Several times where the hotel was terrible. The orange juice was terrible but the food was really really good. If you remember, Robert, and the students were super smart. I've enjoyed his voice of reason. Um, I'm an ontologist among other things.
+
+Ontologists say horribly picky. And terribly pedantic, but Robert was always the calmest and most sensible person in any of those rooms including where Michael ashburner was standing on a chair shouting which Uh, which you some of you may remember. Um, so 10 seconds. I thought I'd gone over. I often do so Robert.
+
+Here's a delight to be here and see you. I have missed seeing you in person. That's been a really long time and not just has changed quite a lot. Had to get Cab from the station. Also Duncan said, I had to So much Robert for being my friend and my collaborator and the voice of reason.
+
+And for being you because all of the emails are delighted and I have to say the references to people that say The head of school, this person's fantastic. You should just hire them boys. Always always resulted in a hire and a fantastic person. Thank you. Thank you, Helen.
+
+Next speaker is jealous and yeah. Liz like me is a one of the PHD. Would you have any other PhD students? Yes. Excellent. Oh, yes. Good. There they are. Yes, they are. There's one PhD student who I, uh, Paul Fischer who it can't make it today. So, he sends his apologies, he will write you an email.
+
+It was, uh, to do with a uh, the train falling over in finsbury Park or something sounded. Very Ah, yes. Uh, we'll figure it out. Um, so yellies. Your subject is Robert Stevens, your time Starts Now. Okay, thank you. I think I'm representing PhD students overwards. So I want to start to say, thank you, Robert on behalf of all your PhD students.
+
+I met Robert in 2000 which I counted 25 years ago. Long time ago, I was looking for a master thesis. I talked to Carol, she said you should speak to Robert about tables so thank you. I got interested in reading tables in audio. I don't know how he did it but he got me into it and I'm still doing research related to that.
+
+Then Robert became my PhD supervisor. We had as you know with PhD students you have many meetings long meetings and he used to say oh very interesting very interesting and he made me feel very good. Thank you very much. I know I was so boring. I think you made us really feel good.
+
+So, thank you. And then when I finished my PhD, I got married and he came to my big fat superior wedding in Cyprus. Uh, he was a country shock to him, I think. And Carol was there he was a big culture shock to them, but it was really good to have them there.
+
+Thank you very much. Thank you Robert. I just want to say thank you all behalf of your PhD students. Thank you.
+
+Uh our next speaker is Phil Lord from Newcastle University. You were a postdoc employee working with Robert. Uh, you wrote some of those payco wrote. Some of those papers that have been very highly cited in including one on the semantic similarity. So Phil Ward, your subject is Robert Stevens, your time starts now.
+
+Uh it's difficult going near the end uh because some people have stolen some of my my buzzwords already. Sean back off where I'm looking at you. Uh, so early in my timer, Manchester me and Robert were due to give a practical workshop on the other side of the world.
+
+And the day before we were due to fly out, everything broke, it wasn't actually my fault. It was somebody else's, but it all went wrong. And I was starting to panic and Robert just took me to one side and said, calm down, it'll all be fine. And it was and it's something this I've tried to copy this unflappability that he has ever since.
+
+And it's one great thing that I've learnt from Robert. I've learnt many, many other things from Robert as well but I'm not going to tell you about these because they were all rude and tasteless.
+
+Um, last but not least. Uh, Simon who is another professor in this department. Uh, Again, with Robert from the early days, back in well, 2000. I think it was. Was it even earlier? Like, pretty much when you got here doing work on accessibility I'm still doing that kind of stuff now.
+
+So, um, Sign in your subject, you are last guest. So Simon, you are subject. Your subject is Robert Stevens, your time starts now. Well, I'm bloody annoyed because I did what I was supposed to do which was have some really embarrassings and taste of stories from Robert, which I've written down in this book.
+
+And now, I'm told, I'm not supposed to have this Boris embarrassing tasteless toy. I'm supposed to be supposed to be a living. The points of these embarrassing and taste of stories was that, um, from the first time I met Robert, I knew he was if you like one of us that he was one of, you know, he was one of the academics.
+
+He was one of us. I felt really Strongly in my PhD supervision with him. And with Carol overt, I was looked after and that, um, he wouldn't let me go wrong. Even down to deciphering carols, many, many screeds of red, Corrections all over my all over my work. From telling me what I should be doing when it comes to gardening.
+
+When telling me what I should be doing when it comes to abstracts. I remember times when we all went down to, uh, to kind of write our first paper, which was really Robert and Kell's first paper. And I just pretended, uh, Um, up to the department and really after he's retired, he's still going to be one of us as far as I know, whatever that means, you're still one of us.
+
+Robert and you can't get away from it.
+
+So uh thank you. Thank you all our speakers. It really only remains for me to say um thanks to uh, delightful and very clever players of this game. You're kept exactly within your time and I never ignored when a stopwatch went over a minute. Um, we thank in Mesata who created this game.
+
+If you want to go and see what this is all about, you're started thinking, what the hell is this? All about just search for uh just a minute wherever you get your podcast or you can listen on BBC, sounds Thank you very much uh tune in the next time we play.
+
+Just a minute.
