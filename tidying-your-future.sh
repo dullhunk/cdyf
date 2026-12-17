@@ -194,6 +194,9 @@ echo "replaced afruli.html "
 find . -name "*.html" -exec sed -I '' 's/todd.html/todd/g' {} +
 echo "replaced todd.html "
 
+find . -name "*.html" -exec sed -I '' 's/robert.html/robert/g' {} +
+echo "replaced robert.html "
+
 # find . -name "*.html" -exec sed -I '' 's/umsu.html/umsu/g' {} +
 # echo "replaced umsu.html "
 
