@@ -1,28 +1,41 @@
 # Robert's Story {#robert}
 
-Meet Robert Stevens figure \@ref(fig:robert-fig), after 29 years of service and leadership at the University of Manchester, he retired in 2025 when this interview took place.
+Meet Robert Stevens figure \@ref(fig:robert-fig), after 29 years of service and leadership at the University of Manchester, he retired in 2025. We marked the occation with two things:
+
+1. This interview with Robert, seection \@ref(roberts-story)
+1. Recording of a special episode of _Just a Minute_ see section \@ref(justaminute)
+
+The transcript of this episode below has been generated using speech to text software, then edited by humans, see disclaimer in section \@ref(rdisclaimer)
 
 
 ```{r robert-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionrobert)"}
 knitr::include_graphics("images/wikirds.jpg")
 ```
-(ref:captionrobert) Robert Stevens is an Emeritus Professor of Computer Science at the University of Manchester. CC BY-SA portrait of Robert Stevens by Sean Bechhofer on Wikimedia Commons [w.wiki/3Gzxe](https://w.wiki/3Gzxe) adapted using the Wikipedia App.
+(ref:captionrobert) [Robert Stevens](https://en.wikipedia.org/wiki/Robert_Stevens_(scientist)) is an [Emeritus](https://en.wikipedia.org/wiki/Emeritus) Professor of Computer Science at the University of Manchester. CC BY-SA portrait of Robert Stevens by Sean Bechhofer on Wikimedia Commons [w.wiki/3Gzxe](https://w.wiki/3Gzxe) adapted using the Wikipedia App. 😎
+
+(ref:podcastblurb)
+
+
+```{r, eval=knitr::is_html_output(excludes = "epub"), results='asis', echo=FALSE}
+cat('<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/7kHtzEQEY14gyI0v7Qaphg" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>')
+```
+
 
 
 ## What's Your Story Robert? {#roberts-story}
 
 So welcome Robert, thank you for coming on the show. Let's start with well, can you say a little bit about who you are and how you came to be here. 
 
-> Well I'm Robert Stevens a long long time ago, 1983 to 1986 my first degree was in biochemistry and for some reasons, we'll come on to, I ended up in computer science, then postdocs and a lectureship through senior lecturer, Reader, Professor and then head of Department and then returning to be just another member of staff. And then retirement  that's the timeline 
+> Well I'm Robert Stevens a long long time ago, 1983 to 1986 my first degree was in biochemistry and for some reasons, we'll come on to, I ended up in computer science, then [postdocs](https://en.wikipedia.org/wiki/Postdoctoral_researcher) and a lectureship through Senior Lecturer, [Reader](https://en.wikipedia.org/wiki/Reader_(academic_rank)), Professor and then head of Department and then returning to be just another member of staff. And then retirement  that's the timeline 
 
-So and that you actually retired on Friday.
+So you actually retired on Friday.
 
 > So yes. Uh well, it actually Sunday technically So, 
 
 Can we go back to the beginning? You're studying, what A levels were you studying? And what how did you come to choose biochemistry as a degree? 
 
 
-> So I did maths pure statistics,  biology and chemistry A level. I've always I always just loved biology. It's one of those subjects that I could just do. I just didn't have to try. I've got A's at O level and A level and revised for neither of them really because I, I could just do I just loved it. Yeah, I went to do biochemistry so partly because it was a mixture of biology and chemistry is so sort of ignoring physics. You know, is the basis of all life. It's the Machinery. Your cells are just beautiful little assemblies of proteins, made out of, you know, 21 odd Amino acids that would just make these beautiful little molecular machines. 
+> So I did maths (pure & statistics),  biology and chemistry A level. I've always I always just loved biology. It's one of those subjects that I could just do. I just didn't have to try. I've got A's at [O level](https://en.wikipedia.org/wiki/GCE_Ordinary_Level_(United_Kingdom)) and [A level](https://en.wikipedia.org/wiki/A-level) and revised for neither of them really because I, I could just do I just loved it. Yeah, I went to do biochemistry so partly because it was a mixture of biology and chemistry is so sort of ignoring physics. You know, is the basis of all life. It's the Machinery. Your cells are just beautiful little assemblies of proteins, made out of, you know, 21 odd Amino acids that would just make these beautiful little molecular machines. 
 
 Yeah.
 
@@ -30,40 +43,59 @@ Yeah.
 
 Most definitely fascinating. So was that something that came from teachers at school or is it? Did you have particularly good teachers teaching in biology and chemistry? 
 
-> Well, I have to say that my O level chemistry teacher was superb and she was also my mother! 
+> Well, I have to say that my O level chemistry teacher was superb and she was also my mother! (Margaret Stevens) [@fhkb]
 
 So it was a bit of parental influence there?
 
-> Well, both my mum and dad were scientists. They were both chemistry teachers but even from an early age, I just loved it. Of, you know fairy stories about children's books. The first two ladybirds though, but I books, I got were insects and other small animals and plants and how they grow. Yeah, and I was always one, you know, every time we went out he's collecting sticks leaves poking corners. You know, I just loved it, just did it all the Curiosity. Yes, young man. I suppose. 
+> Well, both my mum and dad were scientists. They were both chemistry teachers but even from an early age, I just loved it. Of, you know fairy stories about children's books. The first two [ladybird books](https://en.wikipedia.org/wiki/Ladybird_Books), I got were insects and other small animals and plants and how they grow. Yeah, and I was always one, you know, every time we went out he's collecting sticks leaves poking corners. You know, I just loved it, just did it all the Curiosity. Yes, young man. I suppose. 
 
 Yes good. Um, And then I said, once you graduated you're making decisions about, you know, you've go to University, you've done your degree. You wish to design your PhD was that always on the cards or was it? This isn't you made after doing the degree. 
 
 
-> I from, as long ago, as I can remember, I wanted to be a scientist, right? And PhD was the obvious route to that. Started a  PhD in molecular biology in  Leicester. Yeah. Looking at the [tryptophan repressor](https://en.wikipedia.org/wiki/Tryptophan_repressor) protein, how it binds the DNA in the in E coli which was NMR and, you know, straightforward molecular biology of the time, six months into that my sight went. Yeah. Doing wet biology is a bit problematic when you can't see.
+> I from, as long ago, as I can remember, I wanted to be a scientist, right? And PhD was the obvious route to that. Started a  PhD in [molecular biology](https://en.wikipedia.org/wiki/Molecular_biology) in the [University of  Leicester](https://en.wikipedia.org/wiki/University_of_Leicester). Yeah. Looking at the [tryptophan repressor](https://en.wikipedia.org/wiki/Tryptophan_repressor) protein (see figure \@ref(fig:trp-fig)), how it binds the DNA in the in _[E coli](https://en.wikipedia.org/wiki/Escherichia_coli)_ which was [NMR](https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance) and, you know, straightforward molecular biology of the time, six months into that my sight went. Yeah. **Doing [wet lab biology](https://en.wikipedia.org/wiki/Wet_lab) is a bit problematic when you can't see**.
+
+```{r trp-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captiontrp)"}
+knitr::include_graphics("images/wikitrp.jpg")
+```
+(ref:captiontrp) [Tryptophan repressor](https://en.wikipedia.org/wiki/Tryptophan_repressor) is a transcription factor which controls the transcription of DNA found in bacteria and is involved in controlling amino acid metabolism 
+
 
 Yes. And computers were the obvious thing to do. Yeah, at that point, if you couldn't see Are you using? What was, what kind of computation were you using in the lab were you using? Was there and computational? Because I think in their wet lab, it was all just doing.
 
-> My chemistry course, is a Bristol. In my undergraduate degree, we used to computer once to do some plotting of data. And that was it. They had Bristol Jessica, as I was leaving, Mr. Just got hold of an Evelyn's and Sutherland. Uh, protein, prediction voting structure manipulating computer. Yeah, where you try and fit protein sequences to Contour maps of electron, density, and proteins to try and work out what the structure was. This is pretty radical. Yeah, up until that point buying counters with the computers have been Schools Commodore PET, racial, which my mum had brought home for from school, right? So, look at that kind of thing. To look after a one small computer, the one school computer After that, though the the next company trying that was sort of As with a lot of people of my generation was the BBC microcomputer, and there was one in the lab where I was doing like PhD and after my site was going, I got hold of a screen reader, my mum and dad bought four, it happened and could get them on a, on a BBC micro or a C(Commodore) pet. No, an external bit of software, right? You had to plug in a speech synthesiser, right? And one of the people in the lab knew quite a lot about computers, and it was someone called Richard Reece, right, who you might remember, who was high up in the teaching Hierarchy at this University/
+> My chemistry course, is a Bristol. In my undergraduate degree, we used to computer once to do some plotting of data. And that was it. They had Bristol Jessica, as I was leaving, Mr. Just got hold of an Evelyn's and Sutherland, [protein structure prediction](https://en.wikipedia.org/wiki/Protein_structure_prediction) manipulating computer. Yeah, where you try and fit [protein sequences](https://en.wikipedia.org/wiki/Protein_primary_structure)cont to contour maps of electron, density, and proteins to try and work out what the structure was. This is pretty radical. Yeah, up until that point buying counters with the computers have been Schools [Commodore PET](https://en.wikipedia.org/wiki/Commodore_PET), racial, which my mum had brought home for from school, right? So, look at that kind of thing. To look after a one small computer, the one school computer After that, though the the next company trying that was sort of As with a lot of people of my generation was the [BBC microcomputer](https://en.wikipedia.org/wiki/BBC_Micro), and there was one in the lab where I was doing like PhD and after my site was going, I got hold of a screen reader, my mum and dad bought four, it happened and could get them on a, on a BBC micro or a Commodore PET. No, an external bit of software, right? You had to plug in a speech synthesiser, right? And one of the people in the lab knew quite a lot about computers, and it was someone called Richard Reece, right, who you might remember, who was high up in the teaching Hierarchy at this University/
 
 Oh, right? A few years ago, right? 
 
-> And was the only person in the University, he knew me when I could see. So I played with the BBC micro computer just to sort of learn how to do it. But then so this is uh obviously just a tool of curiosity, but this is then an essential well it's a way, it's a mean to an end because I think up until computers came around and we're talking the sixties here, blind people did piano tuning, Working for the RNIB. Physiotherapy. being a solictor solicitor. And that was about it otherwise, and it's still true today that **75% of registered blind people of employable age are unemployed**. Which is still pretty shocking, But computers, no matter how inaccessible they were at the time, offered people a route to do something with their brains. 
+> And was the only person in the University, he knew me when I could see. So I played with the BBC micro computer just to sort of learn how to do it. But then so this is uh obviously just a tool of curiosity, but this is then an essential well it's a way, it's a mean to an end because I think up until computers came around and we're talking the sixties here, blind people did piano tuning, working for the [RNIB](https://en.wikipedia.org/wiki/Royal_National_Institute_of_Blind_People), see figure \@ref(fig:rnib-fig), physiotherapy, being a solictor and that was about it otherwise, and it's still true today that **75% of registered blind people of employable age are unemployed**. Which is still pretty shocking, But computers, no matter how inaccessible they were at the time, offered people a route to do something with their brains. 
 
 Yeah. Yeah. 
 
-> And I was taught how to program in COBOL. Yeah. At the RNIB Vocational College, in Loughborough by someone who had been Programmer in the sixties, a blind person, who could read Punch Cards with his fingers, right? And uh, read the screen with something called the Opticon, which is a little camera, you moved over the screen and it turned it into a tactile display of vibrating pins. So you sort of read the text, with your hand running a camera over the screen now. The hard way and then screen readers came around in the first, when I started training to be a programmer, blind programmer, [286s](https://en.wikipedia.org/wiki/Intel_80286) had just come in. Yeah. And, uh, we thought they were amazing. 
+```{r rnib-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionrnib)"}
+knitr::include_graphics("images/wikirnib.jpeg")
+```
+
+(ref:captionrnib) The [Royal National Institute of Blind People](https://en.wikipedia.org/wiki/Royal_National_Institute_of_Blind_People) (RNIB) is a British charity, founded in 1868, that serves people living with visual impairments. Its standardisation of tactile alphabet systems vastly improved its beneficiaries' educational outcomes leading to widespread adoption and a proliferation of material published in Braille. See differently. 😎
+
+
+> And I was taught how to program in [COBOL](https://en.wikipedia.org/wiki/COBOL). Yeah. At the RNIB Vocational College, in Loughborough by someone who had been Programmer in the sixties, a blind person, who could read [punched Cards](https://en.wikipedia.org/wiki/Punched_card) with his fingers, right? And uh, read the screen with something called the [Opticon](https://en.wikipedia.org/wiki/Panopticon), which is a little camera, you moved over the screen and it turned it into a tactile display of vibrating pins. So you sort of read the text, with your hand running a camera over the screen now. The hard way and then screen readers came around in the first, when I started training to be a programmer, blind programmer, [286s](https://en.wikipedia.org/wiki/Intel_80286) had just come in. Yeah. And, uh, we thought they were amazing. 
+
+```{r 286-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:caption286)"}
+knitr::include_graphics("images/wiki286.jpg")
+```
+
+(ref:caption286) The [Intel 80286](https://en.wikipedia.org/wiki/Intel_80286) (often just called the **286**) is a 16-bit [x86](https://en.wikipedia.org/wiki/X86) microprocessor launched in 1982. 
 
 You're talking Windows?
 
-> No windows free windows, we're talking [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) wasn't in excessive Graphical User Interfaces were a big no-nop until until my until I got here late 90s, they became much more accessible. 
+> No windows, we're talking [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) wasn't in excessive [Graphical User Interfaces](https://en.wikipedia.org/wiki/Graphical_user_interface) (GUI) were a big no-no until I got here late 90s, they became much more accessible. 
 
-The Command lines was King was readable 
+The [command line](https://en.wikipedia.org/wiki/Command-line_interface) was king, was readable 
 
-> Because its text, the text and the screen reader didn't have to do anything. Particularly fancy to to tell you what what you were doing. So I was a whiz with command lines.
+> Because its text, the text and the [screen reader](https://en.wikipedia.org/wiki/Screen_reader) didn't have to do anything. Particularly fancy to to tell you what what you were doing. So I was a whiz with command lines.
 
-Yeah. Interesting. So And so you've done this, you've obviously changing career, effectively 
+Yeah. Interesting. So you've done this, you've obviously changing career, effectively 
 
-> shifting sideways, I saw computers as a way that I could continue to do biology  And even though as it was the RNIB vocational College, I sort of gamed the system because I just wanted experience with computers and to learn how to program even though it was COBOL which Is a business language rather than the scientific language, but programming is programmings. And  then I went to do an MSc in a  biological computation at York, Which was very biological as opposed to molecular Biology, and it was very very mathsy
+> shifting sideways, I saw computers as a way that I could continue to do biology  And even though as it was the RNIB vocational College, I sort of gamed the system because I just wanted experience with computers and to learn how to program even though it was COBOL which Is a business language rather than the scientific language, but programming is programmings. And  then I went to do an MSc in a [biological computation](https://en.wikipedia.org/wiki/Biological_computation) at the [University of York](https://en.wikipedia.org/wiki/University_of_York), which was very biological as opposed to molecular Biology, and it was very very mathsy
 
 Um, some stats,
 
@@ -74,19 +106,32 @@ Right
 > I came to the end of that and I needed a job and I was applying away and getting you know, getting nowhere. I always have a suspicion that you have being quite open about the fact I couldn't see just many people, put my application in the bin. But I wandered into uh, the common room staff, common room at  York, and my mate, [Andy Dearden](https://www.linkedin.com/in/andy-dearden-1191882/), who was doing a PhD was reading *New Scientist* and he said, you used to to do biology, didn't you Robert? I said, that's right. He said there's a bunch of people over in Manchester who are looking someone who's both a computer scientist, And knowns biology do I want to work on a project for ontologies so I said, send me the details then Andy. So I looked up ontology in the dictionary Which was my prep for the interview. Yeah, yeah and I came when I was interviewed by Carol Goble, Norman, Paton and Andy brass, right? And this was that, TAMBIS project [@TAMBIS]
 
 
-In 96, are we talking? This will be 96 right? 
+In 96, are we talking? This will be 1996 right? 
 
-> And I started here in February 1997, right? So was that 28 years ago now? So I did that project and it was just You know, that one of those turning points was bumping into Andy, did it. York computer science, common rooms here. you used to do biology didn't you? And it all turns on that. 
+> And I started here in February 1997, right. So was that 28 years ago now. So I did that project and it was just You know, that one of those turning points was bumping into Andy, did it. York computer science, common rooms here. you used to do biology didn't you? And it all turns on that. 
 
 Its often the way there's a certain amount of serendipity
 
-> I think for everything you've just got to take your opportunities where they arise. That was the TAMBIS project Transparent Access for Multiple Bioinformatics Information Systems, which use an ontology as a sort of core of the system, which captured biology and bioinformatics tools and how they were related and what could be used for what they did query generation. Which In some ways, the project was ultimately, sort of unsuccessful even though it worked. I always think it was just a bit early if we had  web services and the like, which we got four or five years later, it could have been a whole lot different. But, yeah, we didn't. But it was a highly influential project. And at the same time, Ian Horrocks was doing his PhD, uh, which resulted in FaCT: ast classification of terminologies. Yeah description Logics, automated reasoning Which ultimately through OIL then DAML+OIL led to OWL.
+> I think for everything you've just got to take your opportunities where they arise. That was the TAMBIS project Transparent Access for Multiple Bioinformatics Information Systems, which use an ontology as a sort of core of the system, which captured biology and bioinformatics tools and how they were related and what could be used for what they did query generation. Which In some ways, the project was ultimately, sort of unsuccessful even though it worked. I always think it was just a bit early if we had  web services and the like, which we got four or five years later, it could have been a whole lot different. But, yeah, we didn't. But it was a highly influential project. And at the same time, [Ian Horrocks](https://en.wikipedia.org/wiki/Ian_Horrocks) was doing his PhD, see figure \@ref(fig:horrocks-fig), which resulted in FaCT: Fast classification of terminologies. [@fact] Yeah [description logic](https://en.wikipedia.org/wiki/Description_logic), [automated reasoning](https://en.wikipedia.org/wiki/Automated_reasoning) which ultimately through OIL then [DAML+OIL](https://en.wikipedia.org/wiki/DARPA_Agent_Markup_Language) led to [OWL](https://en.wikipedia.org/wiki/Web_Ontology_Language) (Web Ontology Language).
+
+```{r horrocks-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionhorrocks)"}
+knitr::include_graphics("images/wikihorrocks.jpg")
+```
+
+(ref:captionhorrocks) [Ian Horrocks](https://en.wikipedia.org/wiki/Ian_Horrocks) is a Professor of Computer Science at the University of Oxford and a Fellow of Oriel College, Oxford and the Royal Society (FRS). He completed his undergraduate, masters and PhD in the Department of Computer Science at the University of Manchester. [@horrocksphd]
+
 
 Yeah. 
 
-> And Alan Rector was big into medical ontologies and we in that group, we developed an owl tutorial and, Protege OWL. which became the sort of and still is a sort of de facto. Ontology  and we developed a tutorial. Yeah. And via the tambis staff and Carol we got into doing tutorials and running bio-ontology workshops which sort of placed me in the centre of the growing interest in Bio ontologies, which has led to this huge explosion of activity. No, I wouldn't like doing players all down to me at all, much more influential and important people than me. But doing the sort of training and advocacy for ontologies, put me in a very, very good place. Then you know, for the last 25 years I've just had a laugh really uh, doing. And I still think, you know, Articulating a bunch of axioms about something as complex as biology, Pressing a button and you out pops this, well, formed Ontology. Yeah, I still find that endlessly beautiful. It's just lovely 
+> And [Alan Rector](https://en.wikipedia.org/wiki/Alan_Rector) was big into medical ontologies and we in that group, we developed an OWL tutorial [@pizzas] and, Protege OWL [protege.stanford.edu](https://protege.stanford.edu/). which became the sort of and still is a sort of de facto. Ontology  And via the TAMBIS stuff and Carole we got into doing tutorials and running [bio-ontology](https://www.bio-ontologies.org.uk/) workshops which sort of placed me in the centre of the growing interest in Bio ontologies, which has led to this huge explosion of activity. No, I wouldn't like doing players all down to me at all, much more influential and important people than me. But doing the sort of training and advocacy for ontologies, put me in a very, very good place. Then you know, for the last 25 years I've just had a laugh really uh, doing. And I still think, you know, Articulating a bunch of axioms about something as complex as biology, Pressing a button and you out pops this, well, formed Ontology. Yeah, I still find that endlessly beautiful. It's just lovely 
 
-they said I mean it was at the time they are looking now at a lot of the generative AI stuff, the piece that's missing in some of it is the reasoning that you're talking about about saying, well, you know, this protein is a phosphatase so therefore, we can infer a lot of things about it. And here's, here's, the knowledgebase that backs up all these assertions, these axioms you're talking about, well, sort of missing in a lot of generative t's just it doesn't tell you where, there's not always tell you where that information came from. 
+```{r rector-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionrector)"}
+knitr::include_graphics("images/wikirector.jpg")
+```
+
+(ref:wikirector) [Alan Rector](https://en.wikipedia.org/wiki/Alan_Rector) was a Professor of f Medical Informatics in the Department of Computer Science at the University of Manchester.
+
+Looking now at a lot of the [generative AI](https://en.wikipedia.org/wiki/Generative_AI) stuff now, the piece that's missing in some of it is the reasoning that you're talking about about saying, well, you know, this protein is a [phosphatase](https://en.wikipedia.org/wiki/Phosphatase) so therefore, we can infer a lot of things about it. And here's  the knowledgebase that backs up all these assertions, these axioms you're talking about, well, sort of missing in a lot of generative t's just it doesn't tell you where, there's not always tell you where that information came from. 
 
 > Well, one of the ways I always put it put, is we need to know what we're talking about. Yeah. Because we have loads and loads of data in biology and the person who produced it often knows what it's about but without the metadata that really describes what it's about,  we have no clue. This lovely story, I think. We have this nice representation in biology for DNA and protein sequences or just strings of letters. And biologists and bioinformaticians become world-class whizzes as string similarity searches. 
 
@@ -148,24 +193,23 @@ Yeah, yeah. Not just the people that designed them
 
 We're saying goodbye to it a
 
-> Becoming more Senior Management and University and stepping aside from teaching men that I've basically almost never had to use Blackboard, which I'm truly thankful, as much as I can attribute to evilness to a piece of software. It's evil. 
+> Becoming more senior management and University and stepping aside from teaching meant that I've basically almost never had to use [Blackboard](https://en.wikipedia.org/wiki/Blackboard_Learn), which I'm truly thankful, as much as I can attribute evilness to a piece of software. It's evil. 
 
 ## You are the next Vice Chancelor
 
 So you mentioned senior management there. So in terms of the next question is, um, you're the next vice Chancellor. So this is a hypothetical question because I clearly you don't want to be the next vice chancellor but let's say you are, what would you do to make to improve what University does.
 
-
 > Academics, love moaning and and I will moan along with the best academic, but I still think the academic life is wonderful. Yeah. What job can I get paid to largely do what the hell I want. Nevertheless, 
 
 Within certain constraints 
 
-> Within certain constraints: people paying me to do it and not being illegal and things like that and not too grossly unethical. But I think partly, I think COVID the pandemic has amplified it but I think the university has slipped into control freak mode, and this can be very controlling and I think The university that great cenral  entity in the hollowed-out volcano (see figure \@ref(volcano-fig)) where the university runs its operations, it needs to trust us. The the University of the university is full of wonderfully able people. Trust them to do it, and then management or leadership Jobs are to kick people's backsides when they get it wrong rather than just trying to control everything. And I think that if there's one thingI'd like to see in the University is trust its staff. What might flow from that is staff trusts senior management a bit more. Yeah, yeah. 
+> Within certain constraints: people paying me to do it and not being illegal and things like that and not too grossly unethical. But I think partly, I think COVID the pandemic has amplified it but I think the university has slipped into control freak mode, and this can be very controlling and I think The university that great cenral  entity in the hollowed-out volcano (see figure \@ref(fig:volcano-fig)) where the university runs its operations, it needs to trust us. The the University of the university is full of wonderfully able people. Trust them to do it, and then management or leadership Jobs are to kick people's backsides when they get it wrong rather than just trying to control everything. And I think that if there's one thingI'd like to see in the University is trust its staff. What might flow from that is staff trusts senior management a bit more. Yeah, yeah. 
 
 
 ```{r volcano-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionvolcano)"}
 knitr::include_graphics("images/hollowedoutvolcano.jpeg")
 ```
-(ref:captionvolcano) Robert likened the senior leadership of the University during the time of his tenure as Head of Department to a “hollowed-out volcano” (right), a trope used in films such as [You Only Live Twice ](https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film)) [@yolt], to depict a lair used by an evil genius such as [Ernst Stavro Blofeld](https://en.wikipedia.org/wiki/Ernst_Stavro_Blofeld) (left). Picure of the set Blofeld's hideout at Pinewood Studios with [Sean Connery](https://en.wikipedia.org/wiki/Sean_Connery), who played James Bond in the film, third from left. Spacecraft Bird One is in the background. Fair use image via Wikimedia Commons [w.wiki/3KN2b](https://w.wiki/3KN2b). Picture of Bond nemesis and supervillain Blofeld played by [Donald Pleasance](https://en.wikipedia.org/wiki/Donald_Pleasence). Fair use image via Wikimedia Commons [w.wiki/3KRFe](https://w.wiki/3KRFe)
+(ref:captionvolcano) Robert frequently likened the office of the senior leadership of the University of Manchester during the time of his tenure as Head of Department to a “hollowed-out volcano” (right), a trope used in films such as _[You Only Live Twice](https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film))_ [@yolt], as a lair for an evil genius such as [Ernst Stavro Blofeld](https://en.wikipedia.org/wiki/Ernst_Stavro_Blofeld) (left). Picture of the set Blofeld's hideout at Pinewood Studios with [Sean Connery](https://en.wikipedia.org/wiki/Sean_Connery), who played James Bond in the film, third from left. Fair use image via Wikimedia Commons [w.wiki/3KN2b](https://w.wiki/3KN2b). Fair use image of Bond nemesis and supervillain Blofeld played by [Donald Pleasance](https://en.wikipedia.org/wiki/Donald_Pleasence) via Wikimedia Commons [w.wiki/3KRFe](https://w.wiki/3KRFe)
 
 
  All right. Um we've not got one actually we've got 15 minutes left so um to to wrap things up or start wrapping things up there.
@@ -186,7 +230,7 @@ effectively, you're not. You're very much so.
 
 
 ## One Podcast {#robcast}
- Okay. Um, so that's one tune one. I know one podcast so I know you're you're a bit of a radio 4 junkie. Yes. So you're gonna have might have a bit of difficulty in choosing one, but so 
+ Okay. So that's one, lets move to one podcast, so I know you're you're a bit of a radio 4 junkie. So you have might have a bit of difficulty in choosing one
  
  
  > If I had to choose one, I would make [More or Less](https://en.wikipedia.org/wiki/More_or_Less_(radio_programme)) or less on Radio 4 compulsory listening for the whole population because they, it looks at numbers in the news and pulls them apart usually. So Tim Harfor who's an economist and it's done in collaboration with the Open University. And typically, you know, people say there was this number in the news and I'm suspicious of it. Can you have a look at it? Yeah. Can they just put it apart is 
@@ -199,7 +243,7 @@ effectively, you're not. You're very much so.
 
 And one book?
 
-> I have got my [Desert Island Disc](https://en.wikipedia.org/wiki/Desert_Island_Discs) lists of tunes, one book and luxury. So my book is the [Fall and Rise of Reginald Perrin](https://en.wikipedia.org/wiki/The_Fall_and_Rise_of_Reginald_Perrin) by [David Nobbs](https://en.wikipedia.org/wiki/David_Nobbs). So the book which got made into the 1970s television series issues much darker than the TV series. I read it and saw the television series when I was 11 or 12. And it was this man trapped in a tedious, middle management job and he just wants to cock a snoop, at Typical jobs and careers and life. So he just threw it all up, right? And uh, Went on the road. And then came back as a different person and marriage his wife,  And, you know, he's massively anti-establishment and just cocking a snoop with everything I just thought it was wonderful and uh, as resulted in me, not being able to take anything very seriously. Excellent. Apart from apart, from my wife, tea and cheese. All of which I take very seriously, 
+> I have got my [Desert Island Disc](https://en.wikipedia.org/wiki/Desert_Island_Discs) lists of tunes, one book and luxury. So my book is the [Fall and Rise of Reginald Perrin](https://en.wikipedia.org/wiki/The_Fall_and_Rise_of_Reginald_Perrin) by [David Nobbs](https://en.wikipedia.org/wiki/David_Nobbs). So the book which got made into the 1970s television series issues much darker than the TV series. I read it and saw the television series when I was 11 or 12. And it was this man trapped in a tedious, middle management job and he just wants to cock a snoop, at typical jobs and careers and life. So he just threw it all up, right? And uh, Went on the road. And then came back as a different person and marriage his wife,  And, you know, he's massively anti-establishment and just cocking a snoop with everything I just thought it was wonderful and uh, as resulted in me, not being able to take anything very seriously. Excellent. Apart from apart, from my wife, tea and cheese. All of which I take very seriously, 
 
 I haven't seen, I have not seen the series or read the books myself to go and investigate. But I heard of it obviously but never never got any deeper than that.
 
@@ -210,9 +254,9 @@ Um, so that's the book. And the last one is one film favourite film
 
 > [Brazil](https://en.wikipedia.org/wiki/Brazil_(1985_film)).  it's a film. I've actually seen, by Terry Gilliam  with Michael Palin in it
 
-IOs this post (Monty) Python or pre-python post?
+Is this post (Monty) Python or pre-python?
 
-> It was 80s or even yeah, early 80s, I think Brazil was And it's in this massively, authoritarian society. And is about sort of subversion, you might be seeing a theme coming out here, subversion controlling authorities, right? And had Robert De Niro as a guerilla central heating engineer 
+> It was 80s or even yeah, early 80s, I think Brazil was, it's in this massively, authoritarian society. And is about sort of subversion, you might be seeing a theme coming out here, subversion controlling authorities, right? And had Robert De Niro as a guerilla central heating engineer 
 
 What sort of what sort of era are we talking about of 17, early 80s? I think, right?
 
@@ -252,24 +296,29 @@ from different places.
 
 Excellent sothat's the time traveller piece. We've talked, I think we've covered I think this is going to talk more about is your PhD and bioinfrmatits we've covered that in the first bit. So I'll move on to one of the other things significant things you did in, your career was serve head of Department as our third, longest serving department. You had some unique challenges in that. So, you were head of Department during, It's always a challenging post, but you had Brexit, you had COVID, and restructuring faculty. And you also had a sort of a big spike in student numbers caused by some of those circumstances. So can you talk about the challenges of facing that. And what your experience was, how you how you cope with it.
 
->  Well, I think, uh, It's horribly cliched but you go back to the, you know, keep calm and Carry On.Yeah. And I think to do these kind of jobs, you've got to be resilient but you're not you're not alone in these things and I had a fantastic bunch of people around me both the PS and academic staff and the whole department. Um, you know, really, I think we really pulled together and I can remember when, when we had the first big spike in numbers and Sean (Bechhofer), and I called a staff meeting saying, look, we've almost got twice as many students as we're planning for, Sean and I were really cacking it. We thought we'd be lynched, but everyone just says the big sort of thing that I got from the room is, right? We're in this situation. What do we know? What do we need to do to? You know, make sure it works for the students. I shouldn't have been surprised really? Because that's what this department is. We're going to be quite grumpy sometimes. But you know, everyone, you know, more or less wants to do wants to do their best and do a good job. And you know, that just makes all those big disruptive things that came along during my time. You know, Computer science, which I think is and it's not just down to me. I think it's been true for a long time. I think is respected for just being a really well functioning. It might be awkward. So the management outside the uh department, but I think some of that awkwardness, I mean, you've been experienced this firsthand.
+>  Well, I think, uh, It's horribly cliched but you go back to the, you know, [Keep Calm and Carry On](https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On).  I think to do these kind of jobs, you've got to be resilient but you're not you're not alone in these things and I had a fantastic bunch of people around me both the PS (professional services) and academic staff and the whole department. Um, you know, really, I think we really pulled together and I can remember when, when we had the first big spike in numbers and Sean (Bechhofer), and I called a staff meeting saying, look, we've almost got twice as many students as we're planning for, Sean and I were really cacking it. We thought we'd be lynched, but everyone just says the big sort of thing that I got from the room is, right? We're in this situation. What do we know? What do we need to do to? You know, make sure it works for the students. I shouldn't have been surprised really? Because that's what this department is. We're going to be quite grumpy sometimes. But you know, everyone, you know, more or less wants to do wants to do their best and do a good job. And you know, that just makes all those big disruptive things that came along during my time. You know, Computer science, which I think is and it's not just down to me. I think it's been true for a long time. I think is respected for just being a really well functioning. It might be awkward. So the management outside the uh department, but I think some of that awkwardness, I mean, you've been experienced this firsthand.
 
-So observing heads of department and [Steve Furber](https://en.wikipedia.org/wiki/Steve_Furber), who's been another guest on this show (see chapter \@ref(steve)), said that one of the things that's challenging about being a Head of Department, is **that the power goes up and the responsibility goes down**. So you have a lot of responsibility as a head of Department, but the sort of the power that you have, for example, in deciding, how money is spent, is slightly curtailed, shall we Say going back to a point about the University being quite controlled there? 
+So observing heads of department and [Steve Furber](https://en.wikipedia.org/wiki/Steve_Furber), who's been another guest on this show (see chapter \@ref(steve) and figure \@ref(fig:furberagain-fig)), said that one of the things that's challenging about being a Head of Department, is **that the power goes up and the responsibility goes down**. So you have a lot of responsibility as a head of Department, but the sort of the power that you have, for example, in deciding, how money is spent, is slightly curtailed, shall we Say going back to a point about the University being quite controlled there? 
 
-> How delicately put Duncan, 
+```{r furberagain-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionfurberhod)"}
+knitr::include_graphics("images/mathsport.jpeg")
+```
 
-So how you know that must have been, I quite frustrating. I imagine and but you just got on with it. I mean, how how do you, how did you manage that?
+(ref:captionfurberhod) Like Robert, [Steve Furber](https://en.wikipedia.org/wiki/Steve_Furber) also served as Head of the Department of Computer Science at the University of Manchester. Steve's tenure was from 2001 to 2004, during the merger with (or take-over of) [UMIST](https://en.wikipedia.org/wiki/University_of_Manchester_Institute_of_Science_and_Technology) to create the [Unversity of Manchester](https://en.wikipedia.org/wiki/University_of_Manchester). Maths is the _only_ sport that Steve has played for his country, see chapter \@ref(steve) for details.
 
-> Personally, even with it, within all the constraints, you can still find ways of, of doing things. And this isn't, you know, doing [wizard wheezes](https://www.urbandictionary.com/define.php?term=wizard+wheeze) or cheating. You can, you can look for areas of flexibility, right? Computer scientists always read the specification. We can see the gaps in it.
+> How delicately put Duncan! 
+
+So how you know that must have beenquite frustrating I imagine, but you just got on with it. I mean, how how do you, how did you manage that?
+
+> Personally, even with it, within all the constraints, you can still find ways of, of doing things. And this isn't, you know, doing [wizard wheezes](https://www.urbandictionary.com/define.php?term=wizard+wheeze) or cheating. You can look for areas of flexibility, right? Computer scientists always read the specification. ([RTFM](https://en.wikipedia.org/wiki/RTFM)) We can see the gaps in it.
 
 Did you have an example specifically of something like where something where you managed to find some flexibility that you were able to? 
 
 > So for the benefit of, I can remember at a faculty leadership. Team meeting there was a certain amount of pressure being applied for heads of school.  I had the department to chair all the examination boards and since uh, marking has become Anonymous and the progression rules and uh, classification rules have progressed. It's almost algorithmic. And there's this sort of Thing that, you know, had to be a, you know, Overseen by someone responsible. And my view was that either typically they were immensely tedious and we're still in the mode that all academics should have turned up. But I read the policy and said it's recommended. But it's chaired by their school and recommended means you don't have to do it. Yes. So I didn't and I thought having someone much more competent, like, Sean Bechoffer, uh, or the other heads of function. Yeah. The the director of undergraduate studies or director of PGT, doing here with a much smaller bunch of people who weren't wasting their time. Yeah sitting around voting on things where they didn't understand. Okay. Um, and so you can look, it's not in your interpretation of the policy. Yeah. Yeah. Okay. Which are typically so badly written. Good. Okay, so um you've got you've got another appointment to dash to. 
 
-So I'm going to say um Thank you for coming on the show. Thank you for telling us a little bit more about your story. We'll be sorry to see you leave obviously. So I know we're having a celebration next week 
+So I'm going to say thank you for coming on the show. Thank you for telling us a little bit more about your story. We'll be sorry to see you leave obviously. So I know we're having a celebration next week 
 
-> uh but I'll be hanging around you'll be hanging around as uh Emeritus telling everybody it was actually better in may my day.pleasure. Duncan, thanks.
-
+>But I'll be hanging around you'll be hanging around as [Emeritus](https://en.wikipedia.org/wiki/Emeritus) telling everybody it was actually better in may my day.pleasure. Duncan, thanks.
 
 
 ## Introduction to Just a Minute {#justaminute}
@@ -277,7 +326,7 @@ So I'm going to say um Thank you for coming on the show. Thank you for telling u
 ```{r justaminute-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionjustaminute)"}
 knitr::include_graphics("images/justaminute.jpg")
 ```
-(ref:captionjustaminute) Recording *Just a Minute* live in the Kilburn building with, from left to right, Nicholas Perkins, Andrew Stewart, Ian Cottam, Sarah Mulholland, Alice Larkin, Norman Paton, Carole Goble, Sean Bechhofer, Yeliz Yesilada, Phil Lord and Stian Soiland
+(ref:captionjustaminute) Recording *Just a Minute* live in the Kilburn building with (from left to right) Nicholas Perkins, Andrew Stewart, Ian Cottam, Sarah Mulholland, Alice Larkin, Norman Paton, Carole Goble, Sean Bechhofer, Yeliz Yesilada, Phil Lord and Stian Soiland
 
 Ontology
 
@@ -323,9 +372,9 @@ Thanks Melanie
 
 ### Sarah Mulholland {#smulholland}
 
-I'm gonna sit down because I'm getting too old to stand up for long periods of time. And our next uh, panelist is uh, Sarah Mulholland who Served as head of school operations, and Robert referred to people in you were based in the engineering building weren't you along with our next, guest Alice.
+I'm gonna sit down because I'm getting too old to stand up for long periods of time. And our next uh, panelist is uh, Sarah Mulholland who Served as head of school operations, and Robert referred to people in you were based in the [engineering building](https://en.wikipedia.org/wiki/Nancy_Rothwell_Building) weren't you along with our next, guest Alice.
 
-As a very famous uh expression that wasn't used widely elsewhere in the faculty, it was the **hollowed out volcano**. So that was it, okay. All right. So we're very honoured to have two people from the hollowed out volcano here today. And challenged already. Sarah Mulholland your Subject is Robert Stevens, Your time starts now. Thank you. 
+As a very famous expression that wasn't used widely elsewhere in the faculty, it was the **hollowed out volcano**. So that was it, okay. All right. So we're very honoured to have two people from the hollowed out volcano here today. I'm challenged already. Sarah Mulholland your subject is Robert Stevens, your time starts now. 
 
 > I'm working with Robert was never ever done, ever. I don't think any of the academic has made me laugh. So much so many inappropriate times as Robert has done. I've also never seen anyone speak. Truth to power the way Robert did so successfully and most of the time they never really knew what happened to them.
 
@@ -429,11 +478,9 @@ Uh, our next speaker is Helen Parkinson, who is the European Bioinformatics Inst
 
 Thank you, Helen.
 
-### Yeliz Yesilada {#yeliz}
+### Yeliz Yesilada {#yeliz}
 
-Our Next speaker is Yeliz Yesilada. Yeliz like me is a one of Robert's PhD students. Would you have any other PhD students? Yes. Excellent. Oh, yes. Good. There they are. Yes, they are. There's one PhD student who I, uh, Paul Fischer who it can't make it today. So, he sends his apologies, he will write you an email.
-
-It was, uh, to do with a uh, the train falling over in finsbury Park or something sounded. Very Ah, yes. Uh, we'll figure it out. So Yeliz, your subject is Robert Stevens, your time Starts Now. 
+Our next speaker is [Yeliz Yesilada](https://www.yelizyesilada.info/). Yeliz like me is a one of Robert's PhD students. Do we have any other PhD students? Yes. Excellent. Oh, yes. Good. There they are. There's one PhD student who I, uh, Paul Fisher who it can't make it today. So, he sends his apologies, he will write you an email. It was somethign to do with a tree falling over in finsbury Park or something sounded. Very Ah, yes. Uh, we'll figure it out. So Yeliz, your subject is Robert Stevens, your time starts now. 
 
 > Okay, thank you. I think I'm representing PhD students overwards. So I want to start to say, thank you, Robert on behalf of all your PhD students. I met Robert in 2000 which I counted 25 years ago. Long time ago, I was looking for a master thesis. I talked to Carol, she said you should speak to Robert about tables so thank you. I got interested in reading tables in audio. I don't know how he did it but he got me into it and I'm still doing research related to that.
 
@@ -475,7 +522,7 @@ Thank you very much, tune in the next time we play...Just a minute!
 
 ### Robert Stevens {#robertstevens}
 
-Robert Stevens (see figure \@ref(rdselfie-fig)), your subject is Robert Stevens, your time starts now. 
+Robert Stevens (see figure \@ref(fig:rdselfie-fig)), your subject is Robert Stevens, your time starts now. 
 
 ```{r rdselfie-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionrobertselfie)"}
 knitr::include_graphics("images/rdselfie.jpeg")
@@ -504,11 +551,16 @@ Uh, we have a small token of our appreciation, um, which is in this bag here. Um
 So um we hope you enjoy them. Including money and cheese. Yeah. So it's just a small bag of uh well thank you big things. Thank you, Robert. Thank you.
 
 
+## Audio podcast on YouTube {#robyou}
+
+You can listen to this episode wherever you get your podcasts including Apple, Spotify, Amazon, YouTube and more, see section \@ref(subscribing) and figure \@ref(fig:roberta-vid)
+
+```{r roberta-vid, echo = FALSE, fig.align = "center", out.width = "99%", fig.cap = "(ref:captionyoupodcast)"}
+knitr::include_url('https://www.youtube.com/embed/jxQkvacn3h0')
+```
 
 
-
-
-## Disclaimer  
+## Disclaimer  {#rdisclaimer}
 
 
 ::: {.rmdcaution}
