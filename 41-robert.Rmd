@@ -1,9 +1,9 @@
 # Robert's Story {#robert}
 
-Meet Robert Stevens figure \@ref(fig:robert-fig), after 29 years of service and leadership at the University of Manchester, he retired in 2025. We marked the occation with two things:
+Meet Robert Stevens figure \@ref(fig:robert-fig), after 29 years of service and leadership at the University of Manchester, he retired in 2025. We marked the occasion with two things:
 
-1. This interview with Robert, seection \@ref(roberts-story)
-1. Recording of a special episode of _Just a Minute_ see section \@ref(justaminute)
+1. This interview with Robert, section \@ref(roberts-story)
+1. A recording of a special episode of _Just a Minute_ see section \@ref(justaminute)
 
 The transcript of this episode below has been generated using speech to text software, then edited by humans, see disclaimer in section \@ref(rdisclaimer)
 
@@ -20,8 +20,6 @@ knitr::include_graphics("images/wikirds.jpg")
 cat('<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://open.spotify.com/embed/episode/7kHtzEQEY14gyI0v7Qaphg" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>')
 ```
 
-
-
 ## What's Your Story Robert? {#roberts-story}
 
 So welcome Robert, thank you for coming on the show. Let's start with well, can you say a little bit about who you are and how you came to be here. 
@@ -35,7 +33,7 @@ So you actually retired on Friday.
 Can we go back to the beginning? You're studying, what A levels were you studying? And what how did you come to choose biochemistry as a degree? 
 
 
-> So I did maths (pure & statistics),  biology and chemistry A level. I've always I always just loved biology. It's one of those subjects that I could just do. I just didn't have to try. I've got A's at [O level](https://en.wikipedia.org/wiki/GCE_Ordinary_Level_(United_Kingdom)) and [A level](https://en.wikipedia.org/wiki/A-level) and revised for neither of them really because I, I could just do I just loved it. Yeah, I went to do biochemistry so partly because it was a mixture of biology and chemistry is so sort of ignoring physics. You know, is the basis of all life. It's the Machinery. Your cells are just beautiful little assemblies of proteins, made out of, you know, 21 odd Amino acids that would just make these beautiful little molecular machines. 
+> So I did maths (pure & statistics),  biology and chemistry A level. I've always I always just loved biology. It's one of those subjects that I could just do. I just didn't have to try. I've got A's at [O level](https://en.wikipedia.org/wiki/GCE_Ordinary_Level_(United_Kingdom)) and [A level](https://en.wikipedia.org/wiki/A-level) and revised for neither of them really because I, I could just do it, I just loved it. I went to do biochemistry so partly because it was a mixture of biology and chemistry is so sort of ignoring physics. You know, is the basis of all life. It's the machinery, your cells are just beautiful little assemblies of proteins, made out of, you know, 21 odd Amino acids that would just make these beautiful little molecular machines. 
 
 Yeah.
 
@@ -49,20 +47,20 @@ So it was a bit of parental influence there?
 
 > Well, both my mum and dad were scientists. They were both chemistry teachers but even from an early age, I just loved it. Of, you know fairy stories about children's books. The first two [ladybird books](https://en.wikipedia.org/wiki/Ladybird_Books), I got were insects and other small animals and plants and how they grow. Yeah, and I was always one, you know, every time we went out he's collecting sticks leaves poking corners. You know, I just loved it, just did it all the Curiosity. Yes, young man. I suppose. 
 
-Yes good. Um, And then I said, once you graduated you're making decisions about, you know, you've go to University, you've done your degree. You wish to design your PhD was that always on the cards or was it? This isn't you made after doing the degree. 
+Yes good. Um, And then I said, once you graduated you're making decisions about, you know, you've go to University, you've done your degree. You wish to design your PhD was that always on the cards or was it? This isn't a decision you made after doing the degree? 
 
 
-> I from, as long ago, as I can remember, I wanted to be a scientist, right? And PhD was the obvious route to that. Started a  PhD in [molecular biology](https://en.wikipedia.org/wiki/Molecular_biology) in the [University of  Leicester](https://en.wikipedia.org/wiki/University_of_Leicester). Yeah. Looking at the [tryptophan repressor](https://en.wikipedia.org/wiki/Tryptophan_repressor) protein (see figure \@ref(fig:trp-fig)), how it binds the DNA in the in _[E coli](https://en.wikipedia.org/wiki/Escherichia_coli)_ which was [NMR](https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance) and, you know, straightforward molecular biology of the time, six months into that my sight went. Yeah. **Doing [wet lab biology](https://en.wikipedia.org/wiki/Wet_lab) is a bit problematic when you can't see**.
+> From as long ago, as I can remember, I wanted to be a scientist and PhD was the obvious route to that. I started a PhD in [molecular biology](https://en.wikipedia.org/wiki/Molecular_biology) in the [University of  Leicester](https://en.wikipedia.org/wiki/University_of_Leicester). Looking at the [tryptophan repressor](https://en.wikipedia.org/wiki/Tryptophan_repressor) protein (see figure \@ref(fig:trp-fig)), how it binds the DNA in the in _[E. coli](https://en.wikipedia.org/wiki/Escherichia_coli)_ which was [NMR](https://en.wikipedia.org/wiki/Nuclear_magnetic_resonance) and, you know, straightforward molecular biology of the time, six months into that my sight went. Yeah. **Doing [wet lab biology](https://en.wikipedia.org/wiki/Wet_lab) is a bit problematic when you can't see**.
 
 ```{r trp-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captiontrp)"}
 knitr::include_graphics("images/wikitrp.jpg")
 ```
-(ref:captiontrp) [Tryptophan repressor](https://en.wikipedia.org/wiki/Tryptophan_repressor) is a transcription factor which controls the transcription of DNA found in bacteria and is involved in controlling amino acid metabolism 
+(ref:captiontrp) Robert started a PhD working on the[Tryptophan repressor](https://en.wikipedia.org/wiki/Tryptophan_repressor), a transcription factor which controls the transcription of DNA found in bacteria and is involved in regulating the metabolism of the amino acid tryptophan.
 
 
-Yes. And computers were the obvious thing to do. Yeah, at that point, if you couldn't see Are you using? What was, what kind of computation were you using in the lab were you using? Was there and computational? Because I think in their wet lab, it was all just doing.
+Yes and computers were the obvious thing to do. Yeah, at that point, if you couldn't see Are you using? What was, what kind of computation were you using in the lab were you using? Was there and computational? Because I think in their wet lab, it was all just doing.
 
-> My chemistry course, is a Bristol. In my undergraduate degree, we used to computer once to do some plotting of data. And that was it. They had Bristol Jessica, as I was leaving, Mr. Just got hold of an Evelyn's and Sutherland, [protein structure prediction](https://en.wikipedia.org/wiki/Protein_structure_prediction) manipulating computer. Yeah, where you try and fit [protein sequences](https://en.wikipedia.org/wiki/Protein_primary_structure)cont to contour maps of electron, density, and proteins to try and work out what the structure was. This is pretty radical. Yeah, up until that point buying counters with the computers have been Schools [Commodore PET](https://en.wikipedia.org/wiki/Commodore_PET), racial, which my mum had brought home for from school, right? So, look at that kind of thing. To look after a one small computer, the one school computer After that, though the the next company trying that was sort of As with a lot of people of my generation was the [BBC microcomputer](https://en.wikipedia.org/wiki/BBC_Micro), and there was one in the lab where I was doing like PhD and after my site was going, I got hold of a screen reader, my mum and dad bought four, it happened and could get them on a, on a BBC micro or a Commodore PET. No, an external bit of software, right? You had to plug in a speech synthesiser, right? And one of the people in the lab knew quite a lot about computers, and it was someone called Richard Reece, right, who you might remember, who was high up in the teaching Hierarchy at this University/
+> My chemistry course was at Bristol. In my undergraduate degree, we used to computer once to do some plotting of data. And that was it. They had Bristol Jessica, as I was leaving, Mr. Just got hold of an Evelyn's and Sutherland, [protein structure prediction](https://en.wikipedia.org/wiki/Protein_structure_prediction) manipulating computer. Yeah, where you try and fit [protein sequences](https://en.wikipedia.org/wiki/Protein_primary_structure)cont to contour maps of electron, density, and proteins to try and work out what the structure was. This is pretty radical. Yeah, up until that point buying counters with the computers have been Schools [Commodore PET](https://en.wikipedia.org/wiki/Commodore_PET), racial, which my mum had brought home for from school, right? So, look at that kind of thing. To look after a one small computer, the one school computer After that, though the the next company trying that was sort of As with a lot of people of my generation was the [BBC microcomputer](https://en.wikipedia.org/wiki/BBC_Micro), and there was one in the lab where I was doing like PhD and after my site was going, I got hold of a screen reader, my mum and dad bought four, it happened and could get them on a, on a BBC micro or a Commodore PET. No, an external bit of software, right? You had to plug in a speech synthesiser, right? And one of the people in the lab knew quite a lot about computers, and it was someone called Richard Reece, right, who you might remember, who was high up in the teaching hierarchy at this University/
 
 Oh, right? A few years ago, right? 
 
@@ -108,7 +106,7 @@ Right
 
 In 96, are we talking? This will be 1996 right? 
 
-> And I started here in February 1997, right. So was that 28 years ago now. So I did that project and it was just You know, that one of those turning points was bumping into Andy, did it. York computer science, common rooms here. you used to do biology didn't you? And it all turns on that. 
+> And I started here in February 1997, right. So was that 28 years ago now. So I did that project and it was just you know, that one of those turning points was bumping into Andy, did it. York computer science, common rooms here. You used to do biology didn't you? And it all turns on that. 
 
 Its often the way there's a certain amount of serendipity
 
@@ -118,7 +116,7 @@ Its often the way there's a certain amount of serendipity
 knitr::include_graphics("images/wikihorrocks.jpg")
 ```
 
-(ref:captionhorrocks) [Ian Horrocks](https://en.wikipedia.org/wiki/Ian_Horrocks) is a Professor of Computer Science at the University of Oxford and a Fellow of Oriel College, Oxford and the Royal Society (FRS). He completed his undergraduate, masters and PhD in the Department of Computer Science at the University of Manchester. [@horrocksphd]
+(ref:captionhorrocks) [Ian Horrocks](https://en.wikipedia.org/wiki/Ian_Horrocks) is a Professor of Computer Science at the University of Oxford and a Fellow of Oriel College, Oxford and a [Fellow Royal Society](https://en.wikipedia.org/wiki/Fellow_of_the_Royal_Society) (FRS). He completed his undergraduate, masters and PhD in the Department of Computer Science at the University of Manchester. [@horrocksphd]
 
 
 Yeah. 
@@ -129,7 +127,7 @@ Yeah.
 knitr::include_graphics("images/wikirector.jpg")
 ```
 
-(ref:wikirector) [Alan Rector](https://en.wikipedia.org/wiki/Alan_Rector) was a Professor of f Medical Informatics in the Department of Computer Science at the University of Manchester.
+(ref:captionrector) [Alan Rector](https://en.wikipedia.org/wiki/Alan_Rector) was a Professor of f Medical Informatics in the Department of Computer Science at the University of Manchester.
 
 Looking now at a lot of the [generative AI](https://en.wikipedia.org/wiki/Generative_AI) stuff now, the piece that's missing in some of it is the reasoning that you're talking about about saying, well, you know, this protein is a [phosphatase](https://en.wikipedia.org/wiki/Phosphatase) so therefore, we can infer a lot of things about it. And here's  the knowledgebase that backs up all these assertions, these axioms you're talking about, well, sort of missing in a lot of generative t's just it doesn't tell you where, there's not always tell you where that information came from. 
 
@@ -139,24 +137,24 @@ Comparing sequences of proteins or DNA?
 
 > Yeah, so we could compare, you know, two sequences are sufficiently similar. We use quite often infer That are somehow Evolutionary related and doing the same thing. But what we didn't didn't have a good handle on is we know that these two Sequences are similar. But we don't know if what they do is similar because different model organism communitoies, so Mouse and fly, and human in different organisms but each domain had its own vocabulary. So how do you compare what you know about them? And this is where you get into controlled vocabularies and ontologies are a good way of delivering, controlled vocabulary. Making your ontology well formed computationally is useful is a real Boon and that's where things like OWL come in. And and so it just all carries on from that and I think, you know, the generative LLMs you if you're careful, you can just do amazing things with But, and you can do. Reasonably, good. So the general rule is if these words are used in the same way, then they mean the same thing. So it works quite a lot of the time. Box, it's it's dangerous. But then you have to go with the overheads of building these ontologies. But there's a hell of work going on. Now about how you can combine all knowledge bases with. So, um, With the sort of machine learning, natural language processing, LLM 
 
-probabilistic stuff vs Logical stuff. 
+Probabilistic stuff vs Logical stuff. 
 
 > Yeah it's what they call incorporating the symbolic reasoning and combining it with a machine learning. Yeah more and more powerful stuff. 
 
 That's a whistle Stop tour of your career. Um, We talked about well, so we were any particular obstacles that you faced on that Journey were interesting or that and how did you overcome them? 
 
 
-> Well, I find this really interesting. That obviously not being able to see presents is difficulties. But, Well, I suppose one of my strategies over time was I avoided the bits of bioinformatics that involve pretty pictures and if the accessibility was against magical and did something else instead, actually, things like ontology's work, Very well in in this respect.
+> Well, I find this really interesting. That obviously not being able to see presents is difficulties. But, well, I suppose one of my strategies over time was I avoided the bits of bioinformatics that involve pretty pictures and if the accessibility was against magical and did something else instead, actually, things like ontology's work very well in in this respect.
 
-the visualisation isn't necessarily the it's not there for the, it's not that machines, it's there for the humans, I suppose. 
+The visualisation isn't necessarily the it's not there for the, it's not that machines, it's there for the humans, I suppose. 
 
-> Well one of the things Ithink I believe I've learnt. Over the years is that most diagrams in Scientific articles are just have to make them look pretty. I mean they are an alternative way of presenting the information. 
+> Well one of the things I think I believe I've learnt over the years is that most diagrams in Scientific articles are just have to make them look pretty. I mean they are an alternative way of presenting the information. 
 
 Not much use to non-sighted readers 
 
-> because there's a question. Are they useful to sighted people. And yes, sure, they, they are often or should be an alternative way of presenting the information summarising. Perhaps enabling you to show relationships, which are somewhat implicit in text, but over the years, I mean, I guess I sort of construct, the diagram in my head. And, I mean, and, and 
+> because there's a question are they useful to sighted people. And yes, sure, they, they are often or should be an alternative way of presenting the information summarising. Perhaps enabling you to show relationships, which are somewhat implicit in text, but over the years, I mean, I guess I sort of construct, the diagram in my head. And, I mean, and, and 
 
-One thing I remember. So, uh, when you, when I first meeting, when, uh, PhD supervision meeting, I sent you an email with a list of things I wanted to discuss. And the thing that surprised me, was you'd memorised? Well, because you couldn't write that down, you couldn't rely on the visual cue and you didn't want to be using the screen reader presumably in the meeting. So though I think nine points on the on the agenda and you just memorised them all. Now a sat there thinking you've just read my email a day ago whenever it was and memorised it all I reached so it seemed remarkable but so you have to do all the time. 
+One thing I remember, our first meeting, a PhD supervision meeting, I sent you an email with a list of things I wanted to discuss. And the thing that surprised me, was you'd memorised it all. Well, because you couldn't write that down, you couldn't rely on the visual cue and you didn't want to be using the screen reader presumably in the meeting. So though I think nine points on the on the agenda and you just memorised them all. Now a sat there thinking you've just read my email a day ago whenever it was and memorised it all I reached so it seemed remarkable but so you have to do all the time. 
 
 > So there's uh they're slightly snarky response to that all your points might well have been obvious and I could just work them out anyway, but the thing is human memory is great. Apart from that is really flaky. And most people use paper because the paper remembers. 
 
@@ -164,11 +162,11 @@ Or screens
 
 > or screens. And so you'd write things down on the paper you don't have to bother but human memory is good. You know how how for how long have human beings done writing over the last few thousand years? So we relied on memory from most of our existence as a species. Because I had to rely on it more. I just use it more and most people could do it if they wanted to, but they don't need to. So why why spend the effort? You know? I have this policy of strategic laziness Which is, I think every computer scientist show, if you can all, if you can automate it, why do it yourself? And I think being strategically lazy is key to so much. So many advances strategy, I think. And I think one, one of the things, one of the things I love about universities is they're liberal establisments, liberal with a small l.
 
-there's a tip, you know, in your autobiography, sightless in science which I was rereading. , being liberal in the sense that accepting of your disability. Yes, in a way that Wouldn't be the case elsewhere. 
+There's a tip, you know, in your autobiography, sightless in science which I was re-reading. , being liberal in the sense that accepting of your disability. Yes, in a way that Wouldn't be the case elsewhere. 
 
-> Yes. And I think universities have flawed meritocracies. If you're good you'll probably usually win out now. And I  emphasise the imperfect meritocracy and, you know, liberal. But you know, that doesn't mean The fact that I've been successful, means it all disabled people. Yeah, you can, you know, blah, blah, put all these obvious caveats on it. And certainly so many people feel it's okay to stop me in the street and tell me things like I don't think I could cope if I lost my sight which On British, which I saw, I find that quite a surprising thing to do, but my certainly my, my inner silent response is Well, you've got two options and you either cope, or you don't cope. And one of those isn't an option. You know, not the way I was brought up. 
+> Yes and I think **Universities are flawed meritocracies**. If you're good you'll probably usually win out now. And I  emphasise the imperfect meritocracy and, you know, liberal but you know, that doesn't mean the fact that I've been successful, means it all disabled people. Yeah, you can, you know, blah, blah, put all these obvious caveats on it. And certainly so many people feel it's okay to stop me in the street and tell me things like I don't think I could cope if I lost my sight which On British, which I saw, I find that quite a surprising thing to do, but my certainly my, my inner silent response is Well, you've got two options and you either cope, or you don't cope. And one of those isn't an option. You know, not the way I was brought up. 
 
-A very stoic attitude too, I'm not knocking it obviously like you say, you don't have any choice, you just got to get on with it. 
+A very [stoic](https://en.wikipedia.org/wiki/Stoicism) attitude too, I'm not knocking it obviously like you say, you don't have any choice, you just got to get on with it. 
 
 > Well, yes, man. The dangerous is that sounds complacent and arrogant and I know my experience is only my own, I'm not saying that all blind people could, or all disabled people could have done what I've, you know, circumstances during all these obvious caveats but You know. 
 
@@ -176,8 +174,7 @@ And to be supportive. I mean I guess people like your wife have been a key to he
 
 > computer science at Manchester, Is full of great people. Yeah. And Yeah. I'm a big collaborator. I've got lots of other people to work. Do the bits I can't do. Yeah. And I try and give as much as I take. I might not always be successful, but its full of great people. Both support staff and and other academics. And Mean, I don't know because I can't see them. They might be panicking all the time, but, you know, I just turn up and I do stuff and everyone's very accepting and they argue with me, if they think I'm wrong, we just sort of decide what we're going to do and do it.
 
-
-## Minority report
+## Minority Report
 
 So, I mean, being so being, uh, being a member of a minority group and in being visually impaired is, is sometimes a challenge for people. You talked about how, how you can get around that, but what could employers and universities do to make workplaces like this one more accessible to visually impaired people?
 
@@ -195,9 +192,9 @@ We're saying goodbye to it a
 
 > Becoming more senior management and University and stepping aside from teaching meant that I've basically almost never had to use [Blackboard](https://en.wikipedia.org/wiki/Blackboard_Learn), which I'm truly thankful, as much as I can attribute evilness to a piece of software. It's evil. 
 
-## You are the next Vice Chancelor
+## You are the next Vice Chancellor
 
-So you mentioned senior management there. So in terms of the next question is, um, you're the next vice Chancellor. So this is a hypothetical question because I clearly you don't want to be the next vice chancellor but let's say you are, what would you do to make to improve what University does.
+So you mentioned senior management there. So in terms of the next question is, you're the next vice Chancellor. So this is a hypothetical question because I clearly you don't want to be the next vice chancellor but let's say you are, what would you do to make to improve what University does.
 
 > Academics, love moaning and and I will moan along with the best academic, but I still think the academic life is wonderful. Yeah. What job can I get paid to largely do what the hell I want. Nevertheless, 
 
@@ -209,10 +206,10 @@ Within certain constraints
 ```{r volcano-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionvolcano)"}
 knitr::include_graphics("images/hollowedoutvolcano.jpeg")
 ```
-(ref:captionvolcano) Robert frequently likened the office of the senior leadership of the University of Manchester during the time of his tenure as Head of Department to a “hollowed-out volcano” (right), a trope used in films such as _[You Only Live Twice](https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film))_ [@yolt], as a lair for an evil genius such as [Ernst Stavro Blofeld](https://en.wikipedia.org/wiki/Ernst_Stavro_Blofeld) (left). Picture of the set Blofeld's hideout at Pinewood Studios with [Sean Connery](https://en.wikipedia.org/wiki/Sean_Connery), who played James Bond in the film, third from left. Fair use image via Wikimedia Commons [w.wiki/3KN2b](https://w.wiki/3KN2b). Fair use image of Bond nemesis and supervillain Blofeld played by [Donald Pleasance](https://en.wikipedia.org/wiki/Donald_Pleasence) via Wikimedia Commons [w.wiki/3KRFe](https://w.wiki/3KRFe)
+(ref:captionvolcano) During his tenure, Robert frequently likened the office of the senior leadership of the University of Manchester as a “hollowed-out volcano” (right), a trope used in films such as _[You Only Live Twice](https://en.wikipedia.org/wiki/You_Only_Live_Twice_(film))_ [@yolt]. The volcano is a lair and hideout for an evil genius such as [Ernst Stavro Blofeld](https://en.wikipedia.org/wiki/Ernst_Stavro_Blofeld) (left). Picture of the set Blofeld's hideout at Pinewood Studios with [Sean Connery](https://en.wikipedia.org/wiki/Sean_Connery), who played James Bond in the film, third from left. Fair use image via Wikimedia Commons [w.wiki/3KN2b](https://w.wiki/3KN2b). Fair use image of Bond nemesis and supervillain Blofeld played by [Donald Pleasance](https://en.wikipedia.org/wiki/Donald_Pleasence) via Wikimedia Commons [w.wiki/3KRFe](https://w.wiki/3KRFe)
 
 
- All right. Um we've not got one actually we've got 15 minutes left so um to to wrap things up or start wrapping things up there.
+ All right, we've not got one actually we've got 15 minutes left so to wrap things up or start wrapping things up there.
 
 
 ## One Tune {#robert-tune}
@@ -318,29 +315,71 @@ Did you have an example specifically of something like where something where you
 
 So I'm going to say thank you for coming on the show. Thank you for telling us a little bit more about your story. We'll be sorry to see you leave obviously. So I know we're having a celebration next week 
 
->But I'll be hanging around you'll be hanging around as [Emeritus](https://en.wikipedia.org/wiki/Emeritus) telling everybody it was actually better in may my day.pleasure. Duncan, thanks.
+> But I'll be hanging around you'll be hanging around as [Emeritus](https://en.wikipedia.org/wiki/Emeritus) telling everybody it was actually better in may my day.pleasure. Duncan, thanks.
 
 
 ## Introduction to Just a Minute {#justaminute}
 
+I was invited to organise an event to mark Robert's retirement and given a simple brief: no tributes, no eulogies, no obituaries and keep it short. In other words, with the stiffest of [stiff upper lips](https://en.wikipedia.org/wiki/Stiff_upper_lip): [No Sentimentality Please, We're British](https://en.wikipedia.org/wiki/No_Sex_Please,_We%27re_British_(film)). 🇬🇧
+
+Now Robert is a Radio-Head, not Radiohead the band or Radio Head the Talking Heads song the band are named after, but a Radio-Head (radiophile). Robert listens to the radio a lot, filling his head with sound waves every day. He tunes in from his hi-fidelity [radiogram](https://en.wikipedia.org/wiki/Radiogram_(device)) in Yorkshire, combining a state-of-the-art [longwave radio receiver](https://en.wikipedia.org/wiki/Longwave) with a [gramophone](https://en.wikipedia.org/wiki/Gramophone) which he bought from [Rowan Atkinson](https://en.wikipedia.org/wiki/Rowan_Atkinson) in an episode of _Not the Nine O'Clock News_ shown in figure \@ref(fig:gramophone-vid)
+
+```{r gramophone-vid, echo = FALSE, fig.align = "center", out.width = "99%", fig.cap = "(ref:captiongramophone)"}
+knitr::include_url('https://www.youtube.com/embed/dSINO6MKtco')
+```
+
+(ref:captiongramophone) A comedy sketch with Robert Stevens (played by Mel Smith) trying to buy a gramophone from Rowan Atkinson and Griff Rhys Jones in _[Not the Nine O'Clock News](https://en.wikipedia.org/wiki/Not_the_Nine_O%27Clock_News)_
+
+As well as listening to the radio he also drinks coffee, and I've drunk a lot of coffee with Robert, particularly during and since my PhD which he supervised back in 2008. One of his mugs modestly claims that he's the “World's Greatest Supervisor” on one side, while the reverse side says “Now get back to work!”
+
+ To test the World's Greatest Supervisor hypothesis, I built an AI agent called _Roberta_. I trained Roberta's neural network on all the data from my PhD, three and a half years of it. I fed it all the laboratory notebooks, the papers accepted and the papers rejected, the anonymous peer reviews, the conferences, the presentations, the code, the experiments which worked and the ones which didn't, the data modelling, the posters, the plane & train tickets, the road trips, the seminars and workshops, the weekly supervisions, all those coffee conversations online, off-line, in person, email, hard drives, the LaTeX, the viva and the actual thesis. I asked the AI: 
+
+> “OK Roberta, who is the the World's Greatest Supervisor?“ 
+
+Like a lot of AI's, Roberta told me what I wanted to hear and sycophantically claimed that yes, Robert Stevens is the World's Greatest Supervisor. Now, you've probably spotted some potential flaws in my experimental design because although I used a lot of data, I'm guilty of overfitting the results and my sample size is small, just one person (me). Robert is the only PhD supervisor I've ever had. I'm very lucky and proud to have worked with Robert, I couldn't have asked for a better supervisor. Thanks Robert for your expert guidance, your companionship, your compassion and above all, your patience. You needed lots of that. 
+
+We decided the best way to celebrate Robert's career was in a panel game show format, specifically a BBC Radio 4 show called Just a Minute, hosted by Nicholas Perkins, the illegitimate love-child of Just a Minute presenters Nicholas Parsons and Sue Perkins. Our distinguished selection of twelve panellists shown in figure \@ref(fig:justaminute-fig), were invited to talk about Robert for sixty seconds each, without hesitation, deviation or repetition. Thanks to all the celebrities, comedians and actors who served on our panel including Andrew Stewart, Melanie Price, Sarah Mulholland, Alice Larkin, Norman Paton, Carole Goble, Andy Brass, Sean Bechhofer and Simon Harper from The University of Manchester with Yeliz Yesilada from the Middle East Technical University, Phillip Lord from Newcastle University and [Helen Parkinson](https://www.ebi.ac.uk/people/person/helen-parkinson/) from the European Bioinfromatics Institute (EMBL-EBI) in Cambridge. We recorded the audio for the show so that more people can enjoy it and because that's how broadcasting works.
+
 ```{r justaminute-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionjustaminute)"}
 knitr::include_graphics("images/justaminute.jpg")
 ```
-(ref:captionjustaminute) Recording *Just a Minute* live in the Kilburn building with (from left to right) Nicholas Perkins, Andrew Stewart, Ian Cottam, Sarah Mulholland, Alice Larkin, Norman Paton, Carole Goble, Sean Bechhofer, Yeliz Yesilada, Phil Lord and Stian Soiland
+(ref:captionjustaminute) Recording *Just a Minute* live in the Kilburn building with (from left to right) [Nicholas](https://en.wikipedia.org/wiki/Nicholas_Parsons) [Perkins](https://en.wikipedia.org/wiki/Sue_Perkins), Andrew Stewart, Ian Cottam, Sarah Mulholland, Alice Larkin, Norman Paton, Carole Goble, Sean Bechhofer, Yeliz Yesilada, Phil Lord and Stian Soiland
 
-Ontology
+Last Christmas, after staging the show, we went to the North Pole to give the recordings to some mischievous elves at [adventofcode.com](https://adventofcode.com/). They told us they'd edit the episode, create annotated transcripts and publish the audio at _Coding Your Future_ in time for Christmas. That way, we would have a personalised festive gift for Robert. Unfortunately, this did not actually happen in time, so I asked Robert to “have a word” with Santa and his elves earlier this year and he told them:
+
+> ”Now get back to work - just get on with it!” 
+
+Thankfully, the elves finally delivered the goods in December 2026. Better late than never. So, if you've got any long journeys on _[Planes, Trains and Automobiles](https://en.wikipedia.org/wiki/Planes,_Trains_and_Automobiles)_ during Christmas, this podcast might make your journey more enjoyable. It contains two shows carefully spliced together by those errant elves:
+
+1. _Hearing Your Future_, an interview with Robert Stevens, see section \@ref(roberts-story)
+1. _Just a Minute_, with Robert Stevens, see section \@ref(jamstvens)
+
+Robert's view of the world is described in an Artificially Intelligent piece of software called an [ontology](https://en.wikipedia.org/wiki/Web_Ontology_Language). There's a lot of stuff in his ontology: pizzas, cheese, wine, proteins, heraldry, family history and there's a special class you need to know about called 
+
+> `THINGS_THAT_ROBERT_TAKES_SERIOUSLY`
+
+ There's good news and bad news about this class:
+
+* The **GOOD NEWS** is that Robert Stevens is **NOT** a member of the class of things that Robert Stevens takes seriously. One of the pleasures of working with Robert is that he doesn't take himself too seriously
+* The **BAD NEWS** is that unless you are a kind of cheese, a type of wine or Robert's wife (Mary Rose), you are **NOT** a member of that class either!
+
+We hope enjoy NOT taking this episode very seriously, especially those of you that were unable to join us on the day: Jim Miles, Steve Furber, Toby Howard, Ian Horrocks, Joanne Luciano, Michael Bada, Simon Jupp, Paul Fisher, Sarah Sharples, Rachel Brenchley, Hannah Cousins, Chris Taylor, Nick Drummond, Matthew Horridge, Richard Reece, Andy Dearden, Peter Green and Martin Schroder, Chris Wroe, Jez Lloyd, Jun Zhao, Pejman Saeghe, Kostas Sechidis, Eleni Mikroyannidi, Chiara Del Vescovo, James Eales, Geraint Duck, Oscar Flórez-Vargas, Holger Knublauch, Nicolas Matentzoglu, Katy Wolstencroft, Mikel Egaña Aranguren, Valerie Wood, Alan Rector, Pinar Alper,, Daniele Turi, Birte Glimm, Anil Wipat, Graham Gough, Mark Musen, Rafael Gonçalves, Liz Caine, Kim Graakjaer and Duncan Ivison. 
+
+So, Happy Christmas and best wishes for 2027 from all of us in the Department of Computer Science at The University of Manchester to all of you. Wherever you are this winter, we hope you enjoy listening to this show.
 
 ### Just a Minute with Robert Stevens {#jamstvens}
 
-We're not ourselves very seriously today and we're marking this occasion where the panel game has called, just a minute. So, our speakers will be talking for 60 seconds, on a subject of my choosing Ladies and gentlemen, welcome to just a minute.
+We're not taking ourselves very seriously today and we're marking this occasion with a panel game that is called, Just a Minute. So, our speakers will be talking for 60 seconds, on a subject of my choosing. Ladies and gentlemen, welcome to _Just a Minute_.
 
-As the minute Waltz Fades away. Once more, it's my huge pleasure to welcome our many listeners. Not only in this country, but from around the world, And welcome to the program. This week, our 12-ish talented and articulate players of the game, who will introduce shortly. Please welcome all 12 of them. (Applause)
+As the [Minute Waltz](https://en.wikipedia.org/wiki/Minute_Waltz) fades away, once more, it's my huge pleasure to welcome our many listeners, not only in this country, but from around the world. Welcome to the program, this week, our 12-ish talented and articulate players of the game, who we'll introduce shortly. Please welcome all 12 of them! 
+
+> (Applause)
 
 As usual on this show, I'm going to ask them to speak. If they can on a subject I will choose. Now in the London version of this game. They have to do this without hesitation repetition or deviation. And the Manchester version of this game, they're all going to be talking about the same subject for 60 seconds and that subject is Robert Stevens.
 
 They can't challenge each other about their hesitation deviation repetition, which they would do on the London verse of the show. However, there can challenge them Robert. Yes. Well, well guessed, um, If you challenge them, I will stop the clock and you can explain your challenge if it's not consistent with the Robert Stevens ontology.
 
-Choose your challenges wisely. Uh, we're not keeping the score, but if you've got any scores to settle with any of these people, This is your chance. 
+Choose your challenges wisely. We're not keeping the score, but if you've got any scores to settle with any of these people, this is your chance! 
 
 ### Andrew Stewart {#ajstewart}
 
@@ -360,13 +399,13 @@ So we have to explain the rules of the game, a little bit. You do get your 60 se
 
 So our next panelist is Melanie Price. Now Melanie price was the executive assistant to Robert during his reign of terror. That the terror was really twofold because Not only was there. The terror of the Machiavellian leadership. There was there was brexit uh there was covid there was extensive faculty restructuring. Um, and well that was all against the background of trump version one just to add a nice little touch there.
 
-So uh, Melanie price is actually the reason that we're all still here because if she wasn't the good ship Kilburn would have sunk a long time ago with Captain Stevens and all the rest of us, on board the ship. So Melanie, Your subject is Robert Stevens? I need to start my timer, but yeah, your time starts well.
+So Melanie Price is actually the reason that we're all still here because if she wasn't the [good ship Kilburn](https://en.wikipedia.org/wiki/Kilburn_Building) would have sunk a long time ago with Captain Stevens and all the rest of us, on board the ship. So Melanie, your subject is Robert Stevens, your time starts now:
 
-> Okay. I started working as Robert's PA during the covid era. There were strange times indeed for all of us. I knew Robert from our time working for lovely Carol, but not too. Well, our working relationship was all by Zoom and email for the first year or so, however, we bonded like cheese and wine and needless to say I'm extremely fond of him, some observations about Robert.
+> Okay. I started working as Robert's PA during the COVID era. There were strange times indeed for all of us. I knew Robert from our time working for lovely Carole, but not too. Well, our working relationship was all by Zoom and email for the first year or so, however, we bonded like cheese and wine and needless to say I'm extremely fond of him, some observations about Robert.
 
 > He never gets angry. He has a wicked sense of humour and is extremely patient which are all the best ingredients of a great leader. To pushed cheese and pickled baguette from Pratt. None of a decent Brew is coming on my last PDR at camps. I was Melly's Ace and everything is cool.
 
-> I mean, she's probably my favourite P&DR feedback ever Rightly he seems to deny somebody's over and wears his shorts until his knees are too cold to carry on one year. We nearly made it to October. Rabbit. You're a legend and a fantastic human. It was a pleasure working for you and I wish you a very happy cheese filled retirement.
+> I mean, it's probably my favourite P&DR feedback ever rightly he seems to deny somebody's over and wears his shorts until his knees are too cold to carry on one year. We nearly made it to October. Rabbit. You're a legend and a fantastic human. It was a pleasure working for you and I wish you a very happy cheese filled retirement.
 
 Thanks Melanie
 
@@ -399,6 +438,8 @@ Our next speaker is Alice Larkin who is Professor of climate science and climate
 > Finally, and sincerely every stressful meeting every bad day, every apparent emergency can be overcome through humour. And for me, There's no one who can do that better than Robert.
 
 Thank you Alice.
+
+
 
 Perhaps, I think we had to take a second here and be very impressed that these speeches are all exactly within 60 seconds. But I I think we're moving on to the stage in the game where there might be some challenges. Um don't forget, you do have challenges, you can stop and uh stop the speakers.
 
@@ -468,11 +509,9 @@ Uh, our next speaker is Helen Parkinson, who is the European Bioinformatics Inst
 
 > And Robert hasn't been my head of school. Robert's been my friend, been my collaborator and actually the voice of reason and has been kind and generous and tactfully pointed out when I've been wrong about many, many things, When he was made head of school, he very kindly sent me the pack because I'd also been made of head of something that had cluster in the name and cluster was in the name for a reason because it was all a bit painful and Robert talked to me through all that, including querying the word cluster.
 
-> Kindly sent me all these materials from the head of school training. He said, you might want to read this, you might find it helpful. He was there when we in our worst times, he was there in our best times. He was there for some truly outstanding travel experiences. Getting to Bar Harbour Maine.
+> Kindly sent me all these materials from the head of school training. He said, you might want to read this, you might find it helpful. He was there when we in our worst times, he was there in our best times. He was there for some truly outstanding travel experiences. Getting to [Bar Harbor, Maine](https://en.wikipedia.org/wiki/Bar_Harbor,_Maine) together was a bit of an adventure. We taught in Portugal together. Several times where the hotel was terrible. The orange juice was terrible but the food was really really good. If you remember, Robert, and the students were super smart. I've enjoyed his voice of reason. Um, I'm an ontologist among other things.
 
-> Together was a bit of an adventure. We taught in Portugal together. Several times where the hotel was terrible. The orange juice was terrible but the food was really really good. If you remember, Robert, and the students were super smart. I've enjoyed his voice of reason. Um, I'm an ontologist among other things.
-
-> Ontologists are horribly picky and terribly pedantic, but Robert was always the calmest and most sensible person in any of those rooms including where Michael ashburner was standing on a chair shouting which Uh, which you some of you may remember. Um, so 10 seconds. I thought I'd gone over. I often do so Robert.Here's a delight to be here and see you. I have missed seeing you in person. That's been a really long time and not just has changed quite a lot. Had to get Cab from the station. Also Duncan said, I had to So much Robert for being my friend and my collaborator and the voice of reason.
+> Ontologists are horribly picky and terribly pedantic, but Robert was always the calmest and most sensible person in any of those rooms including where Michael ashburner was standing on a chair shouting which Uh, which you some of you may remember. Um, so 10 seconds. I thought I'd gone over. I often do so Robert.Here's a delight to be here and see you. I have missed seeing you in person. That's been a really long time and not just has changed quite a lot. Had to get a cab from the station. Also Duncan said, I had to So much Robert for being my friend and my collaborator and the voice of reason.
 
 > And for being you because all of the emails are delighted and I have to say the references to people that say The head of school, this person's fantastic. You should just hire them. Always always resulted in a hire and a fantastic person. Thank you. 
 
@@ -534,15 +573,11 @@ knitr::include_graphics("images/rdselfie.jpeg")
 
 > They're most of that time has been at the University of Manchester in the department of computer science, which is Ace Fab and groovy Uh, and it really has been fun and, and boring old farts like me. Always moan about how Dreadful everything has become, and it's all much better in my day.
 
-> Uh, but I still think the academic life is just such a cool job. Who else will pay you for doing more or less what you want? And you know, To hollowed out volcano might be chipping away at it, but it's still a great job. And Manchester computer science has been a really nice place to do it and it's I've always remember is Liz Kane here.
+> Uh, but I still think the academic life is just such a cool job. Who else will pay you for doing more or less what you want? And you know, To hollowed out volcano might be chipping away at it, but it's still a great job. And Manchester computer science has been a really nice place to do it and it's I've always remember is [Liz Caine](https://www.linkedin.com/in/lizcaine/) told me a great, a great story about [Dean Martin](https://en.wikipedia.org/wiki/Martin_Schr%C3%B6der_(chemist)) at uh, graduation said to said to Liz, what's it like working? such a grumpy Department and Liz just looked a bit beloved and said, but it's not And uh I think we might sometimes be a little spiky to those outside the department. But inside is actual rather nice here. I think and nice colleagues. And it really has been a groovy time. And I never thought I'd say this, I even enjoyed being head of department.
 
-> Yes. Liz, Kane told me a great, a great story about Dean Martin at uh, graduation said to said to Liz, what's it like working? Such a grumpy Department and Liz just looked a bit beloved and said, but it's not And uh I think we might sometimes be a little spiky to those outside the department. But inside is actual rather nice here. I think and nice colleagues. And it really has been a groovy time. And I I never thought I'd say this, I even enjoyed being head of departments.
+> And, I remember, relating to [Martin Schröder](https://en.wikipedia.org/wiki/Martin_Schr%C3%B6der_(chemist)). The first thing I said at a staff meeting Upon becoming head of Department or head of school as it was, and I stood up and I looked around the room, which was at least reasonably full, and I said, First thing I'd like to say is the innocent have nothing to fear and what did the audience? Do they laughed at me? And that is when Martin accused me of being a [Stalinist](https://en.wikipedia.org/wiki/Stalinism).
 
-> And, I remember. Relating to [Martin Schröder](https://en.wikipedia.org/wiki/Martin_Schr%C3%B6der_(chemist)). The first thing I said at a staff meeting Upon becoming head of Department or head of school as it was, and I stood up and I looked around the room, which was at least reasonably full, and I said, First thing I'd like to say is the innocent have nothing to fear and what did the audience? Do they laughed at me? And that is when Martin accused me of being a stalinist.
-
-> And as as Alice suggests, this has largely been my style in uh in meetings. I think it is difficult to take things too seriously. And as Alice also said, I did another. Head of school did comment when I picked a part, yet another university policy. That every policy forming panel body in the university should have a computer scientist on it because we actually read the words.
-
-> And no one else seems to do that. So, but uh, anyway, I shall, uh, I've, I've had one glass of wine and I and, and I'm already rambling on, um, but it has, it has just simply been wonderful working here. With a wonderful bunch of people. And uh, I'm very, very pleased and touched about how many people have turned up here.
+> And as as Alice Larkin suggests, this has largely been my style in uh in meetings. I think it is difficult to take things too seriously. And as Alice also said, I did another. Head of school did comment when I picked a part, yet another university policy. That every policy forming panel body in the university should have a computer scientist on it because we actually read the words. And no one else seems to do that. So, but uh, anyway, I shall, uh, I've, I've had one glass of wine and I and, and I'm already rambling on, um, but it has, it has just simply been wonderful working here. With a wonderful bunch of people. And uh, I'm very, very pleased and touched about how many people have turned up here.
 
 > For this bash. And do have a lovely time. Thank you very much.
 
