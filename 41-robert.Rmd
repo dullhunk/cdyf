@@ -160,7 +160,7 @@ Not much use to non-sighted readers
 
 One thing I remember, our first meeting, a PhD supervision meeting, I sent you an email with a list of things I wanted to discuss. And the thing that surprised me, was you'd memorised it all. Well, because you couldn't write that down, you couldn't rely on the visual cue and you didn't want to be using the screen reader presumably in the meeting. So though I think nine points on the on the agenda and you just memorised them all. Now a sat there thinking you've just read my email a day ago whenever it was and memorised it all I reached so it seemed remarkable but so you have to do all the time. 
 
-> So there's uh they're slightly snarky response to that all your points might well have been obvious and I could just work them out anyway, but the thing is human memory is great. Apart from that is really flaky. And most people use paper because the paper remembers. 
+> So there's a slightly snarky response to that all your points might well have been obvious and I could just work them out anyway, but the thing is human memory is great. Apart from that it is really flaky. And most people use paper because the paper remembers. 
 
 Or screens 
 
@@ -227,6 +227,7 @@ The next bit is one tune one podcast, one book one film. So let's start with one
 ```{r wikiheavy-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionheavy)"}
 knitr::include_graphics("images/wikiheavy.jpg")
 ```
+
 (ref:captionheavy) [I Want You (She's So Heavy)](https://en.wikipedia.org/wiki/I_Want_You_(She%27s_So_Heavy)) is a song by The Beatles from their 1969 album _Abbey Road_. The song is notable for its heavy bluesy guitar riff [@shesoheavy]
 
 Is there any particular reason that's important to you? Is it take you to a time and a place? 
@@ -238,20 +239,31 @@ effectively, you're not. You're very much so.
 
 
 ## One Podcast {#robcast}
- Okay. So that's one tune, lets move to one podcast, so I know you're you're a bit of a radio 4 junkie. So you have might have a bit of difficulty in choosing one
+Okay. So that's one tune, lets move to one podcast, so I know you're you're a bit of a radio 4 junkie. So you have might have a bit of difficulty in choosing one
  
  
- > If I had to choose one, I would make [More or Less](https://en.wikipedia.org/wiki/More_or_Less_(radio_programme)) or less on Radio 4 compulsory listening for the whole population because they, it looks at numbers in the news and pulls them apart usually. So Tim Harfor who's an economist and it's done in collaboration with the Open University. And typically, you know, people say there was this number in the news and I'm suspicious of it. Can you have a look at it? Yeah. Can they just put it apart is 
+> If I had to choose one, I would make [More or Less](https://en.wikipedia.org/wiki/More_or_Less_(radio_programme)) or less on Radio 4 compulsory listening for the whole population because they, it looks at numbers in the news and pulls them apart usually. So Tim Harfor who's an economist and it's done in collaboration with the Open University. And typically, you know, people say there was this number in the news and I'm suspicious of it. Can you have a look at it? Yeah. Can they just put it apart is 
  
  
- With a whole team of people? I mean, it's obviously not just him. It's this whole production team of staff that and statisticians and researchers that go and investigate the story behind the data.
+With a whole team of people? I mean, it's obviously not just him. It's this whole production team of staff that and statisticians and researchers that go and investigate the story behind the data.
+
+```{r wikimoreorless-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionmoreorless)"}
+knitr::include_graphics("images/wikimoreorless.jpg")
+```
+
+(ref:captionmoreorless) [More or Less](https://en.wikipedia.org/wiki/More_or_Less_(radio_programme)) is an investigative programme about the accuracy of numbers and statistics presented by [Tim Harford](https://en.wikipedia.org/wiki/Tim_Harford) [@moreorless]
 
 
 ## One book {#robook}
 
 And one book?
 
-> I have got my [Desert Island Disc](https://en.wikipedia.org/wiki/Desert_Island_Discs) lists of tunes, one book and luxury. So my book is the [Fall and Rise of Reginald Perrin](https://en.wikipedia.org/wiki/The_Fall_and_Rise_of_Reginald_Perrin) by [David Nobbs](https://en.wikipedia.org/wiki/David_Nobbs). So the book which got made into the 1970s television series issues much darker than the TV series. I read it and saw the television series when I was 11 or 12. And it was this man trapped in a tedious, middle management job and he just wants to cock a snoop, at typical jobs and careers and life. So he just threw it all up, right? And uh, Went on the road. And then came back as a different person and marriage his wife,  And, you know, he's massively anti-establishment and just cocking a snoop with everything I just thought it was wonderful and uh, as resulted in me, not being able to take anything very seriously. 
+> I have got my [Desert Island Disc](https://en.wikipedia.org/wiki/Desert_Island_Discs) lists of tunes, one book and luxury. So my book is the _[Fall and Rise of Reginald Perrin](https://en.wikipedia.org/wiki/The_Fall_and_Rise_of_Reginald_Perrin)_ by [David Nobbs](https://en.wikipedia.org/wiki/David_Nobbs). So the book [@fallandrise] which got made into the 1970s television series [@reginaldperrin] issues much darker than the TV series, see figure \@ref(fig:rossiter-fig). I read it and saw the television series when I was 11 or 12. And it was this man trapped in a tedious, middle management job and he just wants to cock a snoop, at typical jobs and careers and life. So he just threw it all up, right? And uh, Went on the road. And then came back as a different person and marriage his wife,  And, you know, he's massively anti-establishment and just cocking a snoop with everything I just thought it was wonderful and uh, as resulted in me, not being able to take anything very seriously. 
+
+```{r rossiter-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionrossiter)"}
+knitr::include_graphics("images/wikiperrin.jpg")
+```
+(ref:captionrossiter) Leonard Rossiter (1926 –1984) was an actor who starred as Reginald Perrin in sitcom _[Fall and Rise of Reginald Perrin](https://en.wikipedia.org/wiki/The_Fall_and_Rise_of_Reginald_Perrin)_ [@reginaldperrin] based on the novel by David Nobbs. [@fallandrise]
 
 Excellent. 
 
@@ -517,9 +529,9 @@ Thank you, Carole.
 
 The next guest is, Professor, Andrew brass. Andy was again, the third person on that, uh, interview panel, Andy your time, your time, your subject is Robert Stevens, 
 
-> your time Source. Now, Journey has been from a postdoc to a head of school and I think we helped two lessons to learn from that one is just be nice to people because you have no idea at what point they're becoming your new tarential boss. And so him becoming head of school isn't the complete reason that I actually led to a completely different faculty? Then to reflect upon sort of the rather Brave and foolhardy experiment of asking or allowing a smart ontologist and logician, that was in the cervic wit and a CBA mindset.
+> your time Source. Now, Journey has been from a postdoc to a head of school and I think we helped two lessons to learn from that one is just be nice to people because you have no idea at what point they're becoming your new tarential boss. And so him becoming head of school isn't the complete reason that I actually led to a completely different faculty? Then to reflect upon sort of the rather Brave and foolhardy experiment of asking or allowing a smart ontologist and logician, that was in acerbic wit and a CBA mindset.
 
-> And think about CBL, that's really important to take on such a critical leadership role. And I think all of us have, what does CBA mean can't be asked I wouldn't reduce it to it then. So I think all of us have got memories of some of classic emails we've had from Robert and I think my favourite iPad is one where I think it was something from faculty about how we were all going to have to do more with less.
+> And think about CBA, that's really important to take on such a critical leadership role. And I think all of us have, what does CBA mean can't be asked I wouldn't reduce it to it then. So I think all of us have got memories of some of classic emails we've had from Robert and I think my favourite iPad is one where I think it was something from faculty about how we were all going to have to do more with less.
 
 > And I think the email was something along the lines of That is all. And the amount of semantic content. In those six words was amazing, so whether it's guiding CSO? Well, through such a massively difficult time, or in nudging and corralling. Um, Deans. I think just a really wonderful example of just what generally authentic and slightly left field leadership can look like
 
@@ -527,14 +539,14 @@ Thank you, Andy.
 
 ### Sean Bechhofer {#seanb}
 
-Our next speaker is Sean Bechhofer, Sean. You were joined a postdoc. A similar time to Robert. I guess. I think he was roughly in the night in the 90s. Uh, so, uh, Robert Stevens, your time starts now. All right. 
+Our next speaker is Sean Bechhofer, Sean joined as a postdoc at a similar time to Robert. I guess. I think he was roughly in the night in the 90s. Uh, so, uh, Robert Stevens, your time starts now. All right. 
 
 
 > So I've worked a little bit in various roles since he came to Manchester uh research project is Ras. We've shared teaching and more. Recently, we attempted to herd this ship of unruly cats through some rather choppy Waters. But and in that time, I've learnt lots of things about anthology development and perhaps more than I'd ever want to know about cheese, potato varieties British history and some of the more obscure corners of the Radio 4 schedules.
 
 > But there's always been a real sense of fun and enjoyment working with Robert, even in the kind of really, really dark times. Um, he's one of the calmest most unflappable people I've ever worked with and he has a refreshingly small eagle, which is not something that one can always say about senior academics.
 
-> So, Duncan said, I said nothing too sentimental, but I'm gonna quote a Beatles lyric because I know Roberts loved from The Beatles and it's 
+> So, Duncan said nothing too sentimental, but I'm gonna quote a Beatles lyric because I know Roberts loved from The Beatles and it's: 
 
 > and in the end, the love you take is equal to the love, you make. [@theend] 
 
@@ -542,19 +554,19 @@ Our next speaker is Sean Bechhofer, Sean. You were joined a postdoc. A similar t
 knitr::include_graphics(rep("images/thend.jpg", 3))
 ```
 
-(ref:captionthend) The closing lyrics of [The End](https://en.wikipedia.org/wiki/The_End_(Beatles_song)). [@theend] CC BY-SA picture of a plaque of the The final words from the Abbey Road album by The Beatles by Andreas Thum on Wikimedia Commons [w.wiki/3LYVe](https://w.wiki/3LYVe)
+(ref:captionthend) The closing lyrics of [The End](https://en.wikipedia.org/wiki/The_End_(Beatles_song)). [@theend] CC BY-SA picture of a plaque of the final words from the [Abbey Road](https://en.wikipedia.org/wiki/Abbey_Road) album by The Beatles by Andreas Thum on Wikimedia Commons [w.wiki/3LYVe](https://w.wiki/3LYVe)
 
-> And I think the number of people gathered today is testament to the love that Robert has made in his time here. And I, then realised talking about Robert love making is probably not really. 
+> And I think the number of people gathered today is testament to the love that Robert has made in his time here. And I then realised talking about Robert love making is probably  appropriate.... 
 
-> To finish up. Finish up Robert. [KBO](https://conwaystewart.com/blogs/blog/churchill-heritage-collection-kbo)
+> To finish up, Robert: [KBO](https://conwaystewart.com/blogs/blog/churchill-heritage-collection-kbo)
 
 Thank you Sean.
 
 ### Helen Parkinson {#helenparkinson}
 
-Uh, our next speaker is Helen Parkinson, who is the European Bioinformatics Institute in Cambridge and is literally just got off the train out of the taxi. Congratulations on making it here. Your connection with Robert is ontological. Uh and continues to be, I think so. I'm going to say uh Helen Parkinson your your subject is Robert Stevens your time starts now
+Our next speaker is Helen Parkinson, from the European Bioinformatics Institute in Cambridge and is literally just got off the train out of the taxi. Congratulations on making it here. Your connection with Robert is ontological. Uh and continues to be, I think so. I'm going to say uh Helen Parkinson your your subject is Robert Stevens your time starts now
 
-> I'm sort of wishing I prepared a bit better at this point. People have got notes. Um Robert it is lovely to see you. I met Robert in 2001 because valwood was sick on Brasso and Robert was on the other side and went what's just happened? And I was like, yeah, it's bad.
+> I'm sort of wishing I prepared a bit better at this point. People have got notes. Um Robert it is lovely to see you. I met Robert in 2001 because [Val Wood](https://www.linkedin.com/in/valerie-wood-70475218/) was sick on [Brasso](https://en.wikipedia.org/wiki/Andy_Brass) and Robert was on the other side and went what's just happened? And I was like, yeah, it's bad.
 
 > And Robert hasn't been my head of school. Robert's been my friend, been my collaborator and actually the voice of reason and has been kind and generous and tactfully pointed out when I've been wrong about many, many things, When he was made head of school, he very kindly sent me the pack because I'd also been made of head of something that had cluster in the name and cluster was in the name for a reason because it was all a bit painful and Robert talked to me through all that, including querying the word cluster.
 
@@ -615,7 +627,7 @@ Robert Stevens (see figure \@ref(fig:rdselfie-fig)), your subject is Robert Stev
 ```{r rdselfie-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionrobertselfie)"}
 knitr::include_graphics("images/rdselfie.jpeg")
 ```
-(ref:captionrobertselfie) A studio selfie taken by the author after the _Hearing Your Future_ interview above in 2025.
+(ref:captionrobertselfie) A studio selfie taken by [Nicholas](https://en.wikipedia.org/wiki/Nicholas_Parsons) [Perkins](https://en.wikipedia.org/wiki/Sue_Perkins) after the _Hearing Your Future_ interview above in 2025.
 
 
 > They're most of that time has been at the University of Manchester in the department of computer science, which is Ace Fab and groovy Uh, and it really has been fun and, and boring old farts like me always moan about how dreadful everything has become, and it was all much better in my day.
@@ -625,10 +637,10 @@ knitr::include_graphics("images/rdselfie.jpeg")
 ```{r deanmartin-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captiondeanmartin)"}
 knitr::include_graphics("images/wikideanmartin.jpg")
 ```
-(ref:captiondeanmartin) [Dean Martin](https://en.wikipedia.org/wiki/Dean_Martin) (1917–1995), was an American singer, actor, comedian, and television personality. Nicknamed “The King of Coo“, he is regarded as one of the most popular entertainers of the 20th century. Dean Martin was also Robert Stevens nickname for his line managers line manager: [Dean](https://en.wikipedia.org/wiki/Dean_(education)) : [Martin](https://en.wikipedia.org/wiki/Martin_Schr%C3%B6der_(chemist)) 😎
+(ref:captiondeanmartin) [Dean Martin](https://en.wikipedia.org/wiki/Dean_Martin) (1917–1995), was an American singer, actor, comedian, and television personality. Nicknamed “The King of Cool“, he is regarded as one of the most popular entertainers of the 20th century. Dean Martin was also Robert Stevens nickname for his line managers, line manager: [Dean](https://en.wikipedia.org/wiki/Dean_(education)) : [Martin](https://en.wikipedia.org/wiki/Martin_Schr%C3%B6der_(chemist)) 😎
 
 
-> And, I remember, relating to [Dean](https://en.wikipedia.org/wiki/Dean_(education)) [Martin Schröder](https://en.wikipedia.org/wiki/Martin_Schr%C3%B6der_(chemist)). The first thing I said at a staff meeting Upon becoming head of Department or head of school as it was, and I stood up and I looked around the room, which was at least reasonably full, and I said, First thing I'd like to say is the innocent have nothing to fear and what did the audience? Do they laughed at me? And that is when Martin accused me of being a [Stalinist](https://en.wikipedia.org/wiki/Stalinism).
+> And, I remember, relating to [Dean](https://en.wikipedia.org/wiki/Dean_(education)) [Martin (Schröder)](https://en.wikipedia.org/wiki/Martin_Schr%C3%B6der_(chemist)). The first thing I said at a staff meeting upon becoming head of department (or head of school as it was), and I stood up and I looked around the room, which was at least reasonably full, and I said, first thing I'd like to say is the innocent have nothing to fear and what did the audience? Do they laughed at me? And that is when Martin accused me of being a [Stalinist](https://en.wikipedia.org/wiki/Stalinism).
 
 > And as as Alice Larkin suggests, this has largely been my style in uh in meetings. I think it is difficult to take things too seriously. And as Alice also said, I did another. Head of school did comment when I picked a part, yet another university policy. That every policy forming panel body in the university should have a computer scientist on it because we actually read the words. And no one else seems to do that. So, but uh, anyway, I shall, uh, I've, I've had one glass of wine and I and, and I'm already rambling on, um, but it has, it has just simply been wonderful working here. With a wonderful bunch of people. And uh, I'm very, very pleased and touched about how many people have turned up here for this bash. And do have a lovely time. Thank you very much.
 
@@ -639,19 +651,31 @@ So um we hope you enjoy them. Including money and cheese. Yeah. So it's just a s
 
 ## Sailing By {#sailingby}
 
-_Sailing By_ is a short piece of music best known in the UK as the nightly prelude before the late Shipping Forecast on BBC Radio at around 00:45hrs, see figure \@ref(fig:sailingby-vid). Its tune is repetitive, assisting in its role of serving as a signal for sailors tuning in to be able to easily identify the radio station. [@sailingby;@soulingby]
+_Sailing By_ is a short piece of music best known in the UK as the nightly prelude before the late Shipping Forecast on Radio Kilburn at around 00:45hrs, see figure \@ref(fig:sailingby-vid) and section \@ref(shippingforecast). Sailing By has repetitive tune, serving as a signal for sailors tuning in to be able to easily identify the radio station. [@sailingby;@soulingby]
 
 ```{r sailingby-vid, echo = FALSE, fig.align = "center", out.width = "99%", fig.cap = "(ref:captionsailingby)"}
 knitr::include_url('https://www.youtube.com/embed/dFdas-kMF74')
 ```
 
-(ref:captionsailingby) _Sailing By_ composed by Ronald Binge [@sailingby], and performed by the Alan Perry/William Gardner Orchestra, this is the version used by the BBC for its late night shipping forecast published by Mark Holding.
+(ref:captionsailingby) _Sailing By_ composed by [Ronald Binge](https://en.wikipedia.org/wiki/Ronald_Binge) [@sailingby], and performed by the Alan Perry/William Gardner Orchestra, this is the version used by the BBC for its late night shipping forecast and published here by [Mark Holding](https://www.imdb.com/name/nm0390364/).
 
 
 ## Shipping Forecast {#shippingforecast}
 
-The Shipping Forecast is a BBC Radio broadcast of weather reports and forecasts for the seas around the British Isles. It is produced by the Met Office and broadcast by BBC Radio 4 on behalf of the Maritime and Coastguard Agency. 
+And now on Radio Kilburn, the [Shipping Forecast](https://en.wikipedia.org/wiki/Shipping_Forecast), issued by the [Met Office](https://en.wikipedia.org/wiki/Met_Office) on behalf of the [Maritime and Coast Guard agency](https://en.wikipedia.org/wiki/Maritime_and_Coastguard_Agency) at 0015 on Tuesday the 23rd of September 2025. 
 
+The general synopsis at 1800:
+
+High, Northeast Shannon. 1031 expected 40s with little change by 1800 Tuesday. 
+
+The area forecast for the next 24 hours.
+
+**Viking, North Utsira**. Northerly or northwesterly three or four becoming variable three or less showers good. Occasionally moderate. 
+
+**South Utsira** Northerly or northwesterly three or four occasionally five at first. And two later showers good occasionally moderate, 
+
+
+**Forties, Cromarty**. Northwest four to six becoming variable three or less than the coming. South three or four later in Cromarty showers good occasionally moderate... 
 
 ## Audio podcast on YouTube {#robyou}
 
