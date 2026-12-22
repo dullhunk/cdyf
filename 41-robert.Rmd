@@ -1,17 +1,16 @@
 # Robert's Story {#robert}
 
-Meet [Robert Stevens](https://en.wikipedia.org/wiki/Robert_Stevens_(scientist)), shown in figure \@ref(fig:robert-fig). After 29 years of service and leadership at the University of Manchester, he retired in 2025. We marked the occasion with two things:
+Meet [Robert Stevens](https://en.wikipedia.org/wiki/Robert_Stevens_(scientist)), shown in figure \@ref(fig:robert-fig). After 29 years of service and leadership at the University of Manchester, he retired in 2025. We marked the occasion with two events:
 
-1. This interview with Robert, section \@ref(roberts-story)
-1. A recording of a special episode of _Just a Minute_ see section \@ref(justaminute)
+1. This _Hearing Your Future_ interview with Robert, section \@ref(roberts-story)
+1. A recording of a special episode of _Just a Minute_ (with Robert Stevens) see section \@ref(justaminute)
 
 The transcript of this episode below has been made using speech to text software, and therefore contains some errors. See disclaimer in section \@ref(rdisclaimer)
-
 
 ```{r robert-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionrobert)"}
 knitr::include_graphics("images/wikirds.jpg")
 ```
-(ref:captionrobert) [Robert Stevens](https://en.wikipedia.org/wiki/Robert_Stevens_(scientist)) is an [Emeritus](https://en.wikipedia.org/wiki/Emeritus) Professor of Computer Science at the University of Manchester. CC BY-SA portrait of Robert Stevens by Sean Bechhofer on Wikimedia Commons [w.wiki/3Gzxe](https://w.wiki/3Gzxe) adapted using the Wikipedia App. 😎
+(ref:captionrobert) [Robert Stevens](https://en.wikipedia.org/wiki/Robert_Stevens_(scientist)) is an [Emeritus](https://en.wikipedia.org/wiki/Emeritus) Professor of Computer Science at the University of Manchester. CC BY-SA portrait of Robert Stevens by Sean Bechhofer on Wikimedia Commons [w.wiki/3Gzxe](https://w.wiki/3Gzxe) adapted using the Wikipedia App [apple.co/4kpKzk5](https://apple.co/4kpKzk5). 😎
 
 (ref:podcastblurb)
 
@@ -55,10 +54,10 @@ Yes good and once you graduated you're making decisions about, you know, you've 
 ```{r trp-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captiontrp)"}
 knitr::include_graphics("images/wikitrp.jpg")
 ```
-(ref:captiontrp) Robert started a PhD working on the[Tryptophan repressor](https://en.wikipedia.org/wiki/Tryptophan_repressor), a transcription factor which controls the [transcription](https://simple.wikipedia.org/wiki/Transcription_(genetics)) of DNA found in bacteria and is involved in regulating the metabolism of the [amino acid](https://en.wikipedia.org/wiki/Amino_acid) tryptophan. 🧬
+(ref:captiontrp) Robert started a PhD working on the [Tryptophan repressor](https://en.wikipedia.org/wiki/Tryptophan_repressor), a factor controlling the [transcription](https://simple.wikipedia.org/wiki/Transcription_(genetics)) of DNA found in bacteria and is involved in regulating the metabolism of the [amino acid](https://en.wikipedia.org/wiki/Amino_acid) [tryptophan](https://en.wikipedia.org/wiki/Tryptophan). 🧬
 
 
-Yes and computers were the obvious thing to do. Yeah, at that point, if you couldn't see Are you using? What was, what kind of computation were you using in the lab were you using? Was there and computational? Because I think in their wet lab, it was all just doing.
+Yes and computers were the obvious thing to do at that point, if you couldn't see Are you using? What was, what kind of computation were you using in the lab were you using? Was there and computational? Because I think in their wet lab, it was all just doing.
 
 > My chemistry course was at the University of Bristol. In my undergraduate degree, we used to computer once to do some plotting of data. And that was it. They had Bristol Jessica, as I was leaving, Mr. Just got hold of an Evelyn's and Sutherland, [protein structure prediction](https://en.wikipedia.org/wiki/Protein_structure_prediction) manipulating computer. Yeah, where you try and fit [protein sequences](https://en.wikipedia.org/wiki/Protein_primary_structure)cont to contour maps of electron, density, and proteins to try and work out what the structure was. This is pretty radical. Yeah, up until that point buying counters with the computers have been Schools [Commodore PET](https://en.wikipedia.org/wiki/Commodore_PET), see figure \@ref(fig:wikicommodorepet-fig), which my mum had brought home for from school, right? So, look at that kind of thing. To look after a one small computer, the one school computer After that, though the the next company trying that was sort of As with a lot of people of my generation was the [BBC microcomputer](https://en.wikipedia.org/wiki/BBC_Micro), and there was one in the lab where I was doing like PhD and after my site was going, I got hold of a screen reader, my mum and dad bought four, it happened and could get them on a, on a BBC micro or a Commodore PET. No, an external bit of software, right? You had to plug in a speech synthesiser, right? And one of the people in the lab knew quite a lot about computers, and it was someone called [Richard Reece](https://www.linkedin.com/in/prof-richard-reece/), right, who you might remember, who was high up in the teaching hierarchy at this University.
 
@@ -71,7 +70,7 @@ Oh, right? A few years ago, right?
 
 > And was the only person in the University, he knew me when I could see. So I played with the BBC micro computer just to sort of learn how to do it. But then so this is uh obviously just a tool of curiosity, but this is then an essential well it's a way, it's a mean to an end because I think up until computers came around and we're talking the sixties here, blind people did piano tuning, working for the [RNIB](https://en.wikipedia.org/wiki/Royal_National_Institute_of_Blind_People), see figure \@ref(fig:rnib-fig), physiotherapy, being a solictor and that was about it otherwise, and it's still true today that **75% of registered blind people of employable age are unemployed**. Which is still pretty shocking, But computers, no matter how inaccessible they were at the time, offered people a route to do something with their brains. 
 
-Yeah. Yeah. 
+Yeah. 
 
 ```{r rnib-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionrnib)"}
 knitr::include_graphics("images/wikirnib.jpeg")
@@ -90,7 +89,14 @@ knitr::include_graphics("images/wiki286.jpg")
 
 You're talking Windows?
 
-> No windows, we're talking [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) wasn't in excessive [Graphical User Interfaces](https://en.wikipedia.org/wiki/Graphical_user_interface) (GUI) were a big no-no until I got here late 90s, they became much more accessible. 
+> No windows, we're talking [MS-DOS](https://en.wikipedia.org/wiki/MS-DOS) (see figure \@ref(fig:msdos-fig)) wasn't in excessive [Graphical User Interfaces](https://en.wikipedia.org/wiki/Graphical_user_interface) (GUI) were a big no-no until I got here late 90s, they became much more accessible. 
+
+```{r msdos-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionmsdos)"}
+knitr::include_graphics("images/wikimsdos.jpg")
+```
+
+(ref:captionmsdos) MS-DOS is an operating system for x86-based personal computers. MS-DOS was the main operating system for IBM PC compatibles during the 1980s, from which point it was gradually superseded by operating systems offering a graphical user interface (GUI), in various generations of the graphical Microsoft Windows operating system.
+
 
 The [command line](https://en.wikipedia.org/wiki/Command-line_interface) was king, was readable 
 
@@ -174,13 +180,20 @@ A very [stoic](https://en.wikipedia.org/wiki/Stoicism) attitude too, I'm not kno
 
 > Well, yes, man. The dangerous is that sounds complacent and arrogant and I know my experience is only my own, I'm not saying that all blind people could, or all disabled people could have done what I've, you know, circumstances during all these obvious caveats but You know. 
 
-And to be supportive. I mean I guess people like your wife have been a key to helping you as well as colleagues and 
+And to be supportive, I mean I guess people like your wife have been a key to helping you as well as colleagues and 
 
-> computer science at Manchester, Is full of great people. Yeah. And Yeah. I'm a big collaborator. I've got lots of other people to work. Do the bits I can't do. Yeah. And I try and give as much as I take. I might not always be successful, but its full of great people. Both support staff and and other academics. And Mean, I don't know because I can't see them. They might be panicking all the time, but, you know, I just turn up and I do stuff and everyone's very accepting and they argue with me, if they think I'm wrong, we just sort of decide what we're going to do and do it.
+> computer science at Manchester, Is full of great people. Yeah. And Yeah. I'm a big collaborator. I've got lots of other people to work. Do the bits I can't do. Yeah. And I try and give as much as I take. I might not always be successful, but its full of great people. Both support staff and and other academics. And I mean, I don't know because I can't see them. They might be panicking all the time, but, you know, I just turn up and I do stuff and everyone's very accepting and they argue with me, if they think I'm wrong, we just sort of decide what we're going to do and do it.
 
 ## Minority Report
 
-So, I mean, being so being, uh, being a member of a minority group and in being visually impaired is, is sometimes a challenge for people. You talked about how, how you can get around that, but what could employers and universities do to make workplaces like this one more accessible to visually impaired people?
+So, being a member of a minority group and in being visually impaired is, sometimes a challenge for people.
+
+```{r minorityrds-fig, echo = FALSE, fig.align = "center", out.width = "99%", fig.cap = "(ref:captionrdsminority)"}
+knitr::include_graphics("images/minority-report.jpeg")
+```
+(ref:captionrdsminority) What is it like to be a member of a minority group?  Inspired by the book [@theminorityreport] and its film adaptation [@minorityreport], we asked Robert what its like to be in visually impaired minority group. *The Minority Report* is short story by Philip K. Dick first published by *[Fantastic Universe](https://en.wikipedia.org/wiki/Fantastic_Universe)* magazine in 1956. Public domain image of magazine cover by [Ed Emshwiller](https://en.wikipedia.org/wiki/Ed_Emshwiller) via Wikimedia Commons [w.wiki/5Swn](https://w.wiki/5Swn) adapted using the Wikipedia app [apple.co/4kpKzk5](https://apple.co/4kpKzk5).
+
+You talked about how, how you can get around that, but what could employers and universities do to make workplaces like this one more accessible to visually impaired people?
 
 > I mean the other thing I would add is I'm also I'm white and male. Must ameliorate, these things. But its the usual story about diversity, that you don't appoint people who are just like you and it's a sort of fundamental attitude that we You know, as you well know we've always struggled in computer science to get women interested. The problems are further back. I think in British Society. computers are for boys. Yeah, which is a particularly sort of North American UK thing, which is very different elsewhere in the world. And there's all that talent out there, you know, from all the people who aren't, you know, white men.
 
@@ -198,7 +211,17 @@ We're saying goodbye to it!
 
 ## You are the next Vice Chancellor
 
-So you mentioned senior management there. So in terms of the next question is, you're the next Vice Chancellor. So this is a hypothetical question because you clearly you don't want to be the next vice chancellor but let's say you are, what would you do to make to improve what University does.
+So you mentioned senior management there. So in terms of the next question is, you're the next Vice Chancellor, see figure \@ref(fig:rdsvc-fig).
+
+```{r rdsvc-fig, echo = FALSE, fig.align = "center", out.width = "98%", fig.cap = "(ref:captionrdsvc)"}
+knitr::include_graphics("images/duncan-ivison-wiki.jpg")
+```
+
+(ref:captionrdsvc)  [Duncan Ivison](https://en.wikipedia.org/wiki/Duncan_Ivison) has served as Vice Chancellor (VC) of the University of Manchester since 2024 when he took over from [Nancy Rothwell](Nancy Rothwell). If Robert Stevens “swept to power” as VC, what would he change about the University of Manchester? [CC BY](https://creativecommons.org/licenses/by/2.0/deed.en) portrait of Duncan Ivison on Wikimedia Commons [w.wiki/DVD8](https://w.wiki/DVD8) adapted using the Wikipedia app [apple.co/4kpKzk5](https://apple.co/4kpKzk5).
+
+
+
+So this is a hypothetical question because you clearly you don't want to be the next vice chancellor but let's say you are, what would you do to make to improve what University does.
 
 > Academics, love moaning and and I will moan along with the best academic, but I still think the academic life is wonderful. Yeah. What job can I get paid to largely do what the hell I want. Nevertheless, 
 
@@ -254,7 +277,7 @@ knitr::include_graphics("images/wikimoreorless.jpg")
 (ref:captionmoreorless) [More or Less](https://en.wikipedia.org/wiki/More_or_Less_(radio_programme)) is an investigative programme about the accuracy of numbers and statistics presented by [Tim Harford](https://en.wikipedia.org/wiki/Tim_Harford) [@moreorless]
 
 
-## One book {#robook}
+## One Book {#robook}
 
 And one book?
 
@@ -295,7 +318,14 @@ Okay good. So that's um, Add one, two in one book, one podcast.
 
 ## Time traveller {#robertime}
 
-The last things is time traveller. So I ask all the guests on a show, our colleagues, in the physics department have lent us their time machine. You can, you can step in that time. You can go back to meet yourself either as perhaps starting a degree or and/or starting a PhD, what would you tell your former self? 
+The last things is time traveller. So I ask all the guests on this show, our colleagues, in the physics department have lent us their time machine, shown in figure \@ref(fig:delorean-fig). 
+
+```{r delorean-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captiondelorean)"}
+knitr::include_graphics("images/wikidelorean.jpg")
+```
+(ref:captiondelorean) Chris Parkes, head of the [Department of Physics and Astronomy](Department of Physics and Astronomy, University of Manchester), has lent his [DeLorean time machine](DeLorean time machine) and assured us it works. We've set the controls to travel back to the start of Robert's degree in 1983, what would he tell his former self and fellow students about getting the most from their short time at University? Picture of the control panel from _Back to the Future_ [@backtothefuture] by DukeNukeIt via Wikimedia Commons [w.wiki/3Lpv6](https://w.wiki/3Lpv6) adapted using the Wikipedia app [apple.co/4kpKzk5](https://apple.co/4kpKzk5). ⏰
+
+You can step back in time. You can go back to meet yourself either as perhaps starting a degree or and/or starting a PhD, what would you tell your former self? 
 
 > Enjoy yourself. It's going to be really great, a PhD is a luxury career, a PhD is a luxury thing to do and it's just been a laugh really. 
 
@@ -402,14 +432,14 @@ This episodecontains two shows carefully spliced together by those errant elves:
 1. _Hearing Your Future_, an interview with Robert Stevens, see section \@ref(roberts-story)
 1. _Just a Minute_, with Robert Stevens, see section \@ref(jamstvens)
 
-Robert's view of the world is described in an Artificially Intelligent piece of software called an [ontology](https://en.wikipedia.org/wiki/Web_Ontology_Language). There's a lot of stuff in his ontology: pizzas, cheese, wine, proteins, heraldry, family history and there's a special class you need to know about called 
+Robert's view of the world is described in an Artificially Intelligent piece of software called an [ontology](https://en.wikipedia.org/wiki/Web_Ontology_Language). There's a lot of stuff in his ontology: from proteins to pizzas, [@pizzas], from cheese, tea and wine to heraldry, family history. There's one very special class you need to know about called 
 
 > `THINGS_THAT_ROBERT_TAKES_SERIOUSLY`
 
- There's good news and bad news about this class:
+ There's good news and bad news about this particularclass:
 
 * The **GOOD NEWS** is that Robert Stevens is **NOT** a member of the class of things that Robert Stevens takes seriously. One of the pleasures of working with Robert is that he doesn't take himself too seriously
-* The **BAD NEWS** is that unless you are a kind of cheese, a type of wine or Robert's wife (Mary Rose), you are **NOT** a member of that class either!
+* The **BAD NEWS** is that unless you are a kind of cheese, a type of tea or Robert's wife (Mary Rose), you are **NOT** a member of that class either!
 
 We hope enjoy NOT taking this episode very seriously, especially those of you that were unable to join us on the day: Jim Miles, Steve Furber, Toby Howard, Ian Horrocks, Joanne Luciano, Michael Bada, Simon Jupp, Paul Fisher, Sarah Sharples, Rachel Brenchley, Hannah Cousins, Chris Taylor, Nick Drummond, Matthew Horridge, Richard Reece, Andy Dearden, Peter Green and Martin Schroder, Chris Wroe, Jez Lloyd, Jun Zhao, Pejman Saeghe, Kostas Sechidis, Eleni Mikroyannidi, Chiara Del Vescovo, James Eales, Geraint Duck, Oscar Flórez-Vargas, Holger Knublauch, Nicolas Matentzoglu, Katy Wolstencroft, Mikel Egaña Aranguren, Valerie Wood, Alan Rector, Pinar Alper,, Daniele Turi, Birte Glimm, Anil Wipat, Graham Gough, Mark Musen, Rafael Gonçalves, Liz Caine, Kim Graakjaer and Duncan Ivison. 
 
@@ -442,17 +472,23 @@ Anyway? Your subject is Robert Stevens your time your time starts. Now, okay.
 
 > Robert When I was signing your Robert, when I was signing your card, I knew, just just my personal heartfelt, the messages were that had been written by others. This suggests one of two things to me either you have become and achieved a mother Teresa level of respect amongst all your friends and colleagues. You know so much gossip and dirt. I've heard so many people that were all absolutely desperate to stay in your good books. As the second is true, then the amount of hyperbole and different shanty by each of your colleagues lightly corresponds to the amount of Gossip that you have on each of them. So now Lou Robert you're clearly one of the greatest human beings that has ever walked on this Earth and I will forever remain your most humble servant.
 
-
-Um, I should explain the rules of the game for people who don't listen to radio for. I understand, you know, we're an inclusive and diverse uh department and we don't want to discriminate people against people who don't listen to Radio 4. The way this game. Apparently, there are people who don't listen to Radio 4 panel games, uh, some of them are in this room.
+Thank you Andrew, I should explain the rules of the game for people who don't listen to BBC Radio 4. I understand, you know, we're an inclusive and diverse department and we don't want to discriminate against people who don't listen to Radio 4. The way this game. Apparently, there are people who don't listen to Radio 4 panel games, some of them are in this room.
 
 So we have to explain the rules of the game, a little bit. You do get your 60 seconds as I said and I will blow the whistle when the 60 seconds are up. 
 
 
 ### Melanie Price {#melaniep} 
 
-So our next panelist is Melanie Price. Now Melanie price was the executive assistant to Robert during his reign of terror. That the terror was really twofold because Not only was there. The terror of the Machiavellian leadership. There was there was brexit uh there was covid there was extensive faculty restructuring. Um, and well that was all against the background of trump version one just to add a nice little touch there.
+So our next panelist is Melanie Price. Now Melanie Price was the Executive Assistant (EA) to Robert during his reign of terror. The terror was really twofold because not only was there the terror of the Machiavellian leadership, see figure \@ref(fig:robertiavelli-fig). There was [Brexit](https://en.wikipedia.org/wiki/Brexit) there was [COVID](https://en.wikipedia.org/wiki/COVID-19_pandemic) there was extensive faculty restructuring. That was all against the background of [Trump version 1.0](https://en.wikipedia.org/wiki/First_presidency_of_Donald_Trump), just to add a nice little touch there.
 
-So Melanie Price is actually the reason that we're all still here because if she wasn't the [good ship Kilburn](https://en.wikipedia.org/wiki/Kilburn_Building) would have sunk a long time ago with Captain Stevens and all the rest of us, on board the ship. So Melanie, your subject is Robert Stevens, your time starts now:
+```{r robertiavelli-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionrobertiavelli)"}
+knitr::include_graphics("images/machiavelli.jpg")
+```
+
+(ref:captionrobertiavelli) As a leader, is it better to be `loved` or `feared`? Public domain image of a portrait of Niccolò Machiavelli by [Santi di Tito](https://en.wikipedia.org/wiki/Santi_di_Tito) on Wikimedia Commons [w.wiki/5FCv](https://w.wiki/5FCv) and adapted using the Wikipedia app [apple.co/4kpKzk5](https://apple.co/4kpKzk5)  
+
+
+So Melanie Price is actually the reason that we're all still here because if she wasn't the [good ship Kilburn](https://en.wikipedia.org/wiki/Kilburn_Building) (see figure \@ref(fig:kilburnbuilding-fig)) would have sunk a long time ago with Captain Stevens and all the rest of us crew, on board the ship. So Melanie, your subject is Robert Stevens, your time starts now:
 
 > Okay. I started working as Robert's PA during the COVID era. There were strange times indeed for all of us. I knew Robert from our time working for lovely Carole, but not too. Well, our working relationship was all by Zoom and email for the first year or so, however, we bonded like cheese and wine and needless to say I'm extremely fond of him, some observations about Robert.
 
@@ -464,18 +500,18 @@ So Melanie Price is actually the reason that we're all still here because if she
 knitr::include_graphics("images/wikikilburn.jpg")
 ```
 
-(ref:captionkilburnbuilding) The good ship Kilburn, aka [Kilburn Building](https://en.wikipedia.org/wiki/Kilburn_Building), previously known by the imaginative name of the COMPUTER BUILDING, is home to the Department of Computer Science and named after [Tom Kilburn](https://en.wikipedia.org/wiki/Tom_Kilburn) who was head of the Department from 1964 to 1980
+(ref:captionkilburnbuilding) Setting sail from the [Port of Manchester](https://en.wikipedia.org/wiki/Port_of_Manchester) in 1972, the good ship Kilburn, also known as the [Kilburn Building](https://en.wikipedia.org/wiki/Kilburn_Building), is home to the Department of Computer Science. She is named after [Tom Kilburn](https://en.wikipedia.org/wiki/Tom_Kilburn) (1921–2001) who served as head of the Department from 1964 to 1980. Picture of the Kilburn Building by [Stephen Richards](https://www.geograph.org.uk/profile/34784) via Wikimedia Commons [w.wiki/3LpKF](https://w.wiki/3LpKF) adapted using the Wikipedia App [apple.co/4kpKzk5](https://apple.co/4kpKzk5). ⛵️
 
 Thanks Melanie
 
 ### Sarah Mulholland {#smulholland}
 
-I'm gonna sit down because I'm getting too old to stand up for long periods of time. And our next panelist is Sarah Mulholland who Served as head of school operations, and Robert referred to people in you were based in the [engineering building](https://en.wikipedia.org/wiki/Nancy_Rothwell_Building) (see figure \@ref(fig:engineeringbuilding-fig)). weren't you, alongwith our next, guest Alice?
+I'm gonna sit down because I'm getting too old to stand up for long periods of time. And our next panelist is Sarah Mulholland who served as head of school operations, and Robert referred to people in you were based in the [engineering building](https://en.wikipedia.org/wiki/Nancy_Rothwell_Building) (see figure \@ref(fig:engineeringbuilding-fig)). weren't you, alongwith our next, guest Alice?
 
 ```{r engineeringbuilding-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionengineeringbuiling)"}
 knitr::include_graphics("images/wikiengineeringbuilding.jpg")
 ```
-(ref:captionengineeringbuiling) The engineering building, subsequently named the [Nancy Rothwell Building](https://en.wikipedia.org/wiki/Nancy_Rothwell_Building) was (allegedly) the location of the hollowed out volcano shown in figure \@ref(fig:volcano-fig).
+(ref:captionengineeringbuiling) The engineering building, now named the [Nancy Rothwell Building](https://en.wikipedia.org/wiki/Nancy_Rothwell_Building) was (allegedly) the location of the hollowed out volcano shown in figure \@ref(fig:volcano-fig).
 
 As a very famous expression that wasn't used widely elsewhere in the faculty (of Science & Engineering), it was the **hollowed out volcano**, see figure \@ref(fig:volcano-fig). So we're very honoured to have two people from the hollowed out volcano here today. I'm being challenged already. Sarah Mulholland your subject is Robert Stevens, your time starts now. 
 
@@ -527,7 +563,7 @@ So we're going to start with our first Professor Norman Paton, see figure \@ref(
 ```{r paton-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionpaton)"}
 knitr::include_graphics("images/wikipaton.jpg")
 ```
-(ref:captionpaton) [Norman Paton](https://en.wikipedia.org/wiki/Norman_Paton) has been a Professor of Computer Science at the University of Manchester since 2000; he previously worked as a lecturer at Heriot-Watt University and a Research Assistant at Aberdeen University. In Manchester, he has held a variety of roles, including Head of School, Director of Teaching Strategy, Director of the Research School and Director of Postgraduate Taught Programmes in Computer Science. Portrait of Norman wearing a traditional scottish [kilt](https://en.wikipedia.org/wiki/Kilt) from Wikimedia Commons [w.wiki/3LPAk](https://w.wiki/3LPAk) adapted using the Wikipedia App. 🏴󠁧󠁢󠁳󠁣󠁴󠁿
+(ref:captionpaton) [Norman Paton](https://en.wikipedia.org/wiki/Norman_Paton) has been a Professor of Computer Science at the University of Manchester since 2000; he previously worked as a lecturer at Heriot-Watt University and a Research Assistant at Aberdeen University. In Manchester, he has held a variety of roles, including Head of School, Director of Teaching Strategy, Director of the Research School and Director of Postgraduate Taught Programmes in Computer Science. Portrait of Norman wearing a traditional scottish [kilt](https://en.wikipedia.org/wiki/Kilt) from Wikimedia Commons [w.wiki/3LPAk](https://w.wiki/3LPAk) adapted using the Wikipedia App [apple.co/4kpKzk5](https://apple.co/4kpKzk5)  🏴󠁧󠁢󠁳󠁣󠁴󠁿
 
 Thank you Norman. 
 
