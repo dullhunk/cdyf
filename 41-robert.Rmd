@@ -1,11 +1,11 @@
 # Robert's Story {#robert}
 
-Meet [Robert Stevens](https://en.wikipedia.org/wiki/Robert_Stevens_(scientist)), shown in figure \@ref(fig:robert-fig). After 29 years of service and leadership at the University of Manchester, he retired in 2025. We marked the occasion with two events:
+Meet [Robert Stevens](https://en.wikipedia.org/wiki/Robert_Stevens_(scientist)), shown in figure \@ref(fig:robert-fig). After 29 years of service and leadership at the University of Manchester, he retired in 2025. We marked the occasion with two special events:
 
-1. This _Hearing Your Future_ interview with Robert, section \@ref(roberts-story)
-1. A recording of a special episode of _Just a Minute_ (with Robert Stevens) see section \@ref(justaminute)
+1. A _Hearing Your Future_ interview with Robert, in which he spoke about his journey from  biochemistry to computing and picked one tune, one book, one podcast and one film to take with him as we cast him away to his [Desert Island in Sheffield](https://en.wikipedia.org/wiki/Desert_Island_Discs), see section \@ref(roberts-story)
+1. An episode of _Just a Minute_ (with Robert Stevens) recorded in front of a live studio audience in the Kilburn building, see section \@ref(justaminute)
 
-The transcript of this episode below has been made using speech to text software, and therefore contains some errors. See disclaimer in section \@ref(rdisclaimer)
+The transcript of both these episodes can be found below. They have been made using speech to text software and therefore contains some errors. See disclaimer in section \@ref(rdisclaimer)
 
 ```{r robert-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionrobert)"}
 knitr::include_graphics("images/wikirds.jpg")
@@ -23,7 +23,7 @@ cat('<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://
 
 So welcome Robert, thank you for coming on the show. Let's start with well, can you say a little bit about who you are and how you came to be here. 
 
-> Well I'm Robert Stevens a long long time ago, 1983 to 1986 my first degree was in biochemistry and for some reasons, we'll come on to, I ended up in computer science, then [postdocs](https://en.wikipedia.org/wiki/Postdoctoral_researcher) and a lectureship through Senior Lecturer, [Reader](https://en.wikipedia.org/wiki/Reader_(academic_rank)), Professor and then Head of Department and then returning to be just another member of staff. And then retirement. That's the timeline 
+> Well I'm Robert Stevens a long long time ago, 1983 to 1986 my first degree was in biochemistry and for some reasons we'll come on to, I ended up in computer science, then [postdocs](https://en.wikipedia.org/wiki/Postdoctoral_researcher) and a lectureship through Senior Lecturer, [Reader](https://en.wikipedia.org/wiki/Reader_(academic_rank)), Professor and then Head of Department and then returning to be just another member of staff. And then retirement. That's the timeline 
 
 So you actually retired on Friday.
 
@@ -357,7 +357,24 @@ Yeah, yeah.
 
 Excellent so that's the time traveller piece. We've talked, I think we've covered I think this is going to talk more about is your PhD and bioinformatics we've covered that in the first bit. So I'll move on to one of the other things significant things you did in, your career was serve head of Department as our third, longest serving department. You had some unique challenges in that. So, you were head of Department during, It's always a challenging post, but you had Brexit, you had COVID, and restructuring faculty. And you also had a sort of a big spike in student numbers caused by some of those circumstances. So can you talk about the challenges of facing that. And what your experience was, how you how you cope with it.
 
->  Well, I think, uh, It's horribly cliched but you go back to the, you know, [Keep Calm and Carry On](https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On).  I think to do these kind of jobs, you've got to be resilient but you're not you're not alone in these things and I had a fantastic bunch of people around me both the PS (professional services) and academic staff and the whole department. Um, you know, really, I think we really pulled together and I can remember when, when we had the first big spike in numbers and Sean (Bechhofer), and I called a staff meeting saying, look, we've almost got twice as many students as we're planning for, Sean and I were really cacking it. We thought we'd be lynched, but everyone just says the big sort of thing that I got from the room is, right? We're in this situation. What do we know? What do we need to do to? You know, make sure it works for the students. I shouldn't have been surprised really? Because that's what this department is. We're going to be quite grumpy sometimes. But you know, everyone, you know, more or less wants to do wants to do their best and do a good job. And you know, that just makes all those big disruptive things that came along during my time. You know, Computer science, which I think is and it's not just down to me. I think it's been true for a long time. I think is respected for just being a really well functioning. It might be awkward. So the management outside the uh department, but I think some of that awkwardness, I mean, you've been experienced this firsthand.
+```{r keepcalm-fig, echo = FALSE, fig.show = "hold", out.width = "33%", fig.cap = "(ref:captionkeepcalm)"}
+knitr::include_graphics(rep("images/wikikeepcalm.jpg", 3))
+```
+
+(ref:captionkeepcalm) _[Keep Calm and Carry On](https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On)_ was a motivational poster produced by the Government of the United Kingdom in 1939 in preparation for World War II. The poster was designed to raise the morale of the British public, threatened with widely predicted mass air attacks on major UK cities. Public domain image by UK Government via Wikimedia Commons [w.wiki/3M5iq](https://w.wiki/3M5iq) adapted using the Wikipedia app [apple.co/4kpKzk5](https://apple.co/4kpKzk5) 👑
+
+
+
+>  Well, I think, uh, it's horribly cliched but you go back to the, you know, [Keep Calm and Carry On](https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On) (see figure \@ref(fig:keepcalm-fig) and \@ref(fig:keepcalm-vid)).  
+
+```{r keepcalm-vid, echo = FALSE, fig.align = "center", out.width = "99%", fig.cap = "(ref:captionkeepcalmvid)"}
+knitr::include_url('https://www.youtube.com/embed/H4wnTGmE6-0')
+```
+
+(ref:captionkeepcalmvid) The Story of Keep Calm and Carry On 
+
+
+> I think to do these kind of jobs, you've got to be resilient but you're not you're not alone in these things and I had a fantastic bunch of people around me both the PS (professional services) and academic staff and the whole department. Um, you know, really, I think we really pulled together and I can remember when, when we had the first big spike in numbers and Sean (Bechhofer), and I called a staff meeting saying, look, we've almost got twice as many students as we're planning for, Sean and I were really cacking it. We thought we'd be lynched, but everyone just says the big sort of thing that I got from the room is, right? We're in this situation. What do we know? What do we need to do to? You know, make sure it works for the students. I shouldn't have been surprised really? Because that's what this department is. We're going to be quite grumpy sometimes. But you know, everyone, you know, more or less wants to do wants to do their best and do a good job. And you know, that just makes all those big disruptive things that came along during my time. You know, Computer science, which I think is and it's not just down to me. I think it's been true for a long time. I think is respected for just being a really well functioning. It might be awkward. So the management outside the uh department, but I think some of that awkwardness, I mean, you've been experienced this firsthand.
 
 So observing heads of department and [Steve Furber](https://en.wikipedia.org/wiki/Steve_Furber), who's been another guest on this show (see chapter \@ref(steve) and figure \@ref(fig:furberagain-fig)), said that one of the things that's challenging about being a Head of Department, is **that the power goes up and the responsibility comes down**. So you have a lot of responsibility as a head of Department, but the sort of the power that you have, for example, in deciding, how money is spent, is slightly curtailed, shall we say, going back to a point about the University being quite controlling? 
 
@@ -466,7 +483,7 @@ Choose your challenges wisely. We're not keeping the score, but if you've got an
 
 ### Andrew Stewart {#ajstewart}
 
-So we're going to start the game. With, um, Andrew Stewart. So for those of you don't know, Andrew Stewart is a current head of department and it was his job to take over when Robert's reign of terror, As he likes to call it,  finished. For those who don't know, Robert his leadership style is Machiavellian. He believes that it's better to be feared than loved. And it's been really Andrew's job to map up all the broken pieces after Robert's gone.
+So we're going to start the game with Andrew Stewart. So for those of you don't know, Andrew Stewart is our current head of department and it was his job to take over when Robert's reign of terror, as he likes to call it, finished. For those who don't know, Robert his leadership style is Machiavellian. He believes that it's better to be feared than loved. And it's been really Andrew's job to mop up all the broken pieces after Robert's gone.
 
 Anyway? Your subject is Robert Stevens your time your time starts. Now, okay. 
 
@@ -496,13 +513,14 @@ So Melanie Price is actually the reason that we're all still here because if she
 
 > I mean, it's probably my favourite P&DR feedback ever rightly he seems to deny somebody's over and wears his shorts until his knees are too cold to carry on one year. We nearly made it to October. Rabbit. You're a legend and a fantastic human. It was a pleasure working for you and I wish you a very happy cheese filled retirement.
 
+Thanks Melanie
+
 ```{r kilburnbuilding-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionkilburnbuilding)"}
 knitr::include_graphics("images/wikikilburn.jpg")
 ```
 
-(ref:captionkilburnbuilding) Setting sail from the [Port of Manchester](https://en.wikipedia.org/wiki/Port_of_Manchester) in 1972, the good ship Kilburn, also known as the [Kilburn Building](https://en.wikipedia.org/wiki/Kilburn_Building), is home to the Department of Computer Science. She is named after [Tom Kilburn](https://en.wikipedia.org/wiki/Tom_Kilburn) (1921–2001) who served as head of the Department from 1964 to 1980. Picture of the Kilburn Building by [Stephen Richards](https://www.geograph.org.uk/profile/34784) via Wikimedia Commons [w.wiki/3LpKF](https://w.wiki/3LpKF) adapted using the Wikipedia App [apple.co/4kpKzk5](https://apple.co/4kpKzk5). ⛵️
+(ref:captionkilburnbuilding) Setting sail from the [Port of Manchester](https://en.wikipedia.org/wiki/Port_of_Manchester) in 1972, the good ship Kilburn, also known as the [Kilburn Building](https://en.wikipedia.org/wiki/Kilburn_Building), is home to the Department of Computer Science at the University of Manchester. As a C-going vessel, she is named after [Tom Kilburn](https://en.wikipedia.org/wiki/Tom_Kilburn) (1921–2001) who served as head of the Department from 1964 to 1980. Picture of the Kilburn Building by [Stephen Richards](https://www.geograph.org.uk/profile/34784) via Wikimedia Commons [w.wiki/3LpKF](https://w.wiki/3LpKF) adapted using the Wikipedia App [apple.co/4kpKzk5](https://apple.co/4kpKzk5). ⛵️
 
-Thanks Melanie
 
 ### Sarah Mulholland {#smulholland}
 
@@ -511,7 +529,7 @@ I'm gonna sit down because I'm getting too old to stand up for long periods of t
 ```{r engineeringbuilding-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionengineeringbuiling)"}
 knitr::include_graphics("images/wikiengineeringbuilding.jpg")
 ```
-(ref:captionengineeringbuiling) The engineering building, now named the [Nancy Rothwell Building](https://en.wikipedia.org/wiki/Nancy_Rothwell_Building) was (allegedly) the location of the hollowed out volcano shown in figure \@ref(fig:volcano-fig).
+(ref:captionengineeringbuiling) The engineering building, now named the [Nancy Rothwell Building](https://en.wikipedia.org/wiki/Nancy_Rothwell_Building) was (allegedly) the location of the hollowed out volcano shown in figure \@ref(fig:volcano-fig). 🌋
 
 As a very famous expression that wasn't used widely elsewhere in the faculty (of Science & Engineering), it was the **hollowed out volcano**, see figure \@ref(fig:volcano-fig). So we're very honoured to have two people from the hollowed out volcano here today. I'm being challenged already. Sarah Mulholland your subject is Robert Stevens, your time starts now. 
 
