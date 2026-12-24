@@ -5,7 +5,7 @@ Meet [Robert Stevens](https://en.wikipedia.org/wiki/Robert_Stevens_(scientist)),
 1. A _Hearing Your Future_ interview with Robert, in which he spoke about his journey from  biochemistry to computing and picked one tune, one book, one podcast and one film to take with him as we cast him away to his [Desert Island in Sheffield](https://en.wikipedia.org/wiki/Desert_Island_Discs), see section \@ref(roberts-story)
 1. An episode of _Just a Minute_ (with Robert Stevens) recorded in front of a live studio audience in the Kilburn building, see section \@ref(justaminute)
 
-The transcript of both these episodes can be found below. They have been made using speech to text software and therefore contains some errors. See disclaimer in section \@ref(rdisclaimer)
+The transcript of both these episodes can be found below. Made using speech to text software, the transcripts contain some errors, see the disclaimer in section \@ref(rdisclaimer)
 
 ```{r robert-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionrobert)"}
 knitr::include_graphics("images/wikirds.jpg")
@@ -23,7 +23,7 @@ cat('<iframe data-testid="embed-iframe" style="border-radius:12px" src="https://
 
 So welcome Robert, thank you for coming on the show. Let's start with well, can you say a little bit about who you are and how you came to be here. 
 
-> Well I'm Robert Stevens a long long time ago, 1983 to 1986 my first degree was in biochemistry and for some reasons we'll come on to, I ended up in computer science, then [postdocs](https://en.wikipedia.org/wiki/Postdoctoral_researcher) and a lectureship through Senior Lecturer, [Reader](https://en.wikipedia.org/wiki/Reader_(academic_rank)), Professor and then Head of Department and then returning to be just another member of staff. And then retirement. That's the timeline 
+> Well I'm Robert Stevens, a long long time ago, 1983 to 1986 my first degree was in biochemistry and for some reasons we'll come on to, I ended up in computer science, then [postdocs](https://en.wikipedia.org/wiki/Postdoctoral_researcher) and a lectureship through Senior Lecturer, [Reader](https://en.wikipedia.org/wiki/Reader_(academic_rank)), Professor and then Head of Department and then returning to be just another member of staff. And then retirement. That's the timeline 
 
 So you actually retired on Friday.
 
@@ -127,7 +127,7 @@ Its often the way there's a certain amount of serendipity
 knitr::include_graphics("images/wikihorrocks.jpg")
 ```
 
-(ref:captionhorrocks) [Ian Horrocks](https://en.wikipedia.org/wiki/Ian_Horrocks) is a Professor of Computer Science at the University of Oxford and a Fellow of Oriel College, Oxford and a [Fellow Royal Society](https://en.wikipedia.org/wiki/Fellow_of_the_Royal_Society) (FRS). He completed his undergraduate, masters and PhD in the Department of Computer Science at the University of Manchester. [@horrocksphd]
+(ref:captionhorrocks) [Ian Horrocks](https://en.wikipedia.org/wiki/Ian_Horrocks) is a Professor of Computer Science at the University of Oxford, a Fellow of Oriel College, Oxford and a [Fellow Royal Society](https://en.wikipedia.org/wiki/Fellow_of_the_Royal_Society) (FRS). He completed his undergraduate, masters and PhD in the Department of Computer Science at the University of Manchester. [@horrocksphd]
 
 
 Yeah. 
@@ -281,7 +281,7 @@ knitr::include_graphics("images/wikimoreorless.jpg")
 
 And one book?
 
-> I have got my [Desert Island Disc](https://en.wikipedia.org/wiki/Desert_Island_Discs) lists of tunes, one book and luxury. So my book is the _[Fall and Rise of Reginald Perrin](https://en.wikipedia.org/wiki/The_Fall_and_Rise_of_Reginald_Perrin)_ by [David Nobbs](https://en.wikipedia.org/wiki/David_Nobbs). So the book [@fallandrise] which got made into the 1970s television series [@reginaldperrin] issues much darker than the TV series, see figure \@ref(fig:rossiter-fig). I read it and saw the television series when I was 11 or 12. And it was this man trapped in a tedious, middle management job and he just wants to cock a snoop, at typical jobs and careers and life. So he just threw it all up, right? And uh, Went on the road. And then came back as a different person and marriage his wife,  And, you know, he's massively anti-establishment and just cocking a snoop with everything I just thought it was wonderful and uh, as resulted in me, not being able to take anything very seriously. 
+> I have got my [Desert Island Disc](https://en.wikipedia.org/wiki/Desert_Island_Discs) lists of tunes, one book and luxury. So my book is the _[Fall and Rise of Reginald Perrin](https://en.wikipedia.org/wiki/The_Fall_and_Rise_of_Reginald_Perrin)_ by [David Nobbs](https://en.wikipedia.org/wiki/David_Nobbs). So the book [@fallandrise] which got made into the 1970s television series [@reginaldperrin] issues much darker than the TV series, see figure \@ref(fig:rossiter-fig). I read it and saw the television series when I was 11 or 12. And it was this man trapped in a tedious, middle management job and he just wants to [cock a snook](https://dictionary.cambridge.org/dictionary/english/cock-a-snook-at), at typical jobs and careers and life. So he just threw it all up, right? And uh, Went on the road. And then came back as a different person and marriage his wife,  And, you know, he's massively anti-establishment and just cocking a snook with everything I just thought it was wonderful and uh, as resulted in me, not being able to take anything very seriously. 
 
 ```{r rossiter-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionrossiter)"}
 knitr::include_graphics("images/wikiperrin.jpg")
@@ -361,17 +361,17 @@ Excellent so that's the time traveller piece. We've talked, I think we've covere
 knitr::include_graphics(rep("images/wikikeepcalm.jpg", 3))
 ```
 
-(ref:captionkeepcalm) _[Keep Calm and Carry On](https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On)_ was a motivational poster produced by the Government of the United Kingdom in 1939 in preparation for World War II. The poster was designed to raise the morale of the British public, threatened with widely predicted mass air attacks on major UK cities. Public domain image by UK Government via Wikimedia Commons [w.wiki/3M5iq](https://w.wiki/3M5iq) adapted using the Wikipedia app [apple.co/4kpKzk5](https://apple.co/4kpKzk5) 👑
+(ref:captionkeepcalm) _[Keep Calm and Carry On](https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On)_ was a motivational poster produced by the Government of the United Kingdom in 1939 in preparation for World War II. The poster was designed to raise the morale of the British public, threatened with widely predicted mass air attacks on major UK cities. Since then, the poster has been reproduced, parodied and trivialised, and has become a truly iconic image of the 21st Century, see figure \@ref(fig:keepcalm-vid). Public domain image by UK Government via Wikimedia Commons [w.wiki/3M5iq](https://w.wiki/3M5iq) adapted using the Wikipedia app [apple.co/4kpKzk5](https://apple.co/4kpKzk5) 👑
 
 
 
 >  Well, I think, uh, it's horribly cliched but you go back to the, you know, [Keep Calm and Carry On](https://en.wikipedia.org/wiki/Keep_Calm_and_Carry_On) (see figure \@ref(fig:keepcalm-fig) and \@ref(fig:keepcalm-vid)).  
 
 ```{r keepcalm-vid, echo = FALSE, fig.align = "center", out.width = "99%", fig.cap = "(ref:captionkeepcalmvid)"}
-knitr::include_url('https://www.youtube.com/embed/H4wnTGmE6-0')
+knitr::include_url('https://www.youtube.com/embed/0sKV0-VisAo')
 ```
 
-(ref:captionkeepcalmvid) The Story of Keep Calm and Carry On 
+(ref:captionkeepcalmvid) The Story of _Keep Calm and Carry On_, an iconic poster found in asecondhand bookshop called [Barter Books](https://www.barterbooks.co.uk/) in the North East corner of England. [@temujindoran]
 
 
 > I think to do these kind of jobs, you've got to be resilient but you're not you're not alone in these things and I had a fantastic bunch of people around me both the PS (professional services) and academic staff and the whole department. Um, you know, really, I think we really pulled together and I can remember when, when we had the first big spike in numbers and Sean (Bechhofer), and I called a staff meeting saying, look, we've almost got twice as many students as we're planning for, Sean and I were really cacking it. We thought we'd be lynched, but everyone just says the big sort of thing that I got from the room is, right? We're in this situation. What do we know? What do we need to do to? You know, make sure it works for the students. I shouldn't have been surprised really? Because that's what this department is. We're going to be quite grumpy sometimes. But you know, everyone, you know, more or less wants to do wants to do their best and do a good job. And you know, that just makes all those big disruptive things that came along during my time. You know, Computer science, which I think is and it's not just down to me. I think it's been true for a long time. I think is respected for just being a really well functioning. It might be awkward. So the management outside the uh department, but I think some of that awkwardness, I mean, you've been experienced this firsthand.
@@ -431,7 +431,7 @@ We decided the best way to celebrate Robert's career was in a panel game show fo
 ```{r justaminute-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionjustaminute)"}
 knitr::include_graphics("images/justaminute.jpg")
 ```
-(ref:captionjustaminute) Recording *Just a Minute* live in fron to a studio audience in the [Kilburn building](https://en.wikipedia.org/wiki/Kilburn_Building) with (from left to right) [Nicholas](https://en.wikipedia.org/wiki/Nicholas_Parsons) [Perkins](https://en.wikipedia.org/wiki/Sue_Perkins), Andrew Stewart, Ian Cottam, Sarah Mulholland, Alice Larkin, Norman Paton, Carole Goble, Sean Bechhofer, Yeliz Yesilada, Phil Lord and Stian Soiland.
+(ref:captionjustaminute) Recording *Just a Minute* live in front of a live studio audience in the [Kilburn building](https://en.wikipedia.org/wiki/Kilburn_Building) with (from left to right) [Nicholas](https://en.wikipedia.org/wiki/Nicholas_Parsons) [Perkins](https://en.wikipedia.org/wiki/Sue_Perkins), Andrew Stewart, Ian Cottam, Sarah Mulholland, Alice Larkin, Norman Paton, Carole Goble, Sean Bechhofer, Yeliz Yesilada, Phil Lord and Stian Soiland.
 
 Last Christmas, after staging the show, we went to the North Pole to give the recordings to some mischievous elves at [adventofcode.com](https://adventofcode.com/). They told us they'd edit the episode, create annotated transcripts and publish the audio at _Coding Your Future_ in time for Christmas. That way, we would have a personalised festive gift for Robert. Unfortunately, this did not actually happen in time, so I asked Robert to “have a word” with Santa and his elves earlier this year and he told them:
 
@@ -487,7 +487,13 @@ So we're going to start the game with Andrew Stewart. So for those of you don't 
 
 Anyway? Your subject is Robert Stevens your time your time starts. Now, okay. 
 
-> Robert When I was signing your Robert, when I was signing your card, I knew, just just my personal heartfelt, the messages were that had been written by others. This suggests one of two things to me either you have become and achieved a mother Teresa level of respect amongst all your friends and colleagues. You know so much gossip and dirt. I've heard so many people that were all absolutely desperate to stay in your good books. As the second is true, then the amount of hyperbole and different shanty by each of your colleagues lightly corresponds to the amount of Gossip that you have on each of them. So now Lou Robert you're clearly one of the greatest human beings that has ever walked on this Earth and I will forever remain your most humble servant.
+> Robert, when I was signing your card, I noticed just how personal and heartfelt, the messages were that had been written by others. This suggests one of two things to me either you have become and achieved a [Mother Teresa](https://en.wikipedia.org/wiki/Mother_Teresa) level of respect amongst all your friends and colleagues. You know so much gossip and dirt. I've heard so many people that were all absolutely desperate to stay in your good books. If the second is true, then the amount of hyperbole and different shanty by each of your colleagues lightly corresponds to the amount of gossip that you have on each of them. So now Robert you're clearly one of the greatest human beings that has ever walked on this Earth and I will forever remain your most humble servant.
+
+```{r motherteresa-fig, echo = FALSE, fig.align = "center", out.width = "100%", fig.cap = "(ref:captionmotheresa)"}
+knitr::include_graphics("images/wikimotherteresa.jpeg")
+```
+
+(ref:captionmotheresa) “Either Robert has achieved a Mother Teresa level of respect amongst all his friends and colleagues or he knows so much gossip and dirt that people are absolutely desperate to stay in his good books.” Anjezë Gonxhe Bojaxhiu, better known as [Mother Teresa](https://en.wikipedia.org/wiki/Mother_Teresa), was an Albanian-Indian Catholic nun, founder of the Missionaries of Charity and a Catholic saint.  CC BY-SA portrait by John Matthew Smith via Wikimedia Commons [w.wiki/427t](https://w.wiki/427t) adapted using the Wikipedia app [apple.co/4kpKzk5](https://apple.co/4kpKzk5) ✝️
 
 Thank you Andrew, I should explain the rules of the game for people who don't listen to BBC Radio 4. I understand, you know, we're an inclusive and diverse department and we don't want to discriminate against people who don't listen to Radio 4. The way this game. Apparently, there are people who don't listen to Radio 4 panel games, some of them are in this room.
 
@@ -505,7 +511,7 @@ knitr::include_graphics("images/machiavelli.jpg")
 (ref:captionrobertiavelli) As a leader, is it better to be `loved` or `feared`? Public domain image of a portrait of Niccolò Machiavelli by [Santi di Tito](https://en.wikipedia.org/wiki/Santi_di_Tito) on Wikimedia Commons [w.wiki/5FCv](https://w.wiki/5FCv) and adapted using the Wikipedia app [apple.co/4kpKzk5](https://apple.co/4kpKzk5)  
 
 
-So Melanie Price is actually the reason that we're all still here because if she wasn't the [good ship Kilburn](https://en.wikipedia.org/wiki/Kilburn_Building) (see figure \@ref(fig:kilburnbuilding-fig)) would have sunk a long time ago with Captain Stevens and all the rest of us crew, on board the ship. So Melanie, your subject is Robert Stevens, your time starts now:
+So Melanie Price is actually the reason that we're all still here because if she wasn't the [good ship Kilburn](https://en.wikipedia.org/wiki/Kilburn_Building) (shown in figure \@ref(fig:kilburnbuilding-fig)) would have sunk a long time ago with Captain Stevens and all the rest of his crew, on board the ship. So Melanie, your subject is Robert Stevens, your time starts now:
 
 > Okay. I started working as Robert's PA during the COVID era. There were strange times indeed for all of us. I knew Robert from our time working for lovely Carole, but not too. Well, our working relationship was all by Zoom and email for the first year or so, however, we bonded like cheese and wine and needless to say I'm extremely fond of him, some observations about Robert.
 
